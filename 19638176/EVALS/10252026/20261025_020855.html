@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GRS Candidate Evaluation Report - 19638176</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0f172a;
+            color: #e2e8f0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            padding: 30px 20px;
+        }
+        .report-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+        .card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
+            color: #e2e8f0;
+        }
+        .card-header {
+            background-color: #243247;
+            border-bottom: 1px solid #334155;
+            padding: 14px 20px;
+        }
+        .winner-chip {
+            display: inline-flex;
+            align-items: center;
+            background-color: #0f172a;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            padding: 8px 14px;
+            margin: 4px 8px 4px 0;
+        }
+        .winner-pref {
+            background-color: #3b82f6;
+            color: #ffffff;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 2px 6px;
+            border-radius: 4px;
+            margin-right: 8px;
+        }
+        .winner-name {
+            color: #38bdf8;
+            margin-right: 10px;
+        }
+        .copy-btn {
+            background-color: #334155;
+            color: #f1f5f9;
+            border: 1px solid #475569;
+            border-radius: 4px;
+            font-size: 11px;
+            padding: 3px 8px;
+            cursor: pointer;
+            transition: all 0.15s ease-in-out;
+        }
+        .copy-btn:hover {
+            background-color: #475569;
+            color: #ffffff;
+            border-color: #64748b;
+        }
+        .copy-btn.btn-copied {
+            background-color: #16a34a !important;
+            border-color: #16a34a !important;
+            color: #ffffff !important;
+        }
+        .winner-callout {
+            background-color: rgba(34, 197, 94, 0.1);
+            border: 1px solid rgba(34, 197, 94, 0.3);
+            border-radius: 8px;
+            padding: 12px 18px;
+        }
+        .statement-box {
+            background-color: #0f172a;
+            border-left: 4px solid #3b82f6;
+            padding: 14px 18px;
+            border-radius: 0 8px 8px 0;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        table {
+            color: #e2e8f0;
+            margin-bottom: 0;
+        }
+        th {
+            background-color: #243247 !important;
+            color: #94a3b8 !important;
+            font-size: 12px;
+            text-transform: uppercase;
+            border-bottom: 2px solid #334155 !important;
+        }
+        td {
+            border-bottom: 1px solid #334155 !important;
+            font-size: 13px;
+            vertical-align: middle;
+        }
+        .table-hover tbody tr:hover {
+            background-color: #243247 !important;
+        }
+        .winner-row {
+            background-color: rgba(34, 197, 94, 0.05);
+        }
+        .badge-winner {
+            background-color: #22c55e;
+            color: #052e16;
+            font-weight: 700;
+            font-size: 10px;
+        }
+        .badge-score {
+            background-color: #3b82f6;
+            color: #ffffff;
+            font-size: 12px;
+        }
+        .badge-eval-type {
+            background-color: #475569;
+            color: #e2e8f0;
+            font-size: 11px;
+        }
+        code {
+            color: #38bdf8;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="report-container">
+        <!-- Header -->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <div>
+                <h2 class="text-white mb-1">⚖️ Phase-II Candidate Ranking & Adjudication Report</h2>
+                <div class="text-secondary">
+                    Application: <strong class="text-white">19638176</strong> |
+                    Evaluation Timestamp: <strong class="text-white">20261025_020855</strong> |
+                    Date: <strong class="text-white">10252026</strong>
+                </div>
+            </div>
+            <div>
+                <span class="badge bg-primary px-3 py-2 fs-6">GRS Autonomous Adjudicator</span>
+            </div>
+        </div>
+
+        <!-- Winning Ensembles Card -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h5 class="mb-0">🏆 Winning Document Ensemble (Selected for Filing)</h5>
+            </div>
+            <div class="card-body">
+                <p class="text-secondary mb-2">Click any copy button to immediately copy the filename to clipboard for terminal searching or staging:</p>
+                <div class="d-flex flex-wrap">
+                    
+        <div class="winner-chip">
+            <span class="winner-pref">01__</span>
+            <span class="winner-name"><code>01__19638176-SUPPLEMENTAL-RESPONSE-10252026.tex</code></span>
+            <button class="copy-btn" onclick="copyToClipboard('01__19638176-SUPPLEMENTAL-RESPONSE-10252026.tex', this)" title="Copy filename">📋 Copy</button>
+        </div>
+        
+
+        <div class="winner-chip">
+            <span class="winner-pref">02__</span>
+            <span class="winner-name"><code>02__19638176-SUPPLEMENTAL-EXTENSION-10252026.pdf</code></span>
+            <button class="copy-btn" onclick="copyToClipboard('02__19638176-SUPPLEMENTAL-EXTENSION-10252026.pdf', this)" title="Copy filename">📋 Copy</button>
+        </div>
+        
+
+        <div class="winner-chip">
+            <span class="winner-pref">03__</span>
+            <span class="winner-name"><code>03__19638176-SUPPLEMENTAL-SUSPENSION-10252026.pdf</code></span>
+            <button class="copy-btn" onclick="copyToClipboard('03__19638176-SUPPLEMENTAL-SUSPENSION-10252026.pdf', this)" title="Copy filename">📋 Copy</button>
+        </div>
+        
+
+        <div class="winner-chip">
+            <span class="winner-pref">04__</span>
+            <span class="winner-name"><code>04__19638176-SUPPLEMENTAL-DECLARATION-10252026.pdf</code></span>
+            <button class="copy-btn" onclick="copyToClipboard('04__19638176-SUPPLEMENTAL-DECLARATION-10252026.pdf', this)" title="Copy filename">📋 Copy</button>
+        </div>
+        
+
+        <div class="winner-chip">
+            <span class="winner-pref">05__</span>
+            <span class="winner-name"><code>05__19638176-SUPPLEMENTAL-SPECIFICATION-10252026.pdf</code></span>
+            <button class="copy-btn" onclick="copyToClipboard('05__19638176-SUPPLEMENTAL-SPECIFICATION-10252026.pdf', this)" title="Copy filename">📋 Copy</button>
+        </div>
+        
+
+        <div class="winner-chip">
+            <span class="winner-pref">06__</span>
+            <span class="winner-name"><code>06__19638176-SUPPLEMENTAL-MARKED-UP-SPEC-10252026.pdf</code></span>
+            <button class="copy-btn" onclick="copyToClipboard('06__19638176-SUPPLEMENTAL-MARKED-UP-SPEC-10252026.pdf', this)" title="Copy filename">📋 Copy</button>
+        </div>
+        
+
+        <div class="winner-chip">
+            <span class="winner-pref">07__</span>
+            <span class="winner-name"><code>07__19638176-SUPPLEMENTAL-DRAWINGS-10252026.pdf</code></span>
+            <button class="copy-btn" onclick="copyToClipboard('07__19638176-SUPPLEMENTAL-DRAWINGS-10252026.pdf', this)" title="Copy filename">📋 Copy</button>
+        </div>
+        
+
+        <div class="winner-chip">
+            <span class="winner-pref">08__</span>
+            <span class="winner-name"><code>08__19638176-SUPPLEMENTAL-CLAIMS-10252026.pdf</code></span>
+            <button class="copy-btn" onclick="copyToClipboard('08__19638176-SUPPLEMENTAL-CLAIMS-10252026.pdf', this)" title="Copy filename">📋 Copy</button>
+        </div>
+        
+
+        <div class="winner-chip">
+            <span class="winner-pref">09__</span>
+            <span class="winner-name"><code>09__19638176-SUPPLEMENTAL-ABSTRACT-10252026.pdf</code></span>
+            <button class="copy-btn" onclick="copyToClipboard('09__19638176-SUPPLEMENTAL-ABSTRACT-10252026.pdf', this)" title="Copy filename">📋 Copy</button>
+        </div>
+        
+                </div>
+            </div>
+        </div>
+
+        <!-- Substantive Adjudication -->
+        
+        <div class="card mb-4">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">⚖️ Substantive Prosecution Paper Adjudication (01__ Transmittal / Response)</h5>
+                <span class="badge badge-eval-type">Adjudicator Panel: Examiner / Reviewer / Office of Petitions Senior Officer</span>
+            </div>
+            <div class="card-body">
+                <div class="winner-callout mb-3">
+                    <strong>🏆 Selected Winning Transmittal:</strong>
+                    <code class="fs-6 ms-2">BALANCED/01__19638176-SUPPLEMENTAL-RESPONSE-10252026.tex</code>
+                    <button class="copy-btn ms-2" onclick="copyToClipboard('BALANCED/01__19638176-SUPPLEMENTAL-RESPONSE-10252026.tex', this)" title="Copy filename">📋 Copy Filename</button>
+                </div>
+                <div class="statement-box mb-3">
+                    <h6 class="text-primary mb-2">Adjudicator Collective Decision Rationale:</h6>
+                    <p class="mb-0">The BALANCED candidate is the most likely to succeed because it adopts a highly professional, legally sufficient tone without resorting to overly aggressive demands or inaccurate statutory citations. It perfectly executes the mandatory Waterfall Strategy Directive by correctly allocating the $450.00 in unapplied credits to the Basic Filing Fee ($70), Late Filing Surcharge ($68), and Search Fee ($308), leaving exactly $4.00 to be deposited into the specified account. It also correctly identifies the outstanding balances to be paid via fresh funds, including the 1-month extension of time fee. Furthermore, it implements a brilliant strategic mutation: while the ATS brief advised against seeking reconsideration of the 1.183 petition because suspension cannot be granted while a pre-exam notice is pending, the candidate cures the pre-exam notice in this very response and concurrently pays the $60 processing fee (Code 2830) to request a conditional suspension of action under 37 CFR 1.103(a). This is a legally viable and creative strategy that maximizes the applicant's procedural posture. The BALANCED candidate achieves all this with clean, standard USPTO prosecution language.</p>
+                </div>
+                <div class="mb-3"><strong>ATS Defect & Waterfall Alignment:</strong> <span class="text-secondary">All candidates successfully align with the core ATS mandate to cure the physical formatting defects (separate sheets for claims and abstract) by preemptively filing a Substitute Specification under 37 CFR 1.125. They also strictly adhere to the mathematical constraints of the Waterfall Strategy Directive for fee allocation. The candidates strategically diverge from the ATS recommendation to 'focus exclusively on completing pre-exam' by creatively requesting a conditional suspension of action and paying the associated processing fee, which is a permissible and highly effective mutation since the pre-exam defects are being cured concurrently.</span></div>
+                
+                <h6 class="mt-4 mb-2">Candidate Evaluation Scores & Reasoning:</h6>
+                <div class="table-responsive">
+                    <table class="table table-hover">
+                        <thead>
+                            <tr>
+                                <th style="width: 5%;">Rank</th>
+                                <th style="width: 25%;">Candidate Filename</th>
+                                <th style="width: 8%;">Score</th>
+                                <th style="width: 32%;">Cleanliness of Arguments</th>
+                                <th style="width: 22%;">Risks & Liabilities</th>
+                                <th style="width: 8%;">ATS Addressed</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+            <tr class="winner-row">
+                <td class="text-center"><strong>#1</strong></td>
+                <td>
+                    <code>BALANCED/01__19638176-SUPPLEMENTAL-RESPONSE-10252026.tex</code><span class="badge badge-winner ms-1">🏆 WINNER</span>
+                    <button class="copy-btn ms-2" onclick="copyToClipboard('BALANCED/01__19638176-SUPPLEMENTAL-RESPONSE-10252026.tex', this)" title="Copy filename">📋 Copy</button>
+                </td>
+                <td class="text-center"><span class="badge badge-score">98.0</span></td>
+                <td>Excellent, professional tone. The operative superseding clause is standard, polite, and legally precise without unnecessary fluff.</td>
+                <td>Minimal risk. The fee allocation is mathematically perfect, and the strategic request for suspension is properly conditioned on the curing of the pre-exam notice.</td>
+                <td class="text-center">✅ Yes</td>
+            </tr>
+            
+
+            <tr class="">
+                <td class="text-center"><strong>#2</strong></td>
+                <td>
+                    <code>CONCISE/01__19638176-SUPPLEMENTAL-RESPONSE-10252026.tex</code>
+                    <button class="copy-btn ms-2" onclick="copyToClipboard('CONCISE/01__19638176-SUPPLEMENTAL-RESPONSE-10252026.tex', this)" title="Copy filename">📋 Copy</button>
+                </td>
+                <td class="text-center"><span class="badge badge-score">96.0</span></td>
+                <td>Very clean and direct. Omits the 'ensures full statutory compliance' phrase found in the balanced version, which makes it slightly less comprehensive in its declarative statements.</td>
+                <td>Low risk. Executes the fee allocation and formalities curing perfectly.</td>
+                <td class="text-center">✅ Yes</td>
+            </tr>
+            
+
+            <tr class="">
+                <td class="text-center"><strong>#3</strong></td>
+                <td>
+                    <code>RIGOROUS/01__19638176-SUPPLEMENTAL-RESPONSE-10252026.tex</code>
+                    <button class="copy-btn ms-2" onclick="copyToClipboard('RIGOROUS/01__19638176-SUPPLEMENTAL-RESPONSE-10252026.tex', this)" title="Copy filename">📋 Copy</button>
+                </td>
+                <td class="text-center"><span class="badge badge-score">94.0</span></td>
+                <td>Strong structural layout, but cites 37 CFR 1.111 in the opening clause. Rule 1.111 pertains to replies to Office actions on the merits, whereas this is a response to a pre-exam Notice to File Missing Parts (governed more appropriately by 1.53).</td>
+                <td>Low risk of abandonment, but the slightly inaccurate rule citation could cause minor administrative confusion.</td>
+                <td class="text-center">✅ Yes</td>
+            </tr>
+            
+
+            <tr class="">
+                <td class="text-center"><strong>#4</strong></td>
+                <td>
+                    <code>EQUITABLE/01__19638176-SUPPLEMENTAL-RESPONSE-10252026.tex</code>
+                    <button class="copy-btn ms-2" onclick="copyToClipboard('EQUITABLE/01__19638176-SUPPLEMENTAL-RESPONSE-10252026.tex', this)" title="Copy filename">📋 Copy</button>
+                </td>
+                <td class="text-center"><span class="badge badge-score">92.0</span></td>
+                <td>Uses slightly informal/fluffy language ('In the interest of administrative efficiency and equitable prosecution'), which is unnecessary for a standard formalities response.</td>
+                <td>Low risk, as the substantive legal and financial requirements are perfectly met.</td>
+                <td class="text-center">✅ Yes</td>
+            </tr>
+            
+
+            <tr class="">
+                <td class="text-center"><strong>#5</strong></td>
+                <td>
+                    <code>ASSERTIVE/01__19638176-SUPPLEMENTAL-RESPONSE-10252026.tex</code>
+                    <button class="copy-btn ms-2" onclick="copyToClipboard('ASSERTIVE/01__19638176-SUPPLEMENTAL-RESPONSE-10252026.tex', this)" title="Copy filename">📋 Copy</button>
+                </td>
+                <td class="text-center"><span class="badge badge-score">90.0</span></td>
+                <td>The tone is overly demanding ('strictly curing all cited defects... to compel immediate advancement'). While legally sufficient, such aggressive posturing is generally discouraged in routine pre-exam correspondence.</td>
+                <td>Low substantive risk, but poor stylistic choice that could alienate OPAP personnel.</td>
+                <td class="text-center">✅ Yes</td>
+            </tr>
+            
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        
+
+        <!-- Non-Substantive Containment Rankings -->
+        
+        <div class="card mb-4">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">📏 Deterministic Character Containment Ranking: Cluster <code>04__</code></h5>
+                <span class="badge badge-eval-type">Reference: <code>04__19561223-SUPPLEMENTAL-INVENTOR-DECLARATION-10112026.pdf</code></span>
+            </div>
+            <div class="card-body">
+                <div class="winner-callout mb-3">
+                    <strong>🏆 Selected Replacement Variant:</strong>
+                    <code class="fs-6 ms-2">04__19638176-SUPPLEMENTAL-DECLARATION-10252026.pdf</code>
+                    <button class="copy-btn ms-2" onclick="copyToClipboard('04__19638176-SUPPLEMENTAL-DECLARATION-10252026.pdf', this)" title="Copy filename">📋 Copy Filename</button>
+                </div>
+                <div class="table-responsive">
+                    <table class="table table-hover">
+                        <thead>
+                            <tr>
+                                <th style="width: 5%;">Rank</th>
+                                <th style="width: 45%;">Candidate Replacement PDF</th>
+                                <th style="width: 12%;">Containment %</th>
+                                <th style="width: 15%;">Diff Chars</th>
+                                <th style="width: 10%;">Deviations</th>
+                                <th style="width: 13%;">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+            <tr class="winner-row">
+                <td class="text-center"><strong>#1</strong></td>
+                <td>
+                    <code>04__19638176-SUPPLEMENTAL-DECLARATION-10252026.pdf</code><span class="badge badge-winner ms-1">🏆 WINNER</span>
+                    <button class="copy-btn ms-2" onclick="copyToClipboard('04__19638176-SUPPLEMENTAL-DECLARATION-10252026.pdf', this)" title="Copy filename">📋 Copy</button>
+                </td>
+                <td class="text-center"><span class="badge badge-score">0.00%</span></td>
+                <td class="text-center"><code>0</code> chars</td>
+                <td class="text-center">0</td>
+                <td><span class="badge bg-secondary">Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch</span></td>
+            </tr>
+            
+
+            <tr class="winner-row">
+                <td class="text-center"><strong>#2</strong></td>
+                <td>
+                    <code>04__19638176-SUPPLEMENTAL-DECLARATION-10252026.pdf</code><span class="badge badge-winner ms-1">🏆 WINNER</span>
+                    <button class="copy-btn ms-2" onclick="copyToClipboard('04__19638176-SUPPLEMENTAL-DECLARATION-10252026.pdf', this)" title="Copy filename">📋 Copy</button>
+                </td>
+                <td class="text-center"><span class="badge badge-score">0.00%</span></td>
+                <td class="text-center"><code>0</code> chars</td>
+                <td class="text-center">0</td>
+                <td><span class="badge bg-secondary">Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch</span></td>
+            </tr>
+            
+
+            <tr class="winner-row">
+                <td class="text-center"><strong>#3</strong></td>
+                <td>
+                    <code>04__19638176-SUPPLEMENTAL-DECLARATION-10252026.pdf</code><span class="badge badge-winner ms-1">🏆 WINNER</span>
+                    <button class="copy-btn ms-2" onclick="copyToClipboard('04__19638176-SUPPLEMENTAL-DECLARATION-10252026.pdf', this)" title="Copy filename">📋 Copy</button>
+                </td>
+                <td class="text-center"><span class="badge badge-score">0.00%</span></td>
+                <td class="text-center"><code>0</code> chars</td>
+                <td class="text-center">0</td>
+                <td><span class="badge bg-secondary">Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch</span></td>
+            </tr>
+            
+
+            <tr class="winner-row">
+                <td class="text-center"><strong>#4</strong></td>
+                <td>
+                    <code>04__19638176-SUPPLEMENTAL-DECLARATION-10252026.pdf</code><span class="badge badge-winner ms-1">🏆 WINNER</span>
+                    <button class="copy-btn ms-2" onclick="copyToClipboard('04__19638176-SUPPLEMENTAL-DECLARATION-10252026.pdf', this)" title="Copy filename">📋 Copy</button>
+                </td>
+                <td class="text-center"><span class="badge badge-score">0.00%</span></td>
+                <td class="text-center"><code>0</code> chars</td>
+                <td class="text-center">0</td>
+                <td><span class="badge bg-secondary">Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch</span></td>
+            </tr>
+            
+
+            <tr class="winner-row">
+                <td class="text-center"><strong>#5</strong></td>
+                <td>
+                    <code>04__19638176-SUPPLEMENTAL-DECLARATION-10252026.pdf</code><span class="badge badge-winner ms-1">🏆 WINNER</span>
+                    <button class="copy-btn ms-2" onclick="copyToClipboard('04__19638176-SUPPLEMENTAL-DECLARATION-10252026.pdf', this)" title="Copy filename">📋 Copy</button>
+                </td>
+                <td class="text-center"><span class="badge badge-score">0.00%</span></td>
+                <td class="text-center"><code>0</code> chars</td>
+                <td class="text-center">0</td>
+                <td><span class="badge bg-secondary">Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch</span></td>
+            </tr>
+            
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="text-center text-muted mt-4">
+            <small>USPTO Autonomous Patent Prosecution Engine • GRS Phase-II Adjudicator Framework</small>
+        </div>
+    </div>
+
+    <script>
+        function copyToClipboard(text, btn) {
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(text).then(() => showCopied(btn)).catch(() => fallbackCopy(text, btn));
+            } else {
+                fallbackCopy(text, btn);
+            }
+        }
+
+        function fallbackCopy(text, btn) {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.left = '-9999px';
+            document.body.appendChild(ta);
+            ta.focus();
+            ta.select();
+            try {
+                document.execCommand('copy');
+                showCopied(btn);
+            } catch (e) {
+                prompt('Copy filename:', text);
+            }
+            ta.remove();
+        }
+
+        function showCopied(btn) {
+            const orig = btn.innerHTML;
+            btn.innerHTML = '✓ Copied!';
+            btn.classList.add('btn-copied');
+            setTimeout(() => {
+                btn.innerHTML = orig;
+                btn.classList.remove('btn-copied');
+            }, 2000);
+        }
+    </script>
+</body>
+</html>

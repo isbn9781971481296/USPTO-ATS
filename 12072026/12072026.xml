@@ -1,0 +1,1042 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PatentApplicationData>
+    <FileHeader>
+        <FileCreationTimeStamp>2026-12-11</FileCreationTimeStamp>
+    </FileHeader>
+    <CorrespondenceInfo>
+        <CorrespondenceAddresses>
+            <CorrespondenceAddress>
+                <NameLine1>Law Offices of Sandy Lipkin</NameLine1>
+                <AddressLine1>P.O.Box 3518</AddressLine1>
+                <City>Ventura</City>
+                <GeographicRegion>
+                    <GeographicRegionCode>CA</GeographicRegionCode>
+                    <GeographicRegionName>CALIFORNIA</GeographicRegionName>
+                </GeographicRegion>
+                <PostalCode>93006-3518</PostalCode>
+                <CountryCode>US</CountryCode>
+                <CountryName>UNITED STATES</CountryName>
+            </CorrespondenceAddress>
+        </CorrespondenceAddresses>
+        <CorrespondenceInfo>
+            <Attorneys>
+                <Attorney>
+                    <RegistrationNumber>22979</RegistrationNumber>
+                    <AttorneyName>
+                        <FirstName>JACK</FirstName>
+                        <LastName>MUNRO</LastName>
+                    </AttorneyName>
+                    <AttorneyContacts>
+                        <AttorneyContact>
+                            <TelecommunicationNumber>760-345-6556</TelecommunicationNumber>
+                            <ExtensionNumber></ExtensionNumber>
+                            <UsageTypeCategory>TEL</UsageTypeCategory>
+                        </AttorneyContact>
+                    </AttorneyContacts>
+                    <AgentStatus>ACTIVE</AgentStatus>
+                </Attorney>
+                <Attorney>
+                    <RegistrationNumber>47617</RegistrationNumber>
+                    <AttorneyName>
+                        <FirstName>SANDRA</FirstName>
+                        <LastName>LIPKIN</LastName>
+                    </AttorneyName>
+                    <AttorneyContacts>
+                        <AttorneyContact>
+                            <TelecommunicationNumber>805-275-1861</TelecommunicationNumber>
+                            <ExtensionNumber></ExtensionNumber>
+                            <UsageTypeCategory>TEL</UsageTypeCategory>
+                        </AttorneyContact>
+                    </AttorneyContacts>
+                    <AgentStatus>ACTIVE</AgentStatus>
+                </Attorney>
+            </Attorneys>
+        </CorrespondenceInfo>
+    </CorrespondenceInfo>
+    <POAInfo>
+        <POAInfo>
+            <Attorneys>
+                <Attorney>
+                    <RegistrationNumber>47617</RegistrationNumber>
+                    <AttorneyName>
+                        <FirstName>SANDRA</FirstName>
+                        <MiddleName></MiddleName>
+                        <LastName>LIPKIN</LastName>
+                    </AttorneyName>
+                    <AttorneyContacts>
+                        <AttorneyContact>
+                            <TelecommunicationNumber>805-275-1861</TelecommunicationNumber>
+                            <ExtensionNumber></ExtensionNumber>
+                            <UsageTypeCategory>TEL</UsageTypeCategory>
+                        </AttorneyContact>
+                    </AttorneyContacts>
+                    <AgentStatus>47617</AgentStatus>
+                </Attorney>
+            </Attorneys>
+        </POAInfo>
+    </POAInfo>
+    <ApplicationBibliographicData>
+        <ApplicationNumber>12072026</ApplicationNumber>
+        <ApplicationStatusCode>250</ApplicationStatusCode>
+        <ApplicationStatusText>Patent Expired Due to NonPayment of Maintenance Fees Under 37 CFR 1.362</ApplicationStatusText>
+        <ApplicationStatusDate>2018-07-23</ApplicationStatusDate>
+        <AttorneyDocketNumber>749-001</AttorneyDocketNumber>
+        <ConfirmationNumber>2978</ConfirmationNumber>
+        <CustomerNumber>67547</CustomerNumber>
+        <FilingDate>2008-02-21</FilingDate>
+        <ExaminerName>
+            <FirstName>STEPHEN</FirstName>
+            <MiddleName>P</MiddleName>
+            <LastName>AVILA</LastName>
+        </ExaminerName>
+        <GroupArtUnit>3615</GroupArtUnit>
+        <InventionSubjectMatterType>UTL</InventionSubjectMatterType>
+        <InventionTitle>METHOD AND APPARATUS FOR CATCHING WAVES UTILIZING A DISENGAGEABLE SURFBOARD</InventionTitle>
+        <PatentClass>441</PatentClass>
+        <PatentSubclass>074000</PatentSubclass>
+        <PatentNumber>7740512</PatentNumber>
+        <IssueDate>2010-06-22</IssueDate>
+        <IsPublic>true</IsPublic>
+    </ApplicationBibliographicData>
+    <Inventors>
+        <Inventor>
+            <InventorName>
+                <FirstName>Shaun</FirstName>
+                <LastName>Patterson</LastName>
+            </InventorName>
+            <InventorAddresses>
+                <InventorAddress>
+                    <City>Camarillo</City>
+                    <GeographicRegion>
+                        <GeographicRegionCode>CA</GeographicRegionCode>
+                        <GeographicRegionName>CALIFORNIA</GeographicRegionName>
+                    </GeographicRegion>
+                    <CountryCode>US</CountryCode>
+                    <CountryName>UNITED STATES</CountryName>
+                </InventorAddress>
+            </InventorAddresses>
+        </Inventor>
+    </Inventors>
+    <Applicants/>
+    <FileContentHistories>
+        <FileContentHistory>
+            <TransactionDate>2018-07-23</TransactionDate>
+            <TransactionDescription>Expire Patent</TransactionDescription>
+            <StatusNumber>250</StatusNumber>
+            <StatusDescription>Patent Expired Due to NonPayment of Maintenance Fees Under 37 CFR 1.362</StatusDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2018-02-05</TransactionDate>
+            <TransactionDescription>Maintenance Fee Reminder Mailed</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2010-06-22</TransactionDate>
+            <TransactionDescription>Recordation of Patent Grant Mailed</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2010-06-02</TransactionDate>
+            <TransactionDescription>Issue Notification Mailed</TransactionDescription>
+            <StatusNumber>150</StatusNumber>
+            <StatusDescription>Patented Case</StatusDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2010-06-22</TransactionDate>
+            <TransactionDescription>Patent Issue Date Used in PTA Calculation</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2010-05-20</TransactionDate>
+            <TransactionDescription>Dispatch to FDC</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2010-05-20</TransactionDate>
+            <TransactionDescription>Application Is Considered Ready for Issue</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2010-05-13</TransactionDate>
+            <TransactionDescription>Issue Fee Payment Verified</TransactionDescription>
+            <StatusNumber>95</StatusNumber>
+            <StatusDescription>Publications -- Issue Fee Payment Verified</StatusDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2010-05-13</TransactionDate>
+            <TransactionDescription>Issue Fee Payment Received</TransactionDescription>
+            <StatusNumber>94</StatusNumber>
+            <StatusDescription>Publications -- Issue Fee Payment Received</StatusDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2010-02-12</TransactionDate>
+            <TransactionDescription>Mail Notice of Allowance</TransactionDescription>
+            <StatusNumber>93</StatusNumber>
+            <StatusDescription>Notice of Allowance Mailed -- Application Received in Office of Publications</StatusDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2010-02-04</TransactionDate>
+            <TransactionDescription>Notice of Allowance Data Verification Completed</TransactionDescription>
+            <StatusNumber>90</StatusNumber>
+            <StatusDescription>Allowed -- Notice of Allowance Not Yet Mailed</StatusDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2010-01-22</TransactionDate>
+            <TransactionDescription>Date Forwarded to Examiner</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2010-01-07</TransactionDate>
+            <TransactionDescription>Response after Non-Final Action</TransactionDescription>
+            <StatusNumber>71</StatusNumber>
+            <StatusDescription>Response to Non-Final Office Action Entered and Forwarded to Examiner</StatusDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2009-12-18</TransactionDate>
+            <TransactionDescription>Mail Non-Final Rejection</TransactionDescription>
+            <StatusNumber>41</StatusNumber>
+            <StatusDescription>Non Final Action Mailed</StatusDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2009-12-16</TransactionDate>
+            <TransactionDescription>Non-Final Rejection</TransactionDescription>
+            <StatusNumber>40</StatusNumber>
+            <StatusDescription>Non Final Action Counted, Not Yet Mailed</StatusDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2008-02-21</TransactionDate>
+            <TransactionDescription>Information Disclosure Statement considered</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2008-09-11</TransactionDate>
+            <TransactionDescription>Case Docketed to Examiner in GAU</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2008-08-29</TransactionDate>
+            <TransactionDescription>Case Docketed to Examiner in GAU</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2008-07-15</TransactionDate>
+            <TransactionDescription>Case Docketed to Examiner in GAU</TransactionDescription>
+            <StatusNumber>30</StatusNumber>
+            <StatusDescription>Docketed New Case - Ready for Examination</StatusDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2008-07-02</TransactionDate>
+            <TransactionDescription>IFW TSS Processing by Tech Center Complete</TransactionDescription>
+            <StatusNumber>25</StatusNumber>
+            <StatusDescription>TSS review complete</StatusDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2008-02-21</TransactionDate>
+            <TransactionDescription>Reference capture on IDS</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2008-02-21</TransactionDate>
+            <TransactionDescription>Information Disclosure Statement (IDS) Filed</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2008-04-29</TransactionDate>
+            <TransactionDescription>Application Dispatched from OIPE</TransactionDescription>
+            <StatusNumber>20</StatusNumber>
+            <StatusDescription>Application Dispatched from Preexam, Not Yet Docketed</StatusDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2008-04-21</TransactionDate>
+            <TransactionDescription>Sent to Classification Contractor</TransactionDescription>
+            <StatusNumber>17</StatusNumber>
+            <StatusDescription>Sent to Classification contractor</StatusDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2008-04-21</TransactionDate>
+            <TransactionDescription>Filing Receipt - Updated</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2008-04-21</TransactionDate>
+            <TransactionDescription>Application Is Now Complete</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2008-04-04</TransactionDate>
+            <TransactionDescription>Additional Application Filing Fees</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2008-04-04</TransactionDate>
+            <TransactionDescription>Applicant has submitted new drawings to correct Corrected Papers problems</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2008-03-13</TransactionDate>
+            <TransactionDescription>Filing Receipt</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2008-03-13</TransactionDate>
+            <TransactionDescription>Corrected Paper</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2008-02-21</TransactionDate>
+            <TransactionDescription>PGPubs nonPub Request</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2008-02-21</TransactionDate>
+            <TransactionDescription>Information Disclosure Statement (IDS) Filed</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2008-02-25</TransactionDate>
+            <TransactionDescription>Initial Exam Team nn</TransactionDescription>
+            <StatusNumber>19</StatusNumber>
+            <StatusDescription>Application Undergoing Preexam Processing</StatusDescription>
+        </FileContentHistory>
+    </FileContentHistories>
+    <ImageFileWrapperList>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Information Disclosure Statement (IDS) Form (SB08)</DocumentDescription>
+            <FileWrapperDocumentCode>IDS</FileWrapperDocumentCode>
+            <MailRoomDate>2008-02-21</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>2</DocumentCategory>
+            <DocumentDescription>Placeholder sheet indicating presence of supplemental content in Supplemental Complex Repository for Examiners(SCORE)</DocumentDescription>
+            <FileWrapperDocumentCode>SCORE</FileWrapperDocumentCode>
+            <MailRoomDate>2008-02-21</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>2</DocumentCategory>
+            <DocumentDescription>Fee Worksheet (SB06)</DocumentDescription>
+            <FileWrapperDocumentCode>WFEE</FileWrapperDocumentCode>
+            <MailRoomDate>2008-02-21</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>2</DocumentCategory>
+            <DocumentDescription>Fee Worksheet (SB06)</DocumentDescription>
+            <FileWrapperDocumentCode>WFEE</FileWrapperDocumentCode>
+            <MailRoomDate>2008-02-21</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Transmittal of New Application</DocumentDescription>
+            <FileWrapperDocumentCode>TRNA</FileWrapperDocumentCode>
+            <MailRoomDate>2008-02-21</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Specification</DocumentDescription>
+            <FileWrapperDocumentCode>SPEC</FileWrapperDocumentCode>
+            <MailRoomDate>2008-02-21</MailRoomDate>
+            <PageQuantity>10</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Claims</DocumentDescription>
+            <FileWrapperDocumentCode>CLM</FileWrapperDocumentCode>
+            <MailRoomDate>2008-02-21</MailRoomDate>
+            <PageQuantity>4</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Abstract</DocumentDescription>
+            <FileWrapperDocumentCode>ABST</FileWrapperDocumentCode>
+            <MailRoomDate>2008-02-21</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Drawings-only black and white line drawings</DocumentDescription>
+            <FileWrapperDocumentCode>DRW</FileWrapperDocumentCode>
+            <MailRoomDate>2008-02-21</MailRoomDate>
+            <PageQuantity>12</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Oath or Declaration filed</DocumentDescription>
+            <FileWrapperDocumentCode>OATH</FileWrapperDocumentCode>
+            <MailRoomDate>2008-02-21</MailRoomDate>
+            <PageQuantity>2</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Nonpublication request from applicant</DocumentDescription>
+            <FileWrapperDocumentCode>PG.NONPUB.RQ</FileWrapperDocumentCode>
+            <MailRoomDate>2008-02-21</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Notice to File Corrected Application Papers</DocumentDescription>
+            <FileWrapperDocumentCode>NT.CR.APP.PA</FileWrapperDocumentCode>
+            <MailRoomDate>2008-03-13</MailRoomDate>
+            <PageQuantity>2</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Filing Receipt</DocumentDescription>
+            <FileWrapperDocumentCode>APP.FILE.REC</FileWrapperDocumentCode>
+            <MailRoomDate>2008-03-13</MailRoomDate>
+            <PageQuantity>3</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Applicant Response to Pre-Exam Formalities Notice</DocumentDescription>
+            <FileWrapperDocumentCode>PEFR</FileWrapperDocumentCode>
+            <MailRoomDate>2008-04-04</MailRoomDate>
+            <PageQuantity>3</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Drawings-only black and white line drawings</DocumentDescription>
+            <FileWrapperDocumentCode>DRW</FileWrapperDocumentCode>
+            <MailRoomDate>2008-04-04</MailRoomDate>
+            <PageQuantity>12</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Filing Receipt</DocumentDescription>
+            <FileWrapperDocumentCode>APP.FILE.REC</FileWrapperDocumentCode>
+            <MailRoomDate>2008-04-21</MailRoomDate>
+            <PageQuantity>3</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>2</DocumentCategory>
+            <DocumentDescription>Examiner's search strategy and results</DocumentDescription>
+            <FileWrapperDocumentCode>SRNT</FileWrapperDocumentCode>
+            <MailRoomDate>2009-10-08</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Non-Final Rejection</DocumentDescription>
+            <FileWrapperDocumentCode>CTNF</FileWrapperDocumentCode>
+            <MailRoomDate>2009-12-18</MailRoomDate>
+            <PageQuantity>5</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>List of references cited by examiner</DocumentDescription>
+            <FileWrapperDocumentCode>892</FileWrapperDocumentCode>
+            <MailRoomDate>2009-12-18</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>2</DocumentCategory>
+            <DocumentDescription>Search information including classification, databases and other search related notes</DocumentDescription>
+            <FileWrapperDocumentCode>SRFW</FileWrapperDocumentCode>
+            <MailRoomDate>2009-12-18</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>2</DocumentCategory>
+            <DocumentDescription>Index of Claims</DocumentDescription>
+            <FileWrapperDocumentCode>FWCLM</FileWrapperDocumentCode>
+            <MailRoomDate>2009-12-18</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>2</DocumentCategory>
+            <DocumentDescription>Bibliographic Data Sheet</DocumentDescription>
+            <FileWrapperDocumentCode>BIB</FileWrapperDocumentCode>
+            <MailRoomDate>2009-12-18</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>List of References cited by applicant and considered by examiner</DocumentDescription>
+            <FileWrapperDocumentCode>1449</FileWrapperDocumentCode>
+            <MailRoomDate>2009-12-18</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>2</DocumentCategory>
+            <DocumentDescription>Examiner's search strategy and results</DocumentDescription>
+            <FileWrapperDocumentCode>SRNT</FileWrapperDocumentCode>
+            <MailRoomDate>2009-12-18</MailRoomDate>
+            <PageQuantity>2</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Amendment/Request for Reconsideration-After Non-Final Rejection</DocumentDescription>
+            <FileWrapperDocumentCode>A...</FileWrapperDocumentCode>
+            <MailRoomDate>2010-01-07</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Claims</DocumentDescription>
+            <FileWrapperDocumentCode>CLM</FileWrapperDocumentCode>
+            <MailRoomDate>2010-01-07</MailRoomDate>
+            <PageQuantity>2</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Applicant Arguments/Remarks Made in an Amendment</DocumentDescription>
+            <FileWrapperDocumentCode>REM</FileWrapperDocumentCode>
+            <MailRoomDate>2010-01-07</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Transmittal Letter</DocumentDescription>
+            <FileWrapperDocumentCode>TRAN.LET</FileWrapperDocumentCode>
+            <MailRoomDate>2010-01-07</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Transmittal Letter</DocumentDescription>
+            <FileWrapperDocumentCode>TRAN.LET</FileWrapperDocumentCode>
+            <MailRoomDate>2010-01-07</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>2</DocumentCategory>
+            <DocumentDescription>Fee Worksheet (SB06)</DocumentDescription>
+            <FileWrapperDocumentCode>WFEE</FileWrapperDocumentCode>
+            <MailRoomDate>2010-01-07</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Notice of Allowance and Fees Due (PTOL-85)</DocumentDescription>
+            <FileWrapperDocumentCode>NOA</FileWrapperDocumentCode>
+            <MailRoomDate>2010-02-12</MailRoomDate>
+            <PageQuantity>4</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>2</DocumentCategory>
+            <DocumentDescription>Search information including classification, databases and other search related notes</DocumentDescription>
+            <FileWrapperDocumentCode>SRFW</FileWrapperDocumentCode>
+            <MailRoomDate>2010-02-12</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>2</DocumentCategory>
+            <DocumentDescription>Examiner's search strategy and results</DocumentDescription>
+            <FileWrapperDocumentCode>SRNT</FileWrapperDocumentCode>
+            <MailRoomDate>2010-02-12</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>2</DocumentCategory>
+            <DocumentDescription>Issue Information including classification, examiner, name, claim, renumbering, etc.</DocumentDescription>
+            <FileWrapperDocumentCode>IIFW</FileWrapperDocumentCode>
+            <MailRoomDate>2010-02-12</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Issue Fee Payment (PTO-85B)</DocumentDescription>
+            <FileWrapperDocumentCode>IFEE</FileWrapperDocumentCode>
+            <MailRoomDate>2010-05-13</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Transmittal Letter</DocumentDescription>
+            <FileWrapperDocumentCode>TRAN.LET</FileWrapperDocumentCode>
+            <MailRoomDate>2010-05-13</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Issue Notification</DocumentDescription>
+            <FileWrapperDocumentCode>ISSUE.NTF</FileWrapperDocumentCode>
+            <MailRoomDate>2010-06-02</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+    </ImageFileWrapperList>
+    <ForeignPriorities/>
+    <SupplementalContents>
+        <SupplementalContent>
+            <SupplementalContentCategory>Appendix</SupplementalContentCategory>
+            <SupplementalContentQuantity>0</SupplementalContentQuantity>
+        </SupplementalContent>
+        <SupplementalContent>
+            <SupplementalContentCategory>CertificateOfCorrection</SupplementalContentCategory>
+            <SupplementalContentQuantity>0</SupplementalContentQuantity>
+        </SupplementalContent>
+        <SupplementalContent>
+            <SupplementalContentCategory>CertifiedColor</SupplementalContentCategory>
+            <SupplementalContentQuantity>0</SupplementalContentQuantity>
+        </SupplementalContent>
+        <SupplementalContent>
+            <SupplementalContentCategory>ChemicalFormulas</SupplementalContentCategory>
+            <SupplementalContentQuantity>0</SupplementalContentQuantity>
+        </SupplementalContent>
+        <SupplementalContent>
+            <SupplementalContentCategory>ComputerProgramListing</SupplementalContentCategory>
+            <SupplementalContentQuantity>0</SupplementalContentQuantity>
+        </SupplementalContent>
+        <SupplementalContent>
+            <SupplementalContentCategory>DesignDrawings</SupplementalContentCategory>
+            <SupplementalContentQuantity>13</SupplementalContentQuantity>
+        </SupplementalContent>
+        <SupplementalContent>
+            <SupplementalContentCategory>InterimCopy</SupplementalContentCategory>
+            <SupplementalContentQuantity>0</SupplementalContentQuantity>
+        </SupplementalContent>
+        <SupplementalContent>
+            <SupplementalContentCategory>MathematicalFormulas</SupplementalContentCategory>
+            <SupplementalContentQuantity>0</SupplementalContentQuantity>
+        </SupplementalContent>
+        <SupplementalContent>
+            <SupplementalContentCategory>ProteinCrystals</SupplementalContentCategory>
+            <SupplementalContentQuantity>0</SupplementalContentQuantity>
+        </SupplementalContent>
+        <SupplementalContent>
+            <SupplementalContentCategory>SearchResults</SupplementalContentCategory>
+            <SupplementalContentQuantity>0</SupplementalContentQuantity>
+        </SupplementalContent>
+        <SupplementalContent>
+            <SupplementalContentCategory>SequenceListing</SupplementalContentCategory>
+            <SupplementalContentQuantity>0</SupplementalContentQuantity>
+        </SupplementalContent>
+        <SupplementalContent>
+            <SupplementalContentCategory>Tables</SupplementalContentCategory>
+            <SupplementalContentQuantity>0</SupplementalContentQuantity>
+        </SupplementalContent>
+        <SupplementalContent>
+            <SupplementalContentCategory>USPatentColor</SupplementalContentCategory>
+            <SupplementalContentQuantity>0</SupplementalContentQuantity>
+        </SupplementalContent>
+    </SupplementalContents>
+    <InternationalRegistrationNumbers/>
+    <PtaPte>
+        <patentTermSummary>
+            <PtaPostIssuePetition>0</PtaPostIssuePetition>
+            <PtaPreIssuePetition>0</PtaPreIssuePetition>
+            <EffectiveFilingDate>2008-02-21</EffectiveFilingDate>
+            <IssueDate>2010-06-22</IssueDate>
+            <TotalATime>241</TotalATime>
+            <TotalBTime>0</TotalBTime>
+            <TotalCTime>0</TotalCTime>
+            <OverlappingDays>0</OverlappingDays>
+            <PTODelayDays>241</PTODelayDays>
+            <PTODelayAdjustments>0</PTODelayAdjustments>
+            <ApplicantDelayDays>1</ApplicantDelayDays>
+            <TotalPTADays>240</TotalPTADays>
+            <PTEAdjustments>0</PTEAdjustments>
+            <TotalPTEDays>0</TotalPTEDays>
+        </patentTermSummary>
+        <TermHistories>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+            <termHistory xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+        </TermHistories>
+        <NewTermHistories>
+            <newTermHistory>
+                <ActionDescription>PTA 36 Months</ActionDescription>
+                <ActionCode>PTA36M</ActionCode>
+                <ResponsibleType>PTO</ResponsibleType>
+                <CalculationType>REG</CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2010-06-22</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>40.5</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Patent Issue Date Used in PTA Calculation</ActionDescription>
+                <ActionCode>PTAC</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2010-06-22</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>40.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Export to Final Data Capture</ActionDescription>
+                <ActionCode>EFDC</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2010-05-24</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>39.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Dispatch to FDC</ActionDescription>
+                <ActionCode>D1935</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2010-05-20</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>38.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Application Is Considered Ready for Issue</ActionDescription>
+                <ActionCode>PILS</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2010-05-20</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>37.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Issue Fee Payment Verified</ActionDescription>
+                <ActionCode>N084</ActionCode>
+                <ResponsibleType>APPL</ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2010-05-13</ActionDate>
+                <StartSeqNo>32.0</StartSeqNo>
+                <ActionSeqNo>36.0</ActionSeqNo>
+                <ApplicantDays>1</ApplicantDays>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Issue Fee Payment Received</ActionDescription>
+                <ActionCode>IFEE</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2010-05-13</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>35.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Finished Initial Data Capture</ActionDescription>
+                <ActionCode>FIDC</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2010-03-09</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>34.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Export to Initial Data Capture</ActionDescription>
+                <ActionCode>EIDC</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2010-02-15</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>33.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Mail Notice of Allowance</ActionDescription>
+                <ActionCode>MN/=.</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2010-02-12</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>32.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Issue Revision Completed</ActionDescription>
+                <ActionCode>IREV</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2010-02-04</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>31.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Document Verification</ActionDescription>
+                <ActionCode>DVER</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2010-02-04</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>30.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Notice of Allowance Data Verification Completed</ActionDescription>
+                <ActionCode>N/=.</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2010-02-04</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>29.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Allowability Notice</ActionDescription>
+                <ActionCode>CNTA</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2010-01-27</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>28.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Date Forwarded to Examiner</ActionDescription>
+                <ActionCode>FWDX</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2010-01-22</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>27.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Response after Non-Final Action</ActionDescription>
+                <ActionCode>A...</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2010-01-07</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>26.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Mail Non-Final Rejection</ActionDescription>
+                <ActionCode>MCTNF</ActionCode>
+                <ResponsibleType>PTO</ResponsibleType>
+                <CalculationType>14R</CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2009-12-18</ActionDate>
+                <StartSeqNo>-1.0</StartSeqNo>
+                <ActionSeqNo>25.0</ActionSeqNo>
+                <PTODays>241</PTODays>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Non-Final Rejection</ActionDescription>
+                <ActionCode>CTNF</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2009-12-16</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>24.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Information Disclosure Statement considered</ActionDescription>
+                <ActionCode>IDSC</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2008-02-21</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>23.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Case Docketed to Examiner in GAU</ActionDescription>
+                <ActionCode>DOCK</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2008-09-11</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>19.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Case Docketed to Examiner in GAU</ActionDescription>
+                <ActionCode>DOCK</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2008-08-29</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>18.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Case Docketed to Examiner in GAU</ActionDescription>
+                <ActionCode>DOCK</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2008-07-15</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>17.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>IFW TSS Processing by Tech Center Complete</ActionDescription>
+                <ActionCode>TSSCOMP</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2008-07-02</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>16.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Reference capture on IDS</ActionDescription>
+                <ActionCode>RCAP</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2008-02-21</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>15.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Information Disclosure Statement (IDS) Filed</ActionDescription>
+                <ActionCode>M844</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2008-02-21</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>14.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Application Dispatched from OIPE</ActionDescription>
+                <ActionCode>OIPE</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2008-04-29</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>13.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Sent to Classification Contractor</ActionDescription>
+                <ActionCode>PGPC</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2008-04-21</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>12.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Filing Receipt - Updated</ActionDescription>
+                <ActionCode>FLRCPT.U</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2008-04-21</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>11.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Application Is Now Complete</ActionDescription>
+                <ActionCode>COMP</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2008-04-21</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>10.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Additional Application Filing Fees</ActionDescription>
+                <ActionCode>ADDFLFEE</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2008-04-04</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>9.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Applicant has submitted new drawings to correct Corrected Papers problems</ActionDescription>
+                <ActionCode>CORRDRW</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2008-04-04</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>8.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Filing Receipt</ActionDescription>
+                <ActionCode>FLRCPT.O</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2008-03-13</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>7.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Corrected Paper</ActionDescription>
+                <ActionCode>CPAP</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2008-03-13</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>6.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>PGPubs nonPub Request</ActionDescription>
+                <ActionCode>NPRQ</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2008-02-21</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>5.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Cleared by OIPE CSR</ActionDescription>
+                <ActionCode>L194</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2008-03-04</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>4.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>IFW Scan &amp; PACR Auto Security Review</ActionDescription>
+                <ActionCode>SCAN</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2008-03-01</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>3.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Information Disclosure Statement (IDS) Filed</ActionDescription>
+                <ActionCode>WIDS</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2008-02-21</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>2.0</ActionSeqNo>
+            </newTermHistory>
+            <newTermHistory>
+                <ActionDescription>Initial Exam Team nn</ActionDescription>
+                <ActionCode>IEXX</ActionCode>
+                <ResponsibleType></ResponsibleType>
+                <CalculationType></CalculationType>
+                <PtaPteInd>PTA</PtaPteInd>
+                <ActionDate>2008-02-25</ActionDate>
+                <StartSeqNo>0.0</StartSeqNo>
+                <ActionSeqNo>1.0</ActionSeqNo>
+            </newTermHistory>
+        </NewTermHistories>
+    </PtaPte>
+</PatentApplicationData>

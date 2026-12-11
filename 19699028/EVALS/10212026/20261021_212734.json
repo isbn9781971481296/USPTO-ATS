@@ -1,0 +1,126 @@
+{
+  "application_number": "19699028",
+  "evaluation_timestamp": "20261021_212734",
+  "date": "10212026",
+  "substantive_evaluations": {
+    "prefix": "01__",
+    "document_type": "Substantive Transmittal / Response",
+    "evaluated_candidates": [
+      "01__19699028-SUPPLEMENTAL-RESPONSE-CONCISE-10212026.tex"
+    ],
+    "winner": "01__19699028-SUPPLEMENTAL-RESPONSE-CONCISE-10212026.tex",
+    "collective_statement_most_likely_to_succeed": "The candidate document successfully executes the core mandate of curing the pre-examination deficiencies cited in the Notice of Incomplete Reply. It correctly implements the Path B fee allocation strategy, applying $446.00 of unapplied credits to the basic filing fee, late surcharge, and search fee, while concurrently remitting the remaining balances and the 1-month extension of time fee. Furthermore, it executes the highly rewarded preemptive strike of filing a Substitute Specification to excise embedded drawings, segregate claims/abstract, and remove the 'Statement of License Grant' to preserve Small Entity status. While the request for suspension under 37 CFR 1.103(a) is likely to be denied during pre-examination, it does not legally jeopardize the application or risk abandonment.",
+    "unlikely_to_succeed_reasons": null,
+    "ats_alignment_assessment": "The document aligns perfectly with the ATS Path B fee allocation directive, utilizing the exact knapsack subset-sum optimization to prevent stranded funds. It deviates from the ATS recommendation by requesting a suspension under 37 CFR 1.103(a) and paying the associated fee, despite the ATS advising against further petition practice. However, this deviation is a permissible strategic mutation that does not violate federal statutes or risk abandonment. It also successfully incorporates the mandatory preemptive formalities curing by filing a Substitute Specification.",
+    "candidate_scores": [
+      {
+        "candidate": "01__19699028-SUPPLEMENTAL-RESPONSE-CONCISE-10212026.tex",
+        "rank": 1,
+        "score": 92.0,
+        "cleanliness_and_arguments": "The document is concise, well-structured, and clearly delineates the actions being taken. The arguments for the substitute specification are legally sound and preemptively cure potential 37 CFR 1.52/1.58/1.72 defects. The fee allocation section is mathematically precise and cites the correct rules (37 CFR 1.22(b) and MPEP 509). The inclusion of a complaint about unapplied funds across the portfolio is slightly informal but does not detract from the legal substance.",
+        "risks_and_liabilities": "The primary risk lies in the request for suspension under 37 CFR 1.103(a), which is generally unavailable during pre-examination and will likely result in a denial and a wasted $60 fee. However, this does not risk abandonment of the application. The document mentions a 'perfected declaration' in the conclusion but lacks a dedicated section for it, which could cause confusion if the form is not clearly attached, though 37 CFR 1.53(f) allows the declaration to be filed later.",
+        "ats_points_addressed": true
+      }
+    ]
+  },
+  "non_substantive_evaluations": {
+    "04__": {
+      "prefix": "04__",
+      "reference_document": "04__19561223-SUPPLEMENTAL-INVENTOR-DECLARATION-10112026.pdf",
+      "winner": "04__19699028-SUPPLEMENTAL-DECLARATION-CONCISE-10212026.pdf",
+      "rankings": [
+        {
+          "filename": "04__19699028-SUPPLEMENTAL-DECLARATION-CONCISE-10212026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19699028-10212026-212731-Supplemental/04__19699028-SUPPLEMENTAL-DECLARATION-CONCISE-10212026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        }
+      ]
+    },
+    "05__": {
+      "prefix": "05__",
+      "reference_document": "application-Atomic-Express-Logistics-System.pdf",
+      "winner": "05__19699028-SUPPLEMENTAL-SPECIFICATION-CONCISE-10212026.pdf",
+      "rankings": [
+        {
+          "filename": "05__19699028-SUPPLEMENTAL-SPECIFICATION-CONCISE-10212026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19699028-10212026-212731-Supplemental/05__19699028-SUPPLEMENTAL-SPECIFICATION-CONCISE-10212026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        }
+      ]
+    },
+    "06__": {
+      "prefix": "06__",
+      "reference_document": "application-Atomic-Express-Logistics-System.pdf",
+      "winner": "06__19699028-SUPPLEMENTAL-MARKED-UP-SPEC-CONCISE-10212026.pdf",
+      "rankings": [
+        {
+          "filename": "06__19699028-SUPPLEMENTAL-MARKED-UP-SPEC-CONCISE-10212026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19699028-10212026-212731-Supplemental/06__19699028-SUPPLEMENTAL-MARKED-UP-SPEC-CONCISE-10212026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        }
+      ]
+    },
+    "08__": {
+      "prefix": "08__",
+      "reference_document": "application-Atomic-Express-Logistics-System.pdf",
+      "winner": "08__19699028-SUPPLEMENTAL-CLAIMS-CONCISE-10212026.pdf",
+      "rankings": [
+        {
+          "filename": "08__19699028-SUPPLEMENTAL-CLAIMS-CONCISE-10212026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19699028-10212026-212731-Supplemental/08__19699028-SUPPLEMENTAL-CLAIMS-CONCISE-10212026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        }
+      ]
+    },
+    "09__": {
+      "prefix": "09__",
+      "reference_document": "application-Atomic-Express-Logistics-System.pdf",
+      "winner": "09__19699028-SUPPLEMENTAL-ABSTRACT-CONCISE-10212026.pdf",
+      "rankings": [
+        {
+          "filename": "09__19699028-SUPPLEMENTAL-ABSTRACT-CONCISE-10212026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19699028-10212026-212731-Supplemental/09__19699028-SUPPLEMENTAL-ABSTRACT-CONCISE-10212026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        }
+      ]
+    }
+  },
+  "winners": {
+    "01__": "01__19699028-SUPPLEMENTAL-RESPONSE-CONCISE-10212026.tex",
+    "02__": "02__19699028-SUPPLEMENTAL-EXTENSION-CONCISE-10212026.pdf",
+    "03__": "03__19699028-SUPPLEMENTAL-SUSPENSION-CONCISE-10212026.pdf",
+    "04__": "04__19699028-SUPPLEMENTAL-DECLARATION-CONCISE-10212026.pdf",
+    "05__": "05__19699028-SUPPLEMENTAL-SPECIFICATION-CONCISE-10212026.pdf",
+    "06__": "06__19699028-SUPPLEMENTAL-MARKED-UP-SPEC-CONCISE-10212026.pdf",
+    "07__": "07__19699028-SUPPLEMENTAL-DRAWINGS-CONCISE-10212026.pdf",
+    "08__": "08__19699028-SUPPLEMENTAL-CLAIMS-CONCISE-10212026.pdf",
+    "09__": "09__19699028-SUPPLEMENTAL-ABSTRACT-CONCISE-10212026.pdf"
+  },
+  "eval_json_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19699028/EVALS/10212026/20261021_212734.json",
+  "eval_html_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19699028/EVALS/10212026/20261021_212734.html"
+}

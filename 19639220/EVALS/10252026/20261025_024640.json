@@ -1,0 +1,134 @@
+{
+  "application_number": "19639220",
+  "evaluation_timestamp": "20261025_024640",
+  "date": "10252026",
+  "substantive_evaluations": {
+    "prefix": "01__",
+    "document_type": "Substantive Transmittal / Response",
+    "evaluated_candidates": [
+      "ASSERTIVE/01__19639220-SUPPLEMENTAL-RESPONSE-10252026.tex",
+      "BALANCED/01__19639220-SUPPLEMENTAL-RESPONSE-10252026.tex",
+      "COMPREHENSIVE/01__19639220-SUPPLEMENTAL-RESPONSE-10252026.tex",
+      "CONCISE/01__19639220-SUPPLEMENTAL-RESPONSE-10252026.tex",
+      "RIGOROUS/01__19639220-SUPPLEMENTAL-RESPONSE-10252026.tex"
+    ],
+    "winner": "CONCISE/01__19639220-SUPPLEMENTAL-RESPONSE-10252026.tex",
+    "collective_statement_most_likely_to_succeed": "The panel evaluated the candidate documents for compliance with the statutory requirements for responding to a Notice to File Missing Parts and a Notice of Incomplete Reply, as well as adherence to the strict Path A Waterfall Strategy Directive. All candidates successfully implement the core requirement of Path A by remitting all necessary fees concurrently via Patent Center checkout ($1,960.00) and explicitly avoiding any request to apply unapplied credits to the current fee deficiency. Furthermore, all candidates preemptively cure formal defects by submitting a Substitute Specification to excise embedded drawings, claims, and abstracts, which is highly rewarded. Candidate 4 is selected as the most likely to succeed because it presents the most professional, standard, and concise opening language ('Applicant respectfully submits this supplemental response...'). Candidate 5 incorrectly cites 37 CFR 1.111 and MPEP 714, which govern replies to Office actions during substantive examination, not pre-examination formalities notices. Candidates 2 and 3 use awkward phrasing ('balanced supplemental response', 'In comprehensive response...'). Candidate 4 provides a clean, legally sound transmittal that effectively executes the required preemptive formal cures and strictly follows the financial directives.",
+    "unlikely_to_succeed_reasons": "While Candidate 4 is the most likely to succeed among the set, all candidates contain a strategic flaw: they request a suspension of action under 37 CFR 1.103(a) and include the $60 fee. Under USPTO rules, suspension of action is not available during pre-examination processing (as previously noted by the Office of Petitions). This specific request will be dismissed. However, because the applicant concurrently pays the full 4-month extension fee ($998) and all missing base fees ($902), the primary goal of curing the pre-examination deficiencies and preventing abandonment will be achieved. Thus, the document as a whole will succeed in advancing the application to examination, even if the suspension request is denied.",
+    "ats_alignment_assessment": "The candidates deviate from the ATS recommendation by including a request for suspension of action under 37 CFR 1.103(a), which the ATS brief explicitly advised against (Priority 4). However, the candidates strictly adhere to the critical financial mandate (Path A) by paying all fees concurrently without relying on unapplied credits. They also successfully execute the preemptive formalities curing (Substitute Specification) to preserve the license grant and comply with 37 CFR 1.52/1.58/1.72. The deviation regarding the suspension request is a minor procedural misstep that does not risk abandonment, as the required fees and formal documents are fully provided.",
+    "candidate_scores": [
+      {
+        "candidate": "CONCISE/01__19639220-SUPPLEMENTAL-RESPONSE-10252026.tex",
+        "rank": 1,
+        "score": 95.0,
+        "cleanliness_and_arguments": "Excellent, standard, and concise opening language. Cleanly presents the preemptive formal cures and strictly follows the financial directives.",
+        "risks_and_liabilities": "Low risk of abandonment. The inclusion of a 37 CFR 1.103(a) suspension request during pre-exam will result in dismissal of that specific request, but the concurrent payment of all required fees ensures the application will clear pre-examination.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "ASSERTIVE/01__19639220-SUPPLEMENTAL-RESPONSE-10252026.tex",
+        "rank": 2,
+        "score": 94.0,
+        "cleanliness_and_arguments": "Very good. The use of 'hereby submits this superseding supplemental response' is acceptable but slightly less standard than Candidate 4.",
+        "risks_and_liabilities": "Same as Candidate 4; the suspension request will be dismissed but the application will be saved from abandonment.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "COMPREHENSIVE/01__19639220-SUPPLEMENTAL-RESPONSE-10252026.tex",
+        "rank": 3,
+        "score": 92.0,
+        "cleanliness_and_arguments": "Good, but the opening phrasing ('In comprehensive response to the Notice...') is slightly clunky compared to standard USPTO practice.",
+        "risks_and_liabilities": "Same as Candidate 4.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "BALANCED/01__19639220-SUPPLEMENTAL-RESPONSE-10252026.tex",
+        "rank": 4,
+        "score": 90.0,
+        "cleanliness_and_arguments": "The phrase 'balanced supplemental response' is an awkward artifact that detracts from the professional tone of the document.",
+        "risks_and_liabilities": "Same as Candidate 4.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "RIGOROUS/01__19639220-SUPPLEMENTAL-RESPONSE-10252026.tex",
+        "rank": 5,
+        "score": 85.0,
+        "cleanliness_and_arguments": "Flawed legal citations. Citing 37 CFR 1.111 and MPEP 714 is incorrect for a response to a pre-examination Notice to File Missing Parts, as those rules apply to substantive Office actions under 35 U.S.C. 132.",
+        "risks_and_liabilities": "While the incorrect citations are unlikely to cause abandonment given the payment of fees, they demonstrate a lack of procedural understanding that could confuse the pre-exam clerk.",
+        "ats_points_addressed": true
+      }
+    ]
+  },
+  "non_substantive_evaluations": {
+    "04__": {
+      "prefix": "04__",
+      "reference_document": "04__19561223-SUPPLEMENTAL-INVENTOR-DECLARATION-10112026.pdf",
+      "winner": "04__19639220-SUPPLEMENTAL-DECLARATION-10252026.pdf",
+      "rankings": [
+        {
+          "filename": "04__19639220-SUPPLEMENTAL-DECLARATION-10252026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19639220-10252026-024620-Supplemental/RIGOROUS/04__19639220-SUPPLEMENTAL-DECLARATION-10252026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        },
+        {
+          "filename": "04__19639220-SUPPLEMENTAL-DECLARATION-10252026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19639220-10252026-024620-Supplemental/CONCISE/04__19639220-SUPPLEMENTAL-DECLARATION-10252026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 2
+        },
+        {
+          "filename": "04__19639220-SUPPLEMENTAL-DECLARATION-10252026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19639220-10252026-024620-Supplemental/COMPREHENSIVE/04__19639220-SUPPLEMENTAL-DECLARATION-10252026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 3
+        },
+        {
+          "filename": "04__19639220-SUPPLEMENTAL-DECLARATION-10252026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19639220-10252026-024620-Supplemental/ASSERTIVE/04__19639220-SUPPLEMENTAL-DECLARATION-10252026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 4
+        },
+        {
+          "filename": "04__19639220-SUPPLEMENTAL-DECLARATION-10252026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19639220-10252026-024620-Supplemental/BALANCED/04__19639220-SUPPLEMENTAL-DECLARATION-10252026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 5
+        }
+      ]
+    }
+  },
+  "winners": {
+    "01__": "CONCISE/01__19639220-SUPPLEMENTAL-RESPONSE-10252026.tex",
+    "02__": "02__19639220-SUPPLEMENTAL-EXTENSION-OF-TIME-10252026.pdf",
+    "03__": "03__19639220-SUPPLEMENTAL-SUSPENSION-10252026.pdf",
+    "04__": "04__19639220-SUPPLEMENTAL-DECLARATION-10252026.pdf",
+    "05__": "05__19639220-SUPPLEMENTAL-SPECIFICATION-10252026.pdf",
+    "06__": "06__19639220-SUPPLEMENTAL-MARKED-UP-SPEC-10252026.pdf",
+    "07__": "07__19639220-SUPPLEMENTAL-DRAWINGS-10252026.pdf",
+    "08__": "08__19639220-SUPPLEMENTAL-CLAIMS-10252026.pdf",
+    "09__": "09__19639220-SUPPLEMENTAL-ABSTRACT-10252026.pdf"
+  },
+  "eval_json_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19639220/EVALS/10252026/20261025_024640.json",
+  "eval_html_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19639220/EVALS/10252026/20261025_024640.html"
+}

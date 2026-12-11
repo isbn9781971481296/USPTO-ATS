@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <PatentApplicationData>
     <FileHeader>
-        <FileCreationTimeStamp>2026-10-17</FileCreationTimeStamp>
+        <FileCreationTimeStamp>2026-11-27</FileCreationTimeStamp>
     </FileHeader>
     <CorrespondenceInfo>
         <CorrespondenceAddresses>
@@ -31,8 +31,8 @@
         <CustomerNumber>226458</CustomerNumber>
         <FilingDate>2026-03-07</FilingDate>
         <ExaminerName>
-            <FirstName>DEMETRIUS</FirstName>
-            <LastName>JONES</LastName>
+            <FirstName>ABIGAIL</FirstName>
+            <LastName>MITCHELL</LastName>
         </ExaminerName>
         <InventionSubjectMatterType>UTL</InventionSubjectMatterType>
         <InventionTitle>COMPUTER-IMPLEMENTED METHOD FOR MAPPING THE POWER STRUCTURE OF A COVERT NETWORK BY ANALYZING DISCRETIONARY CONTROL OVER CRITICAL ASSETS</InventionTitle>
@@ -302,6 +302,48 @@
             <MailRoomDate>2026-10-10</MailRoomDate>
             <PageQuantity>1</PageQuantity>
         </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Electronic Filing System Acknowledgment Receipt</DocumentDescription>
+            <FileWrapperDocumentCode>N417</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-06</MailRoomDate>
+            <PageQuantity>2</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Refund Request</DocumentDescription>
+            <FileWrapperDocumentCode>RFN.REQ</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-06</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Refund Request</DocumentDescription>
+            <FileWrapperDocumentCode>RFN.REQ</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-06</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Electronic Filing System Acknowledgment Receipt</DocumentDescription>
+            <FileWrapperDocumentCode>N417</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-06</MailRoomDate>
+            <PageQuantity>2</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>2</DocumentCategory>
+            <DocumentDescription>Fee Worksheet (SB06)</DocumentDescription>
+            <FileWrapperDocumentCode>WFEE</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-19</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>2</DocumentCategory>
+            <DocumentDescription>Fee Worksheet (SB06)</DocumentDescription>
+            <FileWrapperDocumentCode>WFEE</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-19</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
     </ImageFileWrapperList>
     <ForeignPriorities/>
     <SupplementalContents>
@@ -361,6 +403,13 @@
     <InternationalRegistrationNumbers/>
     <Fees>
         <Fee>
+            <AccountingDate>2026-11-19</AccountingDate>
+            <FeeCode>3201</FeeCode>
+            <TotalAmount>-1080</TotalAmount>
+            <MailroomDate>2026-03-07</MailroomDate>
+            <PaymentMethod>CC</PaymentMethod>
+        </Fee>
+        <Fee>
             <AccountingDate>2026-07-27</AccountingDate>
             <FeeCode>3806</FeeCode>
             <FeeAmount>56</FeeAmount>
@@ -380,10 +429,10 @@
         </Fee>
         <Fee>
             <AccountingDate>2026-03-09</AccountingDate>
-            <FeeCode>3111</FeeCode>
-            <FeeAmount>154</FeeAmount>
-            <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>154</TotalAmount>
+            <FeeCode>3201</FeeCode>
+            <FeeAmount>120</FeeAmount>
+            <FeeQuantity>9</FeeQuantity>
+            <TotalAmount>1080</TotalAmount>
             <MailroomDate>2026-03-07</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>
@@ -398,19 +447,19 @@
         </Fee>
         <Fee>
             <AccountingDate>2026-03-09</AccountingDate>
-            <FeeCode>3054</FeeCode>
-            <FeeAmount>86</FeeAmount>
+            <FeeCode>3111</FeeCode>
+            <FeeAmount>154</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>86</TotalAmount>
+            <TotalAmount>154</TotalAmount>
             <MailroomDate>2026-03-07</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>
         <Fee>
             <AccountingDate>2026-03-09</AccountingDate>
-            <FeeCode>3201</FeeCode>
-            <FeeAmount>120</FeeAmount>
-            <FeeQuantity>9</FeeQuantity>
-            <TotalAmount>1080</TotalAmount>
+            <FeeCode>3054</FeeCode>
+            <FeeAmount>86</FeeAmount>
+            <FeeQuantity>1</FeeQuantity>
+            <TotalAmount>86</TotalAmount>
             <MailroomDate>2026-03-07</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>

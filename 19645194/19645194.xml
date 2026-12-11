@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <PatentApplicationData>
     <FileHeader>
-        <FileCreationTimeStamp>2026-10-17</FileCreationTimeStamp>
+        <FileCreationTimeStamp>2026-11-06</FileCreationTimeStamp>
     </FileHeader>
     <CorrespondenceInfo>
         <CorrespondenceAddresses>
@@ -31,8 +31,9 @@
         <CustomerNumber>226458</CustomerNumber>
         <FilingDate>2026-04-12</FilingDate>
         <ExaminerName>
-            <FirstName>DEMETRIUS</FirstName>
-            <LastName>JONES</LastName>
+            <FirstName>MICHAEL</FirstName>
+            <MiddleName>CHRISTIAN</MiddleName>
+            <LastName>KANTZ</LastName>
         </ExaminerName>
         <InventionSubjectMatterType>UTL</InventionSubjectMatterType>
         <InventionTitle>SYSTEM FOR CRYPTANALYSIS BASED ON PARAMETRIC DENOISING OF A PUBLIC KEY</InventionTitle>
@@ -322,6 +323,20 @@
             <MailRoomDate>2026-10-08</MailRoomDate>
             <PageQuantity>1</PageQuantity>
         </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Refund Request</DocumentDescription>
+            <FileWrapperDocumentCode>RFN.REQ</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-06</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Electronic Filing System Acknowledgment Receipt</DocumentDescription>
+            <FileWrapperDocumentCode>N417</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-06</MailRoomDate>
+            <PageQuantity>2</PageQuantity>
+        </ImageFileWrapperDocument>
     </ImageFileWrapperList>
     <ForeignPriorities/>
     <SupplementalContents>
@@ -400,6 +415,15 @@
         </Fee>
         <Fee>
             <AccountingDate>2026-04-13</AccountingDate>
+            <FeeCode>3054</FeeCode>
+            <FeeAmount>86</FeeAmount>
+            <FeeQuantity>1</FeeQuantity>
+            <TotalAmount>86</TotalAmount>
+            <MailroomDate>2026-04-12</MailroomDate>
+            <PaymentMethod>CC</PaymentMethod>
+        </Fee>
+        <Fee>
+            <AccountingDate>2026-04-13</AccountingDate>
             <FeeCode>3311</FeeCode>
             <FeeAmount>176</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
@@ -413,15 +437,6 @@
             <FeeAmount>154</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
             <TotalAmount>154</TotalAmount>
-            <MailroomDate>2026-04-12</MailroomDate>
-            <PaymentMethod>CC</PaymentMethod>
-        </Fee>
-        <Fee>
-            <AccountingDate>2026-04-13</AccountingDate>
-            <FeeCode>3054</FeeCode>
-            <FeeAmount>86</FeeAmount>
-            <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>86</TotalAmount>
             <MailroomDate>2026-04-12</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>

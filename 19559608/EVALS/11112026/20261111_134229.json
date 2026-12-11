@@ -1,0 +1,224 @@
+{
+  "application_number": "19559608",
+  "evaluation_timestamp": "20261111_134229",
+  "date": "11112026",
+  "substantive_evaluations": {
+    "prefix": "01__",
+    "document_type": "Substantive Transmittal / Response",
+    "evaluated_candidates": [
+      "ASSERTIVE/01__19559608-RESPONSE-11112026.tex",
+      "BALANCED/01__19559608-RESPONSE-11112026.tex",
+      "COMPREHENSIVE/01__19559608-RESPONSE-11112026.tex",
+      "CONCISE/01__19559608-RESPONSE-11112026.tex",
+      "DIRECT/01__19559608-RESPONSE-11112026.tex"
+    ],
+    "winner": "CONCISE/01__19559608-RESPONSE-11112026.tex",
+    "collective_statement_most_likely_to_succeed": "While all candidates in this cluster suffer from a fatal strategic flaw regarding fee remittance, Candidate #4 (CONCISE) is selected as the 'most likely to succeed' purely on the basis of its streamlined and direct language in Section I. It avoids unnecessary adverbs and redundant statutory window declarations found in the other candidates. However, as noted below, none of the candidates are actually likely to succeed due to a critical failure to follow the mandatory financial directives.",
+    "unlikely_to_succeed_reasons": "ALL candidates are highly unlikely to succeed and are subject to automatic disqualification under the strict financial and mathematical integrity mandate. The Waterfall Strategy Directive explicitly required the response to formally request that the Office apply the $3,026.00 in unapplied deposit credits toward the unpaid pre-examination base fees ($970.00) using a specific Knapsack-optimized allocation, citing 37 CFR 1.22(b) and MPEP 509. Instead, every candidate explicitly instructs the Office NOT to apply these credits, hallucinates a fresh credit card payment of $1,030.00 (including an unauthorized $60 suspension fee), and requests a refund of the credits. This directly violates the ATS mandate, risks stranded funds, and introduces severe procedural liabilities.",
+    "ats_alignment_assessment": "The candidates successfully address the pre-exam formalities by preemptively filing a Substitute Specification to separate the claims and abstract, which aligns with the ATS recommendations and 37 CFR requirements. However, they completely fail the financial reconciliation strategy. The ATS brief and Waterfall Strategy Directive explicitly required applying the existing unapplied credits to cover the $970.00 base fees. The candidates' decision to ignore this and pay out-of-pocket while requesting a refund is a direct violation of the strict financial integrity mandate.",
+    "candidate_scores": [
+      {
+        "candidate": "CONCISE/01__19559608-RESPONSE-11112026.tex",
+        "rank": 1,
+        "score": 20.0,
+        "cleanliness_and_arguments": "The writing is concise and avoids unnecessary fluff in the introduction. The arguments for curing the formal defects via a Substitute Specification are legally sound and well-structured.",
+        "risks_and_liabilities": "High risk of procedural abandonment and financial mismanagement. By explicitly instructing the USPTO not to apply existing credits and instead relying on a new credit card payment (which includes an unauthorized suspension fee), the applicant risks fee processing errors and stranded funds.",
+        "ats_points_addressed": false
+      },
+      {
+        "candidate": "BALANCED/01__19559608-RESPONSE-11112026.tex",
+        "rank": 2,
+        "score": 15.0,
+        "cleanliness_and_arguments": "The writing is balanced but includes slightly more redundant language in the introduction compared to the concise version. The formalities curing section is identical and legally appropriate.",
+        "risks_and_liabilities": "Identical fatal financial risks as Candidate #4. The explicit refusal to use unapplied credits violates the core mandate.",
+        "ats_points_addressed": false
+      },
+      {
+        "candidate": "ASSERTIVE/01__19559608-RESPONSE-11112026.tex",
+        "rank": 3,
+        "score": 10.0,
+        "cleanliness_and_arguments": "The introduction is overly assertive with unnecessary adverbs ('strictly', 'explicitly'), which adds no legal value. The formalities section is standard.",
+        "risks_and_liabilities": "Identical fatal financial risks. The aggressive tone combined with the incorrect fee strategy makes this a poor submission.",
+        "ats_points_addressed": false
+      },
+      {
+        "candidate": "COMPREHENSIVE/01__19559608-RESPONSE-11112026.tex",
+        "rank": 4,
+        "score": 10.0,
+        "cleanliness_and_arguments": "Identical to the Assertive candidate in text. Offers no additional comprehensive arguments to justify the name.",
+        "risks_and_liabilities": "Identical fatal financial risks. Fails the strict financial integrity mandate.",
+        "ats_points_addressed": false
+      },
+      {
+        "candidate": "DIRECT/01__19559608-RESPONSE-11112026.tex",
+        "rank": 5,
+        "score": 10.0,
+        "cleanliness_and_arguments": "Identical to the Assertive candidate in text.",
+        "risks_and_liabilities": "Identical fatal financial risks. Fails the strict financial integrity mandate.",
+        "ats_points_addressed": false
+      }
+    ]
+  },
+  "non_substantive_evaluations": {
+    "04__": {
+      "prefix": "04__",
+      "reference_document": "04__19561223-SUPPLEMENTAL-INVENTOR-DECLARATION-10112026.pdf",
+      "winner": "04__19559608-DECLARATION-11112026.pdf",
+      "rankings": [
+        {
+          "filename": "04__19559608-DECLARATION-11112026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19559608-11112026-134227-RESPONSE/DIRECT/04__19559608-DECLARATION-11112026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        },
+        {
+          "filename": "04__19559608-DECLARATION-11112026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19559608-11112026-134227-RESPONSE/CONCISE/04__19559608-DECLARATION-11112026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 2
+        },
+        {
+          "filename": "04__19559608-DECLARATION-11112026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19559608-11112026-134227-RESPONSE/COMPREHENSIVE/04__19559608-DECLARATION-11112026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 3
+        },
+        {
+          "filename": "04__19559608-DECLARATION-11112026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19559608-11112026-134227-RESPONSE/ASSERTIVE/04__19559608-DECLARATION-11112026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 4
+        },
+        {
+          "filename": "04__19559608-DECLARATION-11112026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19559608-11112026-134227-RESPONSE/BALANCED/04__19559608-DECLARATION-11112026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 5
+        }
+      ]
+    },
+    "05__": {
+      "prefix": "05__",
+      "reference_document": "application.pdf",
+      "winner": "05__19559608-SPECIFICATION-11112026.pdf",
+      "rankings": [
+        {
+          "filename": "05__19559608-SPECIFICATION-11112026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19559608-11112026-134227-RESPONSE/DIRECT/05__19559608-SPECIFICATION-11112026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        },
+        {
+          "filename": "05__19559608-SPECIFICATION-11112026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19559608-11112026-134227-RESPONSE/CONCISE/05__19559608-SPECIFICATION-11112026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 2
+        },
+        {
+          "filename": "05__19559608-SPECIFICATION-11112026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19559608-11112026-134227-RESPONSE/COMPREHENSIVE/05__19559608-SPECIFICATION-11112026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 3
+        },
+        {
+          "filename": "05__19559608-SPECIFICATION-11112026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19559608-11112026-134227-RESPONSE/ASSERTIVE/05__19559608-SPECIFICATION-11112026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 4
+        },
+        {
+          "filename": "05__19559608-SPECIFICATION-11112026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19559608-11112026-134227-RESPONSE/BALANCED/05__19559608-SPECIFICATION-11112026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 5
+        }
+      ]
+    },
+    "06__": {
+      "prefix": "06__",
+      "reference_document": "application.pdf",
+      "winner": "06__19559608-MARKED-UP-SPEC-11112026.pdf",
+      "rankings": [
+        {
+          "filename": "06__19559608-MARKED-UP-SPEC-11112026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19559608-11112026-134227-RESPONSE/CONCISE/06__19559608-MARKED-UP-SPEC-11112026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        },
+        {
+          "filename": "06__19559608-MARKED-UP-SPEC-11112026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19559608-11112026-134227-RESPONSE/ASSERTIVE/06__19559608-MARKED-UP-SPEC-11112026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 2
+        },
+        {
+          "filename": "06__19559608-MARKED-UP-SPEC-11112026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19559608-11112026-134227-RESPONSE/BALANCED/06__19559608-MARKED-UP-SPEC-11112026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 3
+        }
+      ]
+    }
+  },
+  "winners": {
+    "01__": "CONCISE/01__19559608-RESPONSE-11112026.tex",
+    "03__": "03__19559608-SUSPENSION-11112026.pdf",
+    "04__": "04__19559608-DECLARATION-11112026.pdf",
+    "05__": "05__19559608-SPECIFICATION-11112026.pdf",
+    "06__": "06__19559608-MARKED-UP-SPEC-11112026.pdf"
+  },
+  "eval_json_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19559608/EVALS/11112026/20261111_134229.json",
+  "eval_html_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19559608/EVALS/11112026/20261111_134229.html"
+}

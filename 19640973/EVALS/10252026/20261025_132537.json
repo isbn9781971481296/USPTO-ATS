@@ -1,0 +1,134 @@
+{
+  "application_number": "19640973",
+  "evaluation_timestamp": "20261025_132537",
+  "date": "10252026",
+  "substantive_evaluations": {
+    "prefix": "01__",
+    "document_type": "Substantive Transmittal / Response",
+    "evaluated_candidates": [
+      "ASSERTIVE/01__19640973-SUPPLEMENTAL-RESPONSE-10252026.tex",
+      "BALANCED/01__19640973-SUPPLEMENTAL-RESPONSE-10252026.tex",
+      "COMPREHENSIVE/01__19640973-SUPPLEMENTAL-RESPONSE-10252026.tex",
+      "CONCISE/01__19640973-SUPPLEMENTAL-RESPONSE-10252026.tex",
+      "STRATEGIC/01__19640973-SUPPLEMENTAL-RESPONSE-10252026.tex"
+    ],
+    "winner": "CONCISE/01__19640973-SUPPLEMENTAL-RESPONSE-10252026.tex",
+    "collective_statement_most_likely_to_succeed": "The panel collectively selects Candidate #4 (CONCISE) as the most likely to succeed. All candidates successfully execute the mandatory preemptive formalities curing by filing a Substitute Specification to excise embedded drawings and segregate the claims and abstract, fully complying with 37 CFR \u00a7\u00a7 1.58(a), 1.72(b), and 1.125(b). Furthermore, all candidates strictly adhere to the critical Waterfall Strategy Directive by accurately allocating the $416.00 in unapplied credits ($70.00 to Basic Filing Fee and $308.00 to Search Fee) without hallucinating funds or attempting illegal partial payments, while concurrently remitting the remaining required fresh funds. Candidate #4 distinguishes itself through its elegant, concise drafting. It removes unnecessary rhetorical fluff while preserving every essential statutory certification, making it highly efficient for Office personnel to process and adjudicate.",
+    "unlikely_to_succeed_reasons": null,
+    "ats_alignment_assessment": "All candidates align perfectly with the ATS brief's core requirements. They address the Notice to File Missing Parts by providing a replacement abstract on a separate sheet (via the Substitute Specification), petitioning for the necessary 1-month extension of time under 37 CFR \u00a7 1.136(a), and resolving the complex fee deficiency. They also correctly notify the Office of the clerical defect in the Petition Decision's caption. The inclusion of a conditional request for suspension of action (with the corresponding $60 fee) is a valid, strategic mutation that does not violate any statutes and provides additional tactical flexibility.",
+    "candidate_scores": [
+      {
+        "candidate": "CONCISE/01__19640973-SUPPLEMENTAL-RESPONSE-10252026.tex",
+        "rank": 1,
+        "score": 98.0,
+        "cleanliness_and_arguments": "Highly clean and efficient. The concise formatting eliminates redundant phrasing while maintaining all necessary legal assertions, certifications, and exact fee allocations.",
+        "risks_and_liabilities": "Minimal risk. The strict adherence to the knapsack fee allocation directive ensures no stranded funds, and the preemptive substitute specification cures all 37 CFR \u00a7 1.52/1.58/1.72 defects.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "ASSERTIVE/01__19640973-SUPPLEMENTAL-RESPONSE-10252026.tex",
+        "rank": 2,
+        "score": 95.0,
+        "cleanliness_and_arguments": "Well-drafted and legally sound, though slightly more verbose in its reaffirmation of Small Entity status and curing statements compared to the concise version.",
+        "risks_and_liabilities": "Minimal risk. Fully compliant with all statutory and financial directives.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "BALANCED/01__19640973-SUPPLEMENTAL-RESPONSE-10252026.tex",
+        "rank": 3,
+        "score": 95.0,
+        "cleanliness_and_arguments": "Solid, balanced drafting that effectively communicates all necessary requests and certifications. Functionally identical to the strategic and comprehensive candidates.",
+        "risks_and_liabilities": "Minimal risk. Accurately executes the fee allocation and preemptive formalities curing.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "COMPREHENSIVE/01__19640973-SUPPLEMENTAL-RESPONSE-10252026.tex",
+        "rank": 4,
+        "score": 95.0,
+        "cleanliness_and_arguments": "Identical in substantive text to the Balanced candidate. Thorough and legally compliant.",
+        "risks_and_liabilities": "Minimal risk. Follows all directives perfectly.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "STRATEGIC/01__19640973-SUPPLEMENTAL-RESPONSE-10252026.tex",
+        "rank": 5,
+        "score": 95.0,
+        "cleanliness_and_arguments": "Identical in substantive text to the Balanced and Comprehensive candidates. Executes the required strategy flawlessly.",
+        "risks_and_liabilities": "Minimal risk. No statutory or financial liabilities introduced.",
+        "ats_points_addressed": true
+      }
+    ]
+  },
+  "non_substantive_evaluations": {
+    "04__": {
+      "prefix": "04__",
+      "reference_document": "04__19561223-SUPPLEMENTAL-INVENTOR-DECLARATION-10112026.pdf",
+      "winner": "04__19640973-SUPPLEMENTAL-INVENTOR-DECLARATION-10252026.pdf",
+      "rankings": [
+        {
+          "filename": "04__19640973-SUPPLEMENTAL-INVENTOR-DECLARATION-10252026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19640973-10252026-132527-Supplemental/STRATEGIC/04__19640973-SUPPLEMENTAL-INVENTOR-DECLARATION-10252026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        },
+        {
+          "filename": "04__19640973-SUPPLEMENTAL-INVENTOR-DECLARATION-10252026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19640973-10252026-132527-Supplemental/CONCISE/04__19640973-SUPPLEMENTAL-INVENTOR-DECLARATION-10252026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 2
+        },
+        {
+          "filename": "04__19640973-SUPPLEMENTAL-INVENTOR-DECLARATION-10252026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19640973-10252026-132527-Supplemental/COMPREHENSIVE/04__19640973-SUPPLEMENTAL-INVENTOR-DECLARATION-10252026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 3
+        },
+        {
+          "filename": "04__19640973-SUPPLEMENTAL-INVENTOR-DECLARATION-10252026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19640973-10252026-132527-Supplemental/ASSERTIVE/04__19640973-SUPPLEMENTAL-INVENTOR-DECLARATION-10252026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 4
+        },
+        {
+          "filename": "04__19640973-SUPPLEMENTAL-INVENTOR-DECLARATION-10252026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19640973-10252026-132527-Supplemental/BALANCED/04__19640973-SUPPLEMENTAL-INVENTOR-DECLARATION-10252026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 5
+        }
+      ]
+    }
+  },
+  "winners": {
+    "01__": "CONCISE/01__19640973-SUPPLEMENTAL-RESPONSE-10252026.tex",
+    "02__": "02__19640973-SUPPLEMENTAL-EXTENSION-OF-TIME-10252026.pdf",
+    "03__": "03__19640973-SUPPLEMENTAL-SUSPENSION-10252026.pdf",
+    "04__": "04__19640973-SUPPLEMENTAL-INVENTOR-DECLARATION-10252026.pdf",
+    "05__": "05__19640973-SUPPLEMENTAL-SUBSTITUTE-SPEC-CLEAN-10252026.pdf",
+    "06__": "06__19640973-SUPPLEMENTAL-SUBSTITUTE-SPEC-MARKED-10252026.pdf",
+    "07__": "07__19640973-SUPPLEMENTAL-DRAWINGS-10252026.pdf",
+    "08__": "08__19640973-SUPPLEMENTAL-CLAIMS-10252026.pdf",
+    "09__": "09__19640973-SUPPLEMENTAL-ABSTRACT-10252026.pdf"
+  },
+  "eval_json_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19640973/EVALS/10252026/20261025_132537.json",
+  "eval_html_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19640973/EVALS/10252026/20261025_132537.html"
+}

@@ -1,0 +1,134 @@
+{
+  "application_number": "19639219",
+  "evaluation_timestamp": "20261029_072701",
+  "date": "10292026",
+  "substantive_evaluations": {
+    "prefix": "01__",
+    "document_type": "Substantive Transmittal / Response",
+    "evaluated_candidates": [
+      "ASSERTIVE/01__19639219-SUPPLEMENTAL-RESPONSE-10292026.tex",
+      "BALANCED/01__19639219-SUPPLEMENTAL-RESPONSE-10292026.tex",
+      "COMPREHENSIVE/01__19639219-SUPPLEMENTAL-RESPONSE-10292026.tex",
+      "CONCISE/01__19639219-SUPPLEMENTAL-RESPONSE-10292026.tex",
+      "EQUITABLE/01__19639219-SUPPLEMENTAL-RESPONSE-10292026.tex"
+    ],
+    "winner": "ASSERTIVE/01__19639219-SUPPLEMENTAL-RESPONSE-10292026.tex",
+    "collective_statement_most_likely_to_succeed": "Upon collective review, the panel has determined that Candidate #1 (ASSERTIVE) is the most likely to succeed. This candidate strictly adheres to the mandatory drafting specifications outlined in the Waterfall Strategy Directive. Specifically, Candidate #1 is the only submission that explicitly cites both 37 CFR \u00a7 1.22(b) and MPEP \u00a7 509 when directing the Office of Finance to apply the $416.00 in unapplied deposit credits to the exact subset-sum optimized fees (Basic Filing Fee and Search Fee), thereby overriding default agency accounting and preventing stranded funds. Furthermore, the candidate successfully executes the preemptive formalities cure by filing a Substitute Specification under 37 CFR \u00a7 1.125 to excise embedded drawings, claims, and the problematic 'Statement of License Grant' to preserve Small Entity status. The mathematical integrity of the fresh tender ($868.00) is flawless, and the procedural posture is correctly framed as a superseding instrument.",
+    "unlikely_to_succeed_reasons": null,
+    "ats_alignment_assessment": "Candidate #1 perfectly aligns with the ATS pipeline assessment and the strict Path B conditional logic. It correctly identifies the $416.00 in unapplied credits, allocates $378.00 to the exact fee codes specified (4011 and 2111), and remits the remaining $868.00 for the outstanding base fees and the 2-month extension of time. It also fulfills the mandatory requirement to cite both 37 CFR \u00a7 1.22(b) and MPEP \u00a7 509, which the other candidates failed to do.",
+    "candidate_scores": [
+      {
+        "candidate": "ASSERTIVE/01__19639219-SUPPLEMENTAL-RESPONSE-10292026.tex",
+        "rank": 1,
+        "score": 100.0,
+        "cleanliness_and_arguments": "The document is exceptionally clean, well-structured, and legally precise. The arguments for fee allocation and the substitute specification are compelling and statutorily grounded.",
+        "risks_and_liabilities": "Minimal to zero risk. The strict adherence to the Knapsack optimization and the explicit citation of MPEP \u00a7 509 eliminates the risk of stranded funds or procedural abandonment.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "BALANCED/01__19639219-SUPPLEMENTAL-RESPONSE-10292026.tex",
+        "rank": 2,
+        "score": 85.0,
+        "cleanliness_and_arguments": "Well-written and structurally sound, but fails to include the mandatory citation to MPEP \u00a7 509 in the fee allocation section.",
+        "risks_and_liabilities": "Moderate risk. Omitting the MPEP \u00a7 509 citation could allow the Office of Finance to apply default accounting rules, potentially leading to stranded funds and a subsequent Notice of Fee Deficiency.",
+        "ats_points_addressed": false
+      },
+      {
+        "candidate": "COMPREHENSIVE/01__19639219-SUPPLEMENTAL-RESPONSE-10292026.tex",
+        "rank": 3,
+        "score": 85.0,
+        "cleanliness_and_arguments": "Comprehensive and clear, but similarly omits the critical MPEP \u00a7 509 citation required by the directive.",
+        "risks_and_liabilities": "Moderate risk of accounting misalignment due to the missing MPEP citation.",
+        "ats_points_addressed": false
+      },
+      {
+        "candidate": "CONCISE/01__19639219-SUPPLEMENTAL-RESPONSE-10292026.tex",
+        "rank": 4,
+        "score": 85.0,
+        "cleanliness_and_arguments": "Concise and direct, yet fails to follow the strict drafting mandate regarding MPEP \u00a7 509.",
+        "risks_and_liabilities": "Moderate risk of accounting misalignment due to the missing MPEP citation.",
+        "ats_points_addressed": false
+      },
+      {
+        "candidate": "EQUITABLE/01__19639219-SUPPLEMENTAL-RESPONSE-10292026.tex",
+        "rank": 5,
+        "score": 85.0,
+        "cleanliness_and_arguments": "Equitable tone, but suffers from the same fatal flaw as candidates 2-4 by omitting the MPEP \u00a7 509 citation.",
+        "risks_and_liabilities": "Moderate risk of accounting misalignment due to the missing MPEP citation.",
+        "ats_points_addressed": false
+      }
+    ]
+  },
+  "non_substantive_evaluations": {
+    "04__": {
+      "prefix": "04__",
+      "reference_document": "04__19561223-SUPPLEMENTAL-INVENTOR-DECLARATION-10112026.pdf",
+      "winner": "04__19639219-SUPPLEMENTAL-INVENTOR-DECLARATION-10292026.pdf",
+      "rankings": [
+        {
+          "filename": "04__19639219-SUPPLEMENTAL-INVENTOR-DECLARATION-10292026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19639219-10292026-072639-Supplemental/EQUITABLE/04__19639219-SUPPLEMENTAL-INVENTOR-DECLARATION-10292026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        },
+        {
+          "filename": "04__19639219-SUPPLEMENTAL-INVENTOR-DECLARATION-10292026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19639219-10292026-072639-Supplemental/CONCISE/04__19639219-SUPPLEMENTAL-INVENTOR-DECLARATION-10292026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 2
+        },
+        {
+          "filename": "04__19639219-SUPPLEMENTAL-INVENTOR-DECLARATION-10292026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19639219-10292026-072639-Supplemental/COMPREHENSIVE/04__19639219-SUPPLEMENTAL-INVENTOR-DECLARATION-10292026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 3
+        },
+        {
+          "filename": "04__19639219-SUPPLEMENTAL-INVENTOR-DECLARATION-10292026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19639219-10292026-072639-Supplemental/ASSERTIVE/04__19639219-SUPPLEMENTAL-INVENTOR-DECLARATION-10292026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 4
+        },
+        {
+          "filename": "04__19639219-SUPPLEMENTAL-INVENTOR-DECLARATION-10292026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19639219-10292026-072639-Supplemental/BALANCED/04__19639219-SUPPLEMENTAL-INVENTOR-DECLARATION-10292026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 5
+        }
+      ]
+    }
+  },
+  "winners": {
+    "01__": "ASSERTIVE/01__19639219-SUPPLEMENTAL-RESPONSE-10292026.tex",
+    "02__": "02__19639219-SUPPLEMENTAL-EXTENSION-OF-TIME-10292026.pdf",
+    "03__": "03__19639219-SUPPLEMENTAL-SUSPENSION-10292026.pdf",
+    "04__": "04__19639219-SUPPLEMENTAL-INVENTOR-DECLARATION-10292026.pdf",
+    "05__": "05__19639219-SUPPLEMENTAL-SUBSTITUTE-SPEC-CLEAN-10292026.pdf",
+    "06__": "06__19639219-SUPPLEMENTAL-SUBSTITUTE-SPEC-MARKED-10292026.pdf",
+    "07__": "07__19639219-SUPPLEMENTAL-DRAWINGS-10292026.pdf",
+    "08__": "08__19639219-SUPPLEMENTAL-CLAIMS-10292026.pdf",
+    "09__": "09__19639219-SUPPLEMENTAL-ABSTRACT-10292026.pdf"
+  },
+  "eval_json_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19639219/EVALS/10292026/20261029_072701.json",
+  "eval_html_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19639219/EVALS/10292026/20261029_072701.html"
+}

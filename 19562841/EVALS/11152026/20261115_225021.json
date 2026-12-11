@@ -1,0 +1,362 @@
+{
+  "application_number": "19562841",
+  "evaluation_timestamp": "20261115_225021",
+  "date": "11152026",
+  "substantive_evaluations": {
+    "prefix": "01__",
+    "document_type": "Substantive Transmittal / Response",
+    "evaluated_candidates": [
+      "ASSERTIVE/01__19562841-SUPPLEMENTAL-RESPONSE-11152026.tex",
+      "BALANCED/01__19562841-SUPPLEMENTAL-RESPONSE-11152026.tex",
+      "CONCISE/01__19562841-SUPPLEMENTAL-RESPONSE-11152026.tex",
+      "EQUITABLE/01__19562841-SUPPLEMENTAL-RESPONSE-11152026.tex",
+      "RIGOROUS/01__19562841-SUPPLEMENTAL-RESPONSE-11152026.tex"
+    ],
+    "winner": "BALANCED/01__19562841-SUPPLEMENTAL-RESPONSE-11152026.tex",
+    "collective_statement_most_likely_to_succeed": "The evaluated candidates present a strategic mutation from the ATS Knapsack directive by opting to pay the entire outstanding fee balance ($1,246.00) out-of-pocket while concurrently requesting a refund of the $416.00 in unapplied credits under 37 CFR \u00a7 1.26. While this deviates from the strict subset-sum allocation instruction, it is a legally sound, highly effective strategy that eliminates any risk of agency accounting errors, stranded funds, or abandonment due to misapplied credits. Furthermore, all candidates successfully execute the mandatory preemptive formalities curing by filing a Substitute Specification to excise embedded drawings, claims, and abstracts, and removing the License Grant statement to preserve Small Entity status. Candidate 2 (BALANCED) is selected as the most likely to succeed because its introductory phrasing ('respectfully submits this perfected, comprehensive response') aligns best with standard, professional USPTO practice, avoiding the overly aggressive tone of Candidate 1, the unnecessary equitable posturing of Candidate 4, and the potentially inaccurate citation to 37 CFR \u00a7 1.111 in Candidate 5 (which typically applies to merits Office actions rather than pre-examination formalities notices).",
+    "unlikely_to_succeed_reasons": "Although the strategy of paying all fees out-of-pocket and requesting a refund is legally viable and eliminates abandonment risk, it technically violates the strict drafting mandate of the ATS Waterfall Strategy Directive, which required explicit allocation of the unapplied credits to specific base fees. However, because all candidates adopted this same mutation and it does not violate federal statutes or 37 CFR, none are deemed 'unlikely to succeed' on legal merits, though they would fail a rigid ATS conformity check.",
+    "ats_alignment_assessment": "The candidates deviate from the ATS Waterfall Strategy Directive's Knapsack optimization by choosing not to apply the $416.00 in unapplied credits to the base fees. Instead, they pay the full $1,246.00 out-of-pocket and request a refund of the credits. However, they perfectly align with the core mandate to cure all cited deficiencies and execute the highly rewarded preemptive strike of filing a Substitute Specification to fix formatting issues and preserve Small Entity status.",
+    "candidate_scores": [
+      {
+        "candidate": "ASSERTIVE/01__19562841-SUPPLEMENTAL-RESPONSE-11152026.tex",
+        "rank": 3,
+        "score": 90.0,
+        "cleanliness_and_arguments": "The arguments are clean and legally sound, but the introductory phrasing ('hereby files... rigorously preserve') is slightly overly aggressive for a standard formalities response.",
+        "risks_and_liabilities": "Low risk. The out-of-pocket payment strategy ensures no abandonment due to fee shortfalls.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "BALANCED/01__19562841-SUPPLEMENTAL-RESPONSE-11152026.tex",
+        "rank": 1,
+        "score": 95.0,
+        "cleanliness_and_arguments": "Excellent, professional tone. 'Respectfully submits' is the standard and expected phrasing for USPTO correspondence. The legal strategy is clean and effective.",
+        "risks_and_liabilities": "Minimal risk. The preemptive curing of the specification and the clean accounting strategy provide maximum protection against procedural rejection.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "CONCISE/01__19562841-SUPPLEMENTAL-RESPONSE-11152026.tex",
+        "rank": 2,
+        "score": 92.0,
+        "cleanliness_and_arguments": "Very clean and direct, though slightly lacking the traditional deferential tone ('respectfully') expected in USPTO practice.",
+        "risks_and_liabilities": "Low risk. Identical legal strategy to the winning candidate.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "EQUITABLE/01__19562841-SUPPLEMENTAL-RESPONSE-11152026.tex",
+        "rank": 4,
+        "score": 88.0,
+        "cleanliness_and_arguments": "The phrase 'In the interest of administrative efficiency and equitable prosecution' is unnecessary fluff for a pre-examination formalities response.",
+        "risks_and_liabilities": "Low risk legally, but stylistic choices are suboptimal.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "RIGOROUS/01__19562841-SUPPLEMENTAL-RESPONSE-11152026.tex",
+        "rank": 5,
+        "score": 85.0,
+        "cleanliness_and_arguments": "Cites 37 CFR \u00a7 1.111, which is generally reserved for replies to Office actions on the merits, making it technically imprecise for a response to a pre-examination Notice to File Missing Parts.",
+        "risks_and_liabilities": "Slight risk of minor procedural confusion due to the citation of 1.111, though unlikely to cause abandonment.",
+        "ats_points_addressed": true
+      }
+    ]
+  },
+  "non_substantive_evaluations": {
+    "04__": {
+      "prefix": "04__",
+      "reference_document": "04__19561223-SUPPLEMENTAL-INVENTOR-DECLARATION-10112026.pdf",
+      "winner": "04__19562841-SUPPLEMENTAL-DECLARATION-11152026.pdf",
+      "rankings": [
+        {
+          "filename": "04__19562841-SUPPLEMENTAL-DECLARATION-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/EQUITABLE/04__19562841-SUPPLEMENTAL-DECLARATION-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        },
+        {
+          "filename": "04__19562841-SUPPLEMENTAL-DECLARATION-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/RIGOROUS/04__19562841-SUPPLEMENTAL-DECLARATION-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 2
+        },
+        {
+          "filename": "04__19562841-SUPPLEMENTAL-DECLARATION-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/CONCISE/04__19562841-SUPPLEMENTAL-DECLARATION-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 3
+        },
+        {
+          "filename": "04__19562841-SUPPLEMENTAL-DECLARATION-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/ASSERTIVE/04__19562841-SUPPLEMENTAL-DECLARATION-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 4
+        },
+        {
+          "filename": "04__19562841-SUPPLEMENTAL-DECLARATION-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/BALANCED/04__19562841-SUPPLEMENTAL-DECLARATION-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 5
+        }
+      ]
+    },
+    "05__": {
+      "prefix": "05__",
+      "reference_document": "application-Asynchronous-Optical-Computing-System.pdf",
+      "winner": "05__19562841-SUPPLEMENTAL-SPECIFICATION-11152026.pdf",
+      "rankings": [
+        {
+          "filename": "05__19562841-SUPPLEMENTAL-SPECIFICATION-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/EQUITABLE/05__19562841-SUPPLEMENTAL-SPECIFICATION-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        },
+        {
+          "filename": "05__19562841-SUPPLEMENTAL-SPECIFICATION-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/RIGOROUS/05__19562841-SUPPLEMENTAL-SPECIFICATION-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 2
+        },
+        {
+          "filename": "05__19562841-SUPPLEMENTAL-SPECIFICATION-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/CONCISE/05__19562841-SUPPLEMENTAL-SPECIFICATION-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 3
+        },
+        {
+          "filename": "05__19562841-SUPPLEMENTAL-SPECIFICATION-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/ASSERTIVE/05__19562841-SUPPLEMENTAL-SPECIFICATION-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 4
+        },
+        {
+          "filename": "05__19562841-SUPPLEMENTAL-SPECIFICATION-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/BALANCED/05__19562841-SUPPLEMENTAL-SPECIFICATION-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 5
+        }
+      ]
+    },
+    "06__": {
+      "prefix": "06__",
+      "reference_document": "application-Asynchronous-Optical-Computing-System.pdf",
+      "winner": "06__19562841-SUPPLEMENTAL-MARKUP-11152026.pdf",
+      "rankings": [
+        {
+          "filename": "06__19562841-SUPPLEMENTAL-MARKUP-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/EQUITABLE/06__19562841-SUPPLEMENTAL-MARKUP-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        },
+        {
+          "filename": "06__19562841-SUPPLEMENTAL-MARKUP-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/RIGOROUS/06__19562841-SUPPLEMENTAL-MARKUP-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 2
+        },
+        {
+          "filename": "06__19562841-SUPPLEMENTAL-MARKUP-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/CONCISE/06__19562841-SUPPLEMENTAL-MARKUP-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 3
+        },
+        {
+          "filename": "06__19562841-SUPPLEMENTAL-MARKUP-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/ASSERTIVE/06__19562841-SUPPLEMENTAL-MARKUP-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 4
+        },
+        {
+          "filename": "06__19562841-SUPPLEMENTAL-MARKUP-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/BALANCED/06__19562841-SUPPLEMENTAL-MARKUP-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 5
+        }
+      ]
+    },
+    "08__": {
+      "prefix": "08__",
+      "reference_document": "application-Asynchronous-Optical-Computing-System.pdf",
+      "winner": "08__19562841-SUPPLEMENTAL-CLAIMS-11152026.pdf",
+      "rankings": [
+        {
+          "filename": "08__19562841-SUPPLEMENTAL-CLAIMS-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/EQUITABLE/08__19562841-SUPPLEMENTAL-CLAIMS-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        },
+        {
+          "filename": "08__19562841-SUPPLEMENTAL-CLAIMS-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/RIGOROUS/08__19562841-SUPPLEMENTAL-CLAIMS-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 2
+        },
+        {
+          "filename": "08__19562841-SUPPLEMENTAL-CLAIMS-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/CONCISE/08__19562841-SUPPLEMENTAL-CLAIMS-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 3
+        },
+        {
+          "filename": "08__19562841-SUPPLEMENTAL-CLAIMS-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/ASSERTIVE/08__19562841-SUPPLEMENTAL-CLAIMS-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 4
+        },
+        {
+          "filename": "08__19562841-SUPPLEMENTAL-CLAIMS-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/BALANCED/08__19562841-SUPPLEMENTAL-CLAIMS-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 5
+        }
+      ]
+    },
+    "09__": {
+      "prefix": "09__",
+      "reference_document": "application-Asynchronous-Optical-Computing-System.pdf",
+      "winner": "09__19562841-SUPPLEMENTAL-ABSTRACT-11152026.pdf",
+      "rankings": [
+        {
+          "filename": "09__19562841-SUPPLEMENTAL-ABSTRACT-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/EQUITABLE/09__19562841-SUPPLEMENTAL-ABSTRACT-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        },
+        {
+          "filename": "09__19562841-SUPPLEMENTAL-ABSTRACT-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/RIGOROUS/09__19562841-SUPPLEMENTAL-ABSTRACT-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 2
+        },
+        {
+          "filename": "09__19562841-SUPPLEMENTAL-ABSTRACT-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/CONCISE/09__19562841-SUPPLEMENTAL-ABSTRACT-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 3
+        },
+        {
+          "filename": "09__19562841-SUPPLEMENTAL-ABSTRACT-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/ASSERTIVE/09__19562841-SUPPLEMENTAL-ABSTRACT-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 4
+        },
+        {
+          "filename": "09__19562841-SUPPLEMENTAL-ABSTRACT-11152026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562841-11152026-225010-Supplemental/BALANCED/09__19562841-SUPPLEMENTAL-ABSTRACT-11152026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 5
+        }
+      ]
+    }
+  },
+  "winners": {
+    "01__": "BALANCED/01__19562841-SUPPLEMENTAL-RESPONSE-11152026.tex",
+    "02__": "02__19562841-SUPPLEMENTAL-EXTENSION-11152026.pdf",
+    "03__": "03__19562841-SUPPLEMENTAL-SUSPENSION-11152026.pdf",
+    "04__": "04__19562841-SUPPLEMENTAL-DECLARATION-11152026.pdf",
+    "05__": "05__19562841-SUPPLEMENTAL-SPECIFICATION-11152026.pdf",
+    "06__": "06__19562841-SUPPLEMENTAL-MARKUP-11152026.pdf",
+    "07__": "07__19562841-SUPPLEMENTAL-DRAWINGS-11152026.pdf",
+    "08__": "08__19562841-SUPPLEMENTAL-CLAIMS-11152026.pdf",
+    "09__": "09__19562841-SUPPLEMENTAL-ABSTRACT-11152026.pdf"
+  },
+  "eval_json_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19562841/EVALS/11152026/20261115_225021.json",
+  "eval_html_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19562841/EVALS/11152026/20261115_225021.html"
+}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <PatentApplicationData>
     <FileHeader>
-        <FileCreationTimeStamp>2026-10-08</FileCreationTimeStamp>
+        <FileCreationTimeStamp>2026-12-11</FileCreationTimeStamp>
     </FileHeader>
     <CorrespondenceInfo>
         <CorrespondenceAddresses>
@@ -31,8 +31,8 @@
         <CustomerNumber>226458</CustomerNumber>
         <FilingDate>2026-09-09</FilingDate>
         <ExaminerName>
-            <FirstName>ANDREA</FirstName>
-            <LastName>BENNETT</LastName>
+            <FirstName>DEMARCO</FirstName>
+            <LastName>BELL</LastName>
         </ExaminerName>
         <InventionSubjectMatterType>UTL</InventionSubjectMatterType>
         <InventionTitle>DISTRIBUTED, CRYPTOGRAPHICALLY ANCHORED DEMORGAN GATEWAY FOR CROSS-DOCKET SYNCHRONIZATION AND IMMUTABLE RECORD-LOCKING ACROSS HETEROGENEOUS DATABASES</InventionTitle>
@@ -70,6 +70,10 @@
     </Inventors>
     <Applicants/>
     <FileContentHistories>
+        <FileContentHistory>
+            <TransactionDate>2026-11-30</TransactionDate>
+            <TransactionDescription>Applicant Has Filed a Verified Statement of Small Entity Status in Compliance with 37 CFR 1.27</TransactionDescription>
+        </FileContentHistory>
         <FileContentHistory>
             <TransactionDate>2026-09-30</TransactionDate>
             <TransactionDescription>Email Notification</TransactionDescription>
@@ -196,6 +200,13 @@
             <DocumentDescription>Email Notification</DocumentDescription>
             <FileWrapperDocumentCode>OA.EMAIL</FileWrapperDocumentCode>
             <MailRoomDate>2026-09-30</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Assertion of entitlement to small entity status via PC</DocumentDescription>
+            <FileWrapperDocumentCode>SES.REQ.PC</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-30</MailRoomDate>
             <PageQuantity>1</PageQuantity>
         </ImageFileWrapperDocument>
     </ImageFileWrapperList>

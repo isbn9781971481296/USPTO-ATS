@@ -1,0 +1,126 @@
+{
+  "application_number": "19658569",
+  "evaluation_timestamp": "20261022_235321",
+  "date": "10222026",
+  "substantive_evaluations": {
+    "prefix": "01__",
+    "document_type": "Substantive Transmittal / Response",
+    "evaluated_candidates": [
+      "10222026-SUPPLEMENTAL/01__19658569-SUPPLEMENTAL-RESPONSE-10222026.tex"
+    ],
+    "winner": "10222026-SUPPLEMENTAL/01__19658569-SUPPLEMENTAL-RESPONSE-10222026.tex",
+    "collective_statement_most_likely_to_succeed": "The candidate document is exceptionally well-drafted and strictly adheres to all statutory requirements, USPTO rules, and the provided directives. It successfully cures the outstanding deficiencies cited in the Notice to File Missing Parts and Notice of Incomplete Reply by submitting the required replacement drawings, perfected inventor declaration, and the necessary fees. Crucially, the candidate flawlessly executes the strict financial mandate (Waterfall Strategy Directive) by correctly identifying the $140.00 unapplied credit, applying $0.00 to base fees as instructed by the knapsack optimization, and accurately calculating the concurrent remittance of $1,356.00 (which includes a strategic $60 suspension fee). Furthermore, the candidate earns high praise for preemptively filing a Substitute Specification to excise embedded claims, abstract, drawings, and the problematic License Grant, thereby safeguarding the applicant's Small Entity status and ensuring compliance with 37 CFR 1.52/1.58/1.72.",
+    "unlikely_to_succeed_reasons": null,
+    "ats_alignment_assessment": "The candidate perfectly aligns with the ATS brief's core requirements. It addresses the missing fees, the 3-month extension of time, the replacement drawings, and the perfected inventor declaration. It also strictly follows the financial knapsack directive and preemptively cures specification formalities.",
+    "candidate_scores": [
+      {
+        "candidate": "10222026-SUPPLEMENTAL/01__19658569-SUPPLEMENTAL-RESPONSE-10222026.tex",
+        "rank": 1,
+        "score": 100.0,
+        "cleanliness_and_arguments": "The document is elegantly formatted in LaTeX, presenting clear, concise, and legally precise arguments. The itemization of cured defects and the explicit fee allocation waterfall are particularly well-structured and easy for an Examiner or Formalities Clerk to process.",
+        "risks_and_liabilities": "Minimal to zero risk. The strategic addition of a conditional suspension request (with its associated fee) is a valid procedural mutation that does not jeopardize the application. The strict adherence to the fee directive eliminates the risk of abandonment due to financial discrepancies.",
+        "ats_points_addressed": true
+      }
+    ]
+  },
+  "non_substantive_evaluations": {
+    "04__": {
+      "prefix": "04__",
+      "reference_document": "04__19561223-SUPPLEMENTAL-INVENTOR-DECLARATION-10112026.pdf",
+      "winner": "04__19658569-SUPPLEMENTAL-DECLARATION-10222026.pdf",
+      "rankings": [
+        {
+          "filename": "04__19658569-SUPPLEMENTAL-DECLARATION-10222026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19658569-10222026-235317-Supplemental/10222026-SUPPLEMENTAL/04__19658569-SUPPLEMENTAL-DECLARATION-10222026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        }
+      ]
+    },
+    "05__": {
+      "prefix": "05__",
+      "reference_document": "Encrypted-Data-Bus.pdf",
+      "winner": "05__19658569-SUPPLEMENTAL-SUBSTITUTE-SPECIFICATION-10222026.pdf",
+      "rankings": [
+        {
+          "filename": "05__19658569-SUPPLEMENTAL-SUBSTITUTE-SPECIFICATION-10222026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19658569-10222026-235317-Supplemental/10222026-SUPPLEMENTAL/05__19658569-SUPPLEMENTAL-SUBSTITUTE-SPECIFICATION-10222026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        }
+      ]
+    },
+    "06__": {
+      "prefix": "06__",
+      "reference_document": "Encrypted-Data-Bus.pdf",
+      "winner": "06__19658569-SUPPLEMENTAL-MARKED-UP-SPECIFICATION-10222026.pdf",
+      "rankings": [
+        {
+          "filename": "06__19658569-SUPPLEMENTAL-MARKED-UP-SPECIFICATION-10222026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19658569-10222026-235317-Supplemental/10222026-SUPPLEMENTAL/06__19658569-SUPPLEMENTAL-MARKED-UP-SPECIFICATION-10222026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        }
+      ]
+    },
+    "08__": {
+      "prefix": "08__",
+      "reference_document": "Encrypted-Data-Bus.pdf",
+      "winner": "08__19658569-SUPPLEMENTAL-CLAIMS-10222026.pdf",
+      "rankings": [
+        {
+          "filename": "08__19658569-SUPPLEMENTAL-CLAIMS-10222026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19658569-10222026-235317-Supplemental/10222026-SUPPLEMENTAL/08__19658569-SUPPLEMENTAL-CLAIMS-10222026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        }
+      ]
+    },
+    "09__": {
+      "prefix": "09__",
+      "reference_document": "Encrypted-Data-Bus.pdf",
+      "winner": "09__19658569-SUPPLEMENTAL-ABSTRACT-10222026.pdf",
+      "rankings": [
+        {
+          "filename": "09__19658569-SUPPLEMENTAL-ABSTRACT-10222026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19658569-10222026-235317-Supplemental/10222026-SUPPLEMENTAL/09__19658569-SUPPLEMENTAL-ABSTRACT-10222026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        }
+      ]
+    }
+  },
+  "winners": {
+    "01__": "10222026-SUPPLEMENTAL/01__19658569-SUPPLEMENTAL-RESPONSE-10222026.tex",
+    "02__": "02__19658569-SUPPLEMENTAL-EXTENSION-OF-TIME-10222026.pdf",
+    "03__": "03__19658569-SUPPLEMENTAL-SUSPENSION-10222026.pdf",
+    "04__": "04__19658569-SUPPLEMENTAL-DECLARATION-10222026.pdf",
+    "05__": "05__19658569-SUPPLEMENTAL-SUBSTITUTE-SPECIFICATION-10222026.pdf",
+    "06__": "06__19658569-SUPPLEMENTAL-MARKED-UP-SPECIFICATION-10222026.pdf",
+    "07__": "07__19658569-SUPPLEMENTAL-DRAWINGS-10222026.pdf",
+    "08__": "08__19658569-SUPPLEMENTAL-CLAIMS-10222026.pdf",
+    "09__": "09__19658569-SUPPLEMENTAL-ABSTRACT-10222026.pdf"
+  },
+  "eval_json_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19658569/EVALS/10222026/20261022_235321.json",
+  "eval_html_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19658569/EVALS/10222026/20261022_235321.html"
+}

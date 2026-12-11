@@ -1,0 +1,134 @@
+{
+  "application_number": "19700254",
+  "evaluation_timestamp": "20261109_155906",
+  "date": "11092026",
+  "substantive_evaluations": {
+    "prefix": "01__",
+    "document_type": "Substantive Transmittal / Response",
+    "evaluated_candidates": [
+      "ANALYTICAL/01__19700254-SUPPLEMENTAL-RESP-PRE-11092026.tex",
+      "ASSERTIVE/01__19700254-SUPPLEMENTAL-RESP-PRE-11092026.tex",
+      "BALANCED/01__19700254-SUPPLEMENTAL-RESP-PRE-11092026.tex",
+      "COMPREHENSIVE/01__19700254-SUPPLEMENTAL-RESP-PRE-11092026.tex",
+      "CONCISE/01__19700254-SUPPLEMENTAL-RESP-PRE-11092026.tex"
+    ],
+    "winner": "ANALYTICAL/01__19700254-SUPPLEMENTAL-RESP-PRE-11092026.tex",
+    "collective_statement_most_likely_to_succeed": "While Candidate #1 is selected as the 'best' among the provided options due to its accurate citation of 37 CFR \u00a7 1.136(a) for the extension of time (compared to Candidate #2's reliance on 35 U.S.C. \u00a7 133 or Candidate #5's lack of citation), it is ultimately unlikely to succeed. All candidates in this cluster suffer from a fatal defect: they completely ignore the mandatory Waterfall Strategy Directive regarding the application of $416.00 in existing credits. By remitting the full $1,306.00 and requesting a transfer of unapplied funds rather than explicitly applying the credits to the Examination Fee (Code 2311) under 37 CFR \u00a7 1.22(b) and MPEP \u00a7 509, the candidates violate the strict financial and mathematical integrity mandate, leading to automatic disqualification.",
+    "unlikely_to_succeed_reasons": "All candidates, including the selected Candidate #1, are fundamentally flawed and unlikely to succeed because they completely fail to comply with the strict WATERFALL STRATEGY DIRECTIVE. Specifically, none of the candidates request the application of the $416.00 unapplied credits toward the Examination fee (Code 2311, $352.00) citing 37 CFR \u00a7 1.22(b) and MPEP \u00a7 509. Instead, they all erroneously remit the full $1,306.00 out-of-pocket and attempt to transfer the unapplied fees to a deposit account via a Request for Reform, which directly violates the mandatory Knapsack subset-sum maximum utilization directive. This constitutes an automatic disqualification under the evaluation mandate.",
+    "ats_alignment_assessment": "The candidates successfully address the preemptive formalities curing by filing a Substitute Specification to excise embedded drawings and segregate claims/abstracts, which aligns with the mandate to preemptively cure 37 CFR 1.52/1.58/1.72 defects. However, they completely fail the critical financial alignment. The ATS brief and the Waterfall Strategy Directive explicitly required applying the $416.00 unapplied credit to specific base fees (Code 2311 for $352.00) to minimize stranded funds. The candidates ignore this, remitting fresh funds for all fees and requesting a refund/transfer, which is a direct violation of the strict financial mandate.",
+    "candidate_scores": [
+      {
+        "candidate": "ANALYTICAL/01__19700254-SUPPLEMENTAL-RESP-PRE-11092026.tex",
+        "rank": 1,
+        "score": 20.0,
+        "cleanliness_and_arguments": "The document is well-structured and correctly cites 37 CFR \u00a7 1.136(a) for the extension of time. The preemptive curing of formalities via a Substitute Specification is well-articulated.",
+        "risks_and_liabilities": "High risk of procedural rejection or abandonment due to the failure to properly apply the $416.00 credit as mandated, instead remitting the full amount and requesting a transfer.",
+        "ats_points_addressed": false
+      },
+      {
+        "candidate": "ASSERTIVE/01__19700254-SUPPLEMENTAL-RESP-PRE-11092026.tex",
+        "rank": 4,
+        "score": 15.0,
+        "cleanliness_and_arguments": "The document improperly relies on 35 U.S.C. \u00a7 133 for the extension of time instead of the specific regulatory mechanism under 37 CFR \u00a7 1.136(a).",
+        "risks_and_liabilities": "High risk of procedural rejection due to both the incorrect statutory citation for the extension of time and the fatal failure to follow the financial credit application directive.",
+        "ats_points_addressed": false
+      },
+      {
+        "candidate": "BALANCED/01__19700254-SUPPLEMENTAL-RESP-PRE-11092026.tex",
+        "rank": 2,
+        "score": 18.0,
+        "cleanliness_and_arguments": "Similar to Candidate #1, it correctly cites 37 CFR \u00a7 1.136(a) and clearly outlines the Substitute Specification changes.",
+        "risks_and_liabilities": "Shares the same fatal flaw as all other candidates regarding the complete disregard for the Waterfall Strategy Directive's financial instructions.",
+        "ats_points_addressed": false
+      },
+      {
+        "candidate": "COMPREHENSIVE/01__19700254-SUPPLEMENTAL-RESP-PRE-11092026.tex",
+        "rank": 3,
+        "score": 18.0,
+        "cleanliness_and_arguments": "Cites both 37 CFR \u00a7 1.136(a) and 35 U.S.C. \u00a7 133, which is slightly redundant but legally acceptable.",
+        "risks_and_liabilities": "Automatically disqualified due to the failure to apply the unapplied credits to the Examination fee as strictly mandated.",
+        "ats_points_addressed": false
+      },
+      {
+        "candidate": "CONCISE/01__19700254-SUPPLEMENTAL-RESP-PRE-11092026.tex",
+        "rank": 5,
+        "score": 15.0,
+        "cleanliness_and_arguments": "Fails to cite any statutory or regulatory basis for the extension of time in the closing paragraph.",
+        "risks_and_liabilities": "High risk due to lack of proper legal citations for the requested actions, compounded by the fatal financial allocation error.",
+        "ats_points_addressed": false
+      }
+    ]
+  },
+  "non_substantive_evaluations": {
+    "04__": {
+      "prefix": "04__",
+      "reference_document": "04__19561223-SUPPLEMENTAL-INVENTOR-DECLARATION-10112026.pdf",
+      "winner": "04__19700254-SUPPLEMENTAL-OATH-11092026.pdf",
+      "rankings": [
+        {
+          "filename": "04__19700254-SUPPLEMENTAL-OATH-11092026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19700254-11092026-155901-Supplemental/CONCISE/04__19700254-SUPPLEMENTAL-OATH-11092026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        },
+        {
+          "filename": "04__19700254-SUPPLEMENTAL-OATH-11092026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19700254-11092026-155901-Supplemental/ANALYTICAL/04__19700254-SUPPLEMENTAL-OATH-11092026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 2
+        },
+        {
+          "filename": "04__19700254-SUPPLEMENTAL-OATH-11092026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19700254-11092026-155901-Supplemental/COMPREHENSIVE/04__19700254-SUPPLEMENTAL-OATH-11092026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 3
+        },
+        {
+          "filename": "04__19700254-SUPPLEMENTAL-OATH-11092026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19700254-11092026-155901-Supplemental/ASSERTIVE/04__19700254-SUPPLEMENTAL-OATH-11092026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 4
+        },
+        {
+          "filename": "04__19700254-SUPPLEMENTAL-OATH-11092026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19700254-11092026-155901-Supplemental/BALANCED/04__19700254-SUPPLEMENTAL-OATH-11092026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 5
+        }
+      ]
+    }
+  },
+  "winners": {
+    "01__": "ANALYTICAL/01__19700254-SUPPLEMENTAL-RESP-PRE-11092026.tex",
+    "02__": "02__19700254-SUPPLEMENTAL-EXT-X-11092026.pdf",
+    "03__": "03__19700254-SUPPLEMENTAL-SUSP-REQ-11092026.pdf",
+    "04__": "04__19700254-SUPPLEMENTAL-OATH-11092026.pdf",
+    "05__": "05__19700254-SUPPLEMENTAL-SPEC-11092026.pdf",
+    "06__": "06__19700254-SUPPLEMENTAL-SPEC-MARKUP-11092026.pdf",
+    "07__": "07__19700254-SUPPLEMENTAL-DRW-11092026.pdf",
+    "08__": "08__19700254-SUPPLEMENTAL-CLM-11092026.pdf",
+    "09__": "09__19700254-SUPPLEMENTAL-ABST-11092026.pdf"
+  },
+  "eval_json_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19700254/EVALS/11092026/20261109_155906.json",
+  "eval_html_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19700254/EVALS/11092026/20261109_155906.html"
+}

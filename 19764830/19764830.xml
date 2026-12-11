@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <PatentApplicationData>
     <FileHeader>
-        <FileCreationTimeStamp>2026-10-08</FileCreationTimeStamp>
+        <FileCreationTimeStamp>2026-12-11</FileCreationTimeStamp>
     </FileHeader>
     <CorrespondenceInfo>
         <CorrespondenceAddresses>
@@ -27,12 +27,13 @@
         <ApplicationStatusCode>19</ApplicationStatusCode>
         <ApplicationStatusText>Application Undergoing Preexam Processing</ApplicationStatusText>
         <ApplicationStatusDate>2026-08-04</ApplicationStatusDate>
+        <AttorneyDocketNumber>CHASE_25-DCV-328122_No_7</AttorneyDocketNumber>
         <ConfirmationNumber>3038</ConfirmationNumber>
         <CustomerNumber>226458</CustomerNumber>
         <FilingDate>2026-08-04</FilingDate>
         <ExaminerName>
-            <FirstName>ANDREA</FirstName>
-            <LastName>BENNETT</LastName>
+            <FirstName>DEMARCO</FirstName>
+            <LastName>BELL</LastName>
         </ExaminerName>
         <InventionSubjectMatterType>UTL</InventionSubjectMatterType>
         <InventionTitle>HYBRID HIGH-RADIX PAPER-DIGITAL RECORD ARCHIVAL AND IMMUTABLE LEDGER SYSTEM</InventionTitle>
@@ -77,11 +78,21 @@
                 <ChildApplicationNumber>PCT/US26/39843</ChildApplicationNumber>
                 <ContinuityDescription>is a no data of</ContinuityDescription>
                 <FilingDate>2026-08-05</FilingDate>
+                <ApplicationStatusNumber>221</ApplicationStatusNumber>
+            </ChildContinuity>
+            <ChildContinuity>
+                <ParentApplicationNumber>19764830</ParentApplicationNumber>
+                <ChildApplicationNumber>19923204</ChildApplicationNumber>
+                <ContinuityDescription>is a Continuation in-part of</ContinuityDescription>
                 <ApplicationStatusNumber>19</ApplicationStatusNumber>
             </ChildContinuity>
         </ChildContinuityList>
     </Continuity>
     <FileContentHistories>
+        <FileContentHistory>
+            <TransactionDate>2026-12-02</TransactionDate>
+            <TransactionDescription>Information Disclosure Statement (IDS) Filed</TransactionDescription>
+        </FileContentHistory>
         <FileContentHistory>
             <TransactionDate>2026-09-29</TransactionDate>
             <TransactionDescription>Email Notification</TransactionDescription>
@@ -287,6 +298,34 @@
             <MailRoomDate>2026-09-29</MailRoomDate>
             <PageQuantity>1</PageQuantity>
         </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Information Disclosure Statement (IDS) Form (SB08)</DocumentDescription>
+            <FileWrapperDocumentCode>IDS</FileWrapperDocumentCode>
+            <MailRoomDate>2026-12-02</MailRoomDate>
+            <PageQuantity>2</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Electronic Filing System Acknowledgment Receipt</DocumentDescription>
+            <FileWrapperDocumentCode>N417</FileWrapperDocumentCode>
+            <MailRoomDate>2026-12-02</MailRoomDate>
+            <PageQuantity>2</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Transmittal Letter</DocumentDescription>
+            <FileWrapperDocumentCode>TRAN.LET</FileWrapperDocumentCode>
+            <MailRoomDate>2026-12-02</MailRoomDate>
+            <PageQuantity>3</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>2</DocumentCategory>
+            <DocumentDescription>Non Patent Literature</DocumentDescription>
+            <FileWrapperDocumentCode>NPL</FileWrapperDocumentCode>
+            <MailRoomDate>2026-12-02</MailRoomDate>
+            <PageQuantity>24</PageQuantity>
+        </ImageFileWrapperDocument>
     </ImageFileWrapperList>
     <ForeignPriorities/>
     <SupplementalContents>
@@ -347,15 +386,6 @@
     <Fees>
         <Fee>
             <AccountingDate>2026-08-04</AccountingDate>
-            <FeeCode>2462</FeeCode>
-            <FeeAmount>180</FeeAmount>
-            <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>180</TotalAmount>
-            <MailroomDate>2026-08-04</MailroomDate>
-            <PaymentMethod>CC</PaymentMethod>
-        </Fee>
-        <Fee>
-            <AccountingDate>2026-08-04</AccountingDate>
             <FeeCode>4011</FeeCode>
             <FeeAmount>70</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
@@ -365,10 +395,19 @@
         </Fee>
         <Fee>
             <AccountingDate>2026-08-04</AccountingDate>
-            <FeeCode>2311</FeeCode>
-            <FeeAmount>352</FeeAmount>
+            <FeeCode>2462</FeeCode>
+            <FeeAmount>180</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>352</TotalAmount>
+            <TotalAmount>180</TotalAmount>
+            <MailroomDate>2026-08-04</MailroomDate>
+            <PaymentMethod>CC</PaymentMethod>
+        </Fee>
+        <Fee>
+            <AccountingDate>2026-08-04</AccountingDate>
+            <FeeCode>2111</FeeCode>
+            <FeeAmount>308</FeeAmount>
+            <FeeQuantity>1</FeeQuantity>
+            <TotalAmount>308</TotalAmount>
             <MailroomDate>2026-08-04</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>
@@ -383,10 +422,10 @@
         </Fee>
         <Fee>
             <AccountingDate>2026-08-04</AccountingDate>
-            <FeeCode>2111</FeeCode>
-            <FeeAmount>308</FeeAmount>
+            <FeeCode>2311</FeeCode>
+            <FeeAmount>352</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>308</TotalAmount>
+            <TotalAmount>352</TotalAmount>
             <MailroomDate>2026-08-04</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>

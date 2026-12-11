@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <PatentApplicationData>
     <FileHeader>
-        <FileCreationTimeStamp>2026-10-08</FileCreationTimeStamp>
+        <FileCreationTimeStamp>2026-12-11</FileCreationTimeStamp>
     </FileHeader>
     <CorrespondenceInfo>
         <CorrespondenceAddresses>
@@ -31,8 +31,8 @@
         <CustomerNumber>226458</CustomerNumber>
         <FilingDate>2026-03-11</FilingDate>
         <ExaminerName>
-            <FirstName>ANDREA</FirstName>
-            <LastName>BENNETT</LastName>
+            <FirstName>DEMARCO</FirstName>
+            <LastName>BELL</LastName>
         </ExaminerName>
         <InventionSubjectMatterType>UTL</InventionSubjectMatterType>
         <InventionTitle>METHOD FOR PERFORMANCE BENCHMARKING FOR PARALLEL ARCHITECTURES</InventionTitle>
@@ -381,6 +381,41 @@
             <MailRoomDate>2026-10-06</MailRoomDate>
             <PageQuantity>1</PageQuantity>
         </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Electronic Filing System Acknowledgment Receipt</DocumentDescription>
+            <FileWrapperDocumentCode>N417</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-06</MailRoomDate>
+            <PageQuantity>2</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Refund Request</DocumentDescription>
+            <FileWrapperDocumentCode>RFN.REQ</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-06</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Refund Approved</DocumentDescription>
+            <FileWrapperDocumentCode>RFNA</FileWrapperDocumentCode>
+            <MailRoomDate>2026-12-08</MailRoomDate>
+            <PageQuantity>2</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>2</DocumentCategory>
+            <DocumentDescription>Miscellaneous Internal Document</DocumentDescription>
+            <FileWrapperDocumentCode>IMIS</FileWrapperDocumentCode>
+            <MailRoomDate>2026-12-08</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Processed Request for Refund</DocumentDescription>
+            <FileWrapperDocumentCode>IRFND</FileWrapperDocumentCode>
+            <MailRoomDate>2026-12-08</MailRoomDate>
+            <PageQuantity>2</PageQuantity>
+        </ImageFileWrapperDocument>
     </ImageFileWrapperList>
     <ForeignPriorities/>
     <SupplementalContents>
@@ -450,15 +485,6 @@
         </Fee>
         <Fee>
             <AccountingDate>2026-07-24</AccountingDate>
-            <FeeCode>3806</FeeCode>
-            <FeeAmount>56</FeeAmount>
-            <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>56</TotalAmount>
-            <MailroomDate>2026-07-24</MailroomDate>
-            <PaymentMethod>CC</PaymentMethod>
-        </Fee>
-        <Fee>
-            <AccountingDate>2026-07-24</AccountingDate>
             <FeeCode>3051</FeeCode>
             <FeeAmount>34</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
@@ -467,12 +493,12 @@
             <PaymentMethod>CC</PaymentMethod>
         </Fee>
         <Fee>
-            <AccountingDate>2026-03-11</AccountingDate>
-            <FeeCode>3111</FeeCode>
-            <FeeAmount>154</FeeAmount>
+            <AccountingDate>2026-07-24</AccountingDate>
+            <FeeCode>3806</FeeCode>
+            <FeeAmount>56</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>154</TotalAmount>
-            <MailroomDate>2026-03-11</MailroomDate>
+            <TotalAmount>56</TotalAmount>
+            <MailroomDate>2026-07-24</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>
         <Fee>
@@ -481,6 +507,15 @@
             <FeeAmount>86</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
             <TotalAmount>86</TotalAmount>
+            <MailroomDate>2026-03-11</MailroomDate>
+            <PaymentMethod>CC</PaymentMethod>
+        </Fee>
+        <Fee>
+            <AccountingDate>2026-03-11</AccountingDate>
+            <FeeCode>3111</FeeCode>
+            <FeeAmount>154</FeeAmount>
+            <FeeQuantity>1</FeeQuantity>
+            <TotalAmount>154</TotalAmount>
             <MailroomDate>2026-03-11</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>

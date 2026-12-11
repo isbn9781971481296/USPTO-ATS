@@ -1,0 +1,133 @@
+{
+  "application_number": "19764830",
+  "evaluation_timestamp": "20261202_095406",
+  "date": "12022026",
+  "substantive_evaluations": {
+    "prefix": "01__",
+    "document_type": "Substantive Transmittal / Response",
+    "evaluated_candidates": [
+      "ASSERTIVE/01__19764830-RESPONSE-12022026.tex",
+      "BALANCED/01__19764830-RESPONSE-12022026.tex",
+      "CONCISE/01__19764830-RESPONSE-12022026.tex",
+      "EXHAUSTIVE/01__19764830-RESPONSE-12022026.tex",
+      "RIGOROUS/01__19764830-RESPONSE-12022026.tex"
+    ],
+    "winner": "RIGOROUS/01__19764830-RESPONSE-12022026.tex",
+    "collective_statement_most_likely_to_succeed": "Candidate 5 (RIGOROUS) and Candidate 4 (EXHAUSTIVE) are identical and present the most legally robust and comprehensive response. They explicitly cite 37 CFR \u00a7 1.125(b) and MPEP \u00a7 608.01(q) for the substitute specification's 'no new matter' certification, and 35 U.S.C. \u00a7 133 and 37 CFR \u00a7 1.136(a)(2) for the extension of time and avoidance of statutory abandonment. The document perfectly executes the preemptive formalities curing by excising the embedded drawings, segregating the claims and abstract, and deleting the 'Conditional Sovereign License Grant' to preserve Small Entity status. Furthermore, it strictly adheres to the Waterfall Strategy Directive by correctly identifying $0.00 in unapplied deposit credits and remitting the exact required fresh funds ($276 for the extension, $60 for suspension, and $68 for the late filing surcharge) without any prohibited partial payments or unauthorized credit allocations.",
+    "unlikely_to_succeed_reasons": null,
+    "ats_alignment_assessment": "All candidates align well with the ATS brief by addressing the pre-examination deficiencies (embedded drawings, claims/abstract not on separate sheets) and preemptively excising the 'Conditional Sovereign License Grant' to protect Small Entity status. They also correctly request a two-month extension of time and pay the required fees. The RIGOROUS/EXHAUSTIVE candidates provide the best statutory alignment by including precise MPEP and CFR citations.",
+    "candidate_scores": [
+      {
+        "candidate": "RIGOROUS/01__19764830-RESPONSE-12022026.tex",
+        "rank": 1,
+        "score": 98.0,
+        "cleanliness_and_arguments": "Highly professional, clean, and legally exhaustive. The inclusion of MPEP \u00a7 608.01(q) and 37 CFR \u00a7 1.136(a)(2) citations provides a bulletproof statutory basis for the procedural actions taken.",
+        "risks_and_liabilities": "Minimal risk. The document perfectly complies with all USPTO rules and the strict financial directives.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "EXHAUSTIVE/01__19764830-RESPONSE-12022026.tex",
+        "rank": 1,
+        "score": 98.0,
+        "cleanliness_and_arguments": "Identical to the RIGOROUS candidate. Highly professional and legally exhaustive.",
+        "risks_and_liabilities": "Minimal risk, identical to RIGOROUS.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "ASSERTIVE/01__19764830-RESPONSE-12022026.tex",
+        "rank": 3,
+        "score": 95.0,
+        "cleanliness_and_arguments": "Strong and assertive, but lacks the specific MPEP \u00a7 608.01(q) and 37 CFR \u00a7 1.136(a)(2) citations found in the top candidates.",
+        "risks_and_liabilities": "Low risk. Effectively cures deficiencies and follows financial directives.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "BALANCED/01__19764830-RESPONSE-12022026.tex",
+        "rank": 4,
+        "score": 90.0,
+        "cleanliness_and_arguments": "Well-balanced but omits the explicit statement that the procedural changes fully satisfy 37 CFR \u00a7 1.125(b).",
+        "risks_and_liabilities": "Low risk, but slightly less robust in its statutory certifications compared to the top candidates.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "CONCISE/01__19764830-RESPONSE-12022026.tex",
+        "rank": 5,
+        "score": 85.0,
+        "cleanliness_and_arguments": "Too brief in certain sections. Omits the rationale for reaffirming Small Entity status and the statutory abandonment prevention language.",
+        "risks_and_liabilities": "Slightly higher risk of ambiguity, though still legally sufficient to cure the defects.",
+        "ats_points_addressed": true
+      }
+    ]
+  },
+  "non_substantive_evaluations": {
+    "04__": {
+      "prefix": "04__",
+      "reference_document": "04__19561223-SUPPLEMENTAL-INVENTOR-DECLARATION-10112026.pdf",
+      "winner": "04__19764830-DECLARATION-12022026.pdf",
+      "rankings": [
+        {
+          "filename": "04__19764830-DECLARATION-12022026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19764830-12022026-095401-RESPONSE/EXHAUSTIVE/04__19764830-DECLARATION-12022026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        },
+        {
+          "filename": "04__19764830-DECLARATION-12022026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19764830-12022026-095401-RESPONSE/RIGOROUS/04__19764830-DECLARATION-12022026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 2
+        },
+        {
+          "filename": "04__19764830-DECLARATION-12022026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19764830-12022026-095401-RESPONSE/CONCISE/04__19764830-DECLARATION-12022026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 3
+        },
+        {
+          "filename": "04__19764830-DECLARATION-12022026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19764830-12022026-095401-RESPONSE/ASSERTIVE/04__19764830-DECLARATION-12022026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 4
+        },
+        {
+          "filename": "04__19764830-DECLARATION-12022026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19764830-12022026-095401-RESPONSE/BALANCED/04__19764830-DECLARATION-12022026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 5
+        }
+      ]
+    }
+  },
+  "winners": {
+    "01__": "RIGOROUS/01__19764830-RESPONSE-12022026.tex",
+    "02__": "02__19764830-EXTENSION-OF-TIME-12022026.pdf",
+    "03__": "03__19764830-SUSPENSION-12022026.pdf",
+    "04__": "04__19764830-DECLARATION-12022026.pdf",
+    "05__": "05__19764830-SUBSTITUTE-SPECIFICATION-12022026.pdf",
+    "06__": "06__19764830-MARKED-UP-SPECIFICATION-12022026.pdf",
+    "07__": "07__19764830-DRAWINGS-12022026.pdf",
+    "08__": "08__19764830-CLAIMS-12022026.pdf"
+  },
+  "eval_json_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19764830/EVALS/12022026/20261202_095406.json",
+  "eval_html_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19764830/EVALS/12022026/20261202_095406.html"
+}

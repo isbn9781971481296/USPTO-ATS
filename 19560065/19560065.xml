@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <PatentApplicationData>
     <FileHeader>
-        <FileCreationTimeStamp>2026-10-17</FileCreationTimeStamp>
+        <FileCreationTimeStamp>2026-11-10</FileCreationTimeStamp>
     </FileHeader>
     <CorrespondenceInfo>
         <CorrespondenceAddresses>
@@ -31,8 +31,9 @@
         <CustomerNumber>226458</CustomerNumber>
         <FilingDate>2026-03-08</FilingDate>
         <ExaminerName>
-            <FirstName>DEMETRIUS</FirstName>
-            <LastName>JONES</LastName>
+            <FirstName>MICHAEL</FirstName>
+            <MiddleName>CHRISTIAN</MiddleName>
+            <LastName>KANTZ</LastName>
         </ExaminerName>
         <InventionSubjectMatterType>UTL</InventionSubjectMatterType>
         <InventionTitle>AUTONOMOUS ROBOTIC DATA LOGISTICS SYSTEM</InventionTitle>
@@ -71,6 +72,22 @@
     <Applicants/>
     <FileContentHistories>
         <FileContentHistory>
+            <TransactionDate>2026-11-10</TransactionDate>
+            <TransactionDescription>Email Notification</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2026-11-10</TransactionDate>
+            <TransactionDescription>Notice of Incomplete Reply</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2026-11-10</TransactionDate>
+            <TransactionDescription>Mail Pre-Exam Notice</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2026-08-02</TransactionDate>
+            <TransactionDescription>PGPubs early publication request</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
             <TransactionDate>2026-10-05</TransactionDate>
             <TransactionDescription>Email Notification</TransactionDescription>
         </FileContentHistory>
@@ -101,10 +118,6 @@
         <FileContentHistory>
             <TransactionDate>2026-09-04</TransactionDate>
             <TransactionDescription>Mail Pre-Exam Notice</TransactionDescription>
-        </FileContentHistory>
-        <FileContentHistory>
-            <TransactionDate>2026-08-02</TransactionDate>
-            <TransactionDescription>PGPubs early publication request</TransactionDescription>
         </FileContentHistory>
         <FileContentHistory>
             <TransactionDate>2026-08-02</TransactionDate>
@@ -366,6 +379,27 @@
             <MailRoomDate>2026-10-10</MailRoomDate>
             <PageQuantity>2</PageQuantity>
         </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Notice of Incomplete Reply</DocumentDescription>
+            <FileWrapperDocumentCode>NT.INC.REPLY</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-10</MailRoomDate>
+            <PageQuantity>3</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>2</DocumentCategory>
+            <DocumentDescription>Fee Worksheet (SB06)</DocumentDescription>
+            <FileWrapperDocumentCode>WFEE</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-10</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Email Notification</DocumentDescription>
+            <FileWrapperDocumentCode>OA.EMAIL</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-10</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
     </ImageFileWrapperList>
     <ForeignPriorities/>
     <SupplementalContents>
@@ -453,15 +487,6 @@
         </Fee>
         <Fee>
             <AccountingDate>2026-03-09</AccountingDate>
-            <FeeCode>3311</FeeCode>
-            <FeeAmount>176</FeeAmount>
-            <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>176</TotalAmount>
-            <MailroomDate>2026-03-08</MailroomDate>
-            <PaymentMethod>CC</PaymentMethod>
-        </Fee>
-        <Fee>
-            <AccountingDate>2026-03-09</AccountingDate>
             <FeeCode>3111</FeeCode>
             <FeeAmount>154</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
@@ -475,6 +500,15 @@
             <FeeAmount>86</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
             <TotalAmount>86</TotalAmount>
+            <MailroomDate>2026-03-08</MailroomDate>
+            <PaymentMethod>CC</PaymentMethod>
+        </Fee>
+        <Fee>
+            <AccountingDate>2026-03-09</AccountingDate>
+            <FeeCode>3311</FeeCode>
+            <FeeAmount>176</FeeAmount>
+            <FeeQuantity>1</FeeQuantity>
+            <TotalAmount>176</TotalAmount>
             <MailroomDate>2026-03-08</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>

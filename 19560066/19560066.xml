@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <PatentApplicationData>
     <FileHeader>
-        <FileCreationTimeStamp>2026-10-08</FileCreationTimeStamp>
+        <FileCreationTimeStamp>2026-11-27</FileCreationTimeStamp>
     </FileHeader>
     <CorrespondenceInfo>
         <CorrespondenceAddresses>
@@ -31,8 +31,8 @@
         <CustomerNumber>226458</CustomerNumber>
         <FilingDate>2026-03-08</FilingDate>
         <ExaminerName>
-            <FirstName>ANDREA</FirstName>
-            <LastName>BENNETT</LastName>
+            <FirstName>ABIGAIL</FirstName>
+            <LastName>MITCHELL</LastName>
         </ExaminerName>
         <InventionSubjectMatterType>UTL</InventionSubjectMatterType>
         <InventionTitle>ASYNCHRONOUS PHYSICAL DATA LOGISTICS NETWORK</InventionTitle>
@@ -381,6 +381,48 @@
             <MailRoomDate>2026-09-29</MailRoomDate>
             <PageQuantity>1</PageQuantity>
         </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>0</DocumentCategory>
+            <DocumentDescription>Refund Request</DocumentDescription>
+            <FileWrapperDocumentCode>RFN.REQ</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-06</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Electronic Filing System Acknowledgment Receipt</DocumentDescription>
+            <FileWrapperDocumentCode>N417</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-06</MailRoomDate>
+            <PageQuantity>2</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Refund Approved</DocumentDescription>
+            <FileWrapperDocumentCode>RFNA</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-17</MailRoomDate>
+            <PageQuantity>2</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Refund Approved</DocumentDescription>
+            <FileWrapperDocumentCode>RFNA</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-17</MailRoomDate>
+            <PageQuantity>2</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>2</DocumentCategory>
+            <DocumentDescription>Miscellaneous Internal Document</DocumentDescription>
+            <FileWrapperDocumentCode>IMIS</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-18</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Processed Request for Refund</DocumentDescription>
+            <FileWrapperDocumentCode>IRFND</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-18</MailRoomDate>
+            <PageQuantity>2</PageQuantity>
+        </ImageFileWrapperDocument>
     </ImageFileWrapperList>
     <ForeignPriorities/>
     <SupplementalContents>
@@ -450,6 +492,15 @@
         </Fee>
         <Fee>
             <AccountingDate>2026-07-27</AccountingDate>
+            <FeeCode>3806</FeeCode>
+            <FeeAmount>56</FeeAmount>
+            <FeeQuantity>1</FeeQuantity>
+            <TotalAmount>56</TotalAmount>
+            <MailroomDate>2026-07-26</MailroomDate>
+            <PaymentMethod>CC</PaymentMethod>
+        </Fee>
+        <Fee>
+            <AccountingDate>2026-07-27</AccountingDate>
             <FeeCode>3051</FeeCode>
             <FeeAmount>34</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
@@ -458,12 +509,12 @@
             <PaymentMethod>CC</PaymentMethod>
         </Fee>
         <Fee>
-            <AccountingDate>2026-07-27</AccountingDate>
-            <FeeCode>3806</FeeCode>
-            <FeeAmount>56</FeeAmount>
+            <AccountingDate>2026-03-09</AccountingDate>
+            <FeeCode>3054</FeeCode>
+            <FeeAmount>86</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>56</TotalAmount>
-            <MailroomDate>2026-07-26</MailroomDate>
+            <TotalAmount>86</TotalAmount>
+            <MailroomDate>2026-03-08</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>
         <Fee>
@@ -481,15 +532,6 @@
             <FeeAmount>154</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
             <TotalAmount>154</TotalAmount>
-            <MailroomDate>2026-03-08</MailroomDate>
-            <PaymentMethod>CC</PaymentMethod>
-        </Fee>
-        <Fee>
-            <AccountingDate>2026-03-09</AccountingDate>
-            <FeeCode>3054</FeeCode>
-            <FeeAmount>86</FeeAmount>
-            <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>86</TotalAmount>
             <MailroomDate>2026-03-08</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>

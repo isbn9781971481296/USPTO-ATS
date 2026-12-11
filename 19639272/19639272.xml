@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <PatentApplicationData>
     <FileHeader>
-        <FileCreationTimeStamp>2026-10-20</FileCreationTimeStamp>
+        <FileCreationTimeStamp>2026-11-27</FileCreationTimeStamp>
     </FileHeader>
     <CorrespondenceInfo>
         <CorrespondenceAddresses>
@@ -24,19 +24,21 @@
     </CorrespondenceInfo>
     <ApplicationBibliographicData>
         <ApplicationNumber>19639272</ApplicationNumber>
-        <ApplicationStatusCode>19</ApplicationStatusCode>
-        <ApplicationStatusText>Application Undergoing Preexam Processing</ApplicationStatusText>
-        <ApplicationStatusDate>2026-04-05</ApplicationStatusDate>
+        <ApplicationStatusCode>17</ApplicationStatusCode>
+        <ApplicationStatusText>Sent to Classification contractor</ApplicationStatusText>
+        <ApplicationStatusDate>2026-11-19</ApplicationStatusDate>
         <ConfirmationNumber>3988</ConfirmationNumber>
         <CustomerNumber>226458</CustomerNumber>
         <FilingDate>2026-04-05</FilingDate>
         <ExaminerName>
-            <FirstName>RACHEL</FirstName>
-            <MiddleName>LAUREN</MiddleName>
-            <LastName>ROTH</LastName>
+            <FirstName>ABIGAIL</FirstName>
+            <LastName>MITCHELL</LastName>
         </ExaminerName>
         <InventionSubjectMatterType>UTL</InventionSubjectMatterType>
         <InventionTitle>Adaptive High-Radix and Parametric Troposcatter Communication System</InventionTitle>
+        <Publications>
+            <Publication/>
+        </Publications>
         <IsPublic>false</IsPublic>
     </ApplicationBibliographicData>
     <Inventors>
@@ -71,6 +73,36 @@
     </Inventors>
     <Applicants/>
     <FileContentHistories>
+        <FileContentHistory>
+            <TransactionDate>2026-11-20</TransactionDate>
+            <TransactionDescription>Email Notification</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2026-11-19</TransactionDate>
+            <TransactionDescription>Sent to Classification Contractor</TransactionDescription>
+            <StatusNumber>17</StatusNumber>
+            <StatusDescription>Sent to Classification contractor</StatusDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2026-11-19</TransactionDate>
+            <TransactionDescription>FITF set to YES - revise initial setting</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2026-10-20</TransactionDate>
+            <TransactionDescription>Patent Term Adjustment - Ready for Examination</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2026-11-20</TransactionDate>
+            <TransactionDescription>Application Is Now Complete</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2026-11-20</TransactionDate>
+            <TransactionDescription>Mail Pre-Exam Notice</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2026-11-20</TransactionDate>
+            <TransactionDescription>Filing Receipt - Updated</TransactionDescription>
+        </FileContentHistory>
         <FileContentHistory>
             <TransactionDate>2026-08-13</TransactionDate>
             <TransactionDescription>Email Notification</TransactionDescription>
@@ -374,6 +406,27 @@
             <MailRoomDate>2026-10-20</MailRoomDate>
             <PageQuantity>2</PageQuantity>
         </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>2</DocumentCategory>
+            <DocumentDescription>Fee Worksheet (SB06)</DocumentDescription>
+            <FileWrapperDocumentCode>WFEE</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-20</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Filing Receipt</DocumentDescription>
+            <FileWrapperDocumentCode>APP.FILE.REC</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-20</MailRoomDate>
+            <PageQuantity>3</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Email Notification</DocumentDescription>
+            <FileWrapperDocumentCode>OA.EMAIL</FileWrapperDocumentCode>
+            <MailRoomDate>2026-11-20</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
     </ImageFileWrapperList>
     <ForeignPriorities/>
     <SupplementalContents>
@@ -434,19 +487,19 @@
     <Fees>
         <Fee>
             <AccountingDate>2026-10-20</AccountingDate>
-            <FeeCode>2830</FeeCode>
-            <FeeAmount>60</FeeAmount>
+            <FeeCode>2311</FeeCode>
+            <FeeAmount>352</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>60</TotalAmount>
+            <TotalAmount>352</TotalAmount>
             <MailroomDate>2026-10-20</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>
         <Fee>
             <AccountingDate>2026-10-20</AccountingDate>
-            <FeeCode>2253</FeeCode>
-            <FeeAmount>542</FeeAmount>
+            <FeeCode>2830</FeeCode>
+            <FeeAmount>60</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>542</TotalAmount>
+            <TotalAmount>60</TotalAmount>
             <MailroomDate>2026-10-20</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>
@@ -461,10 +514,10 @@
         </Fee>
         <Fee>
             <AccountingDate>2026-10-20</AccountingDate>
-            <FeeCode>2311</FeeCode>
-            <FeeAmount>352</FeeAmount>
+            <FeeCode>2253</FeeCode>
+            <FeeAmount>542</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>352</TotalAmount>
+            <TotalAmount>542</TotalAmount>
             <MailroomDate>2026-10-20</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>
@@ -506,19 +559,19 @@
         </Fee>
         <Fee>
             <AccountingDate>2026-04-06</AccountingDate>
-            <FeeCode>3111</FeeCode>
-            <FeeAmount>154</FeeAmount>
+            <FeeCode>3311</FeeCode>
+            <FeeAmount>176</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>154</TotalAmount>
+            <TotalAmount>176</TotalAmount>
             <MailroomDate>2026-04-05</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>
         <Fee>
             <AccountingDate>2026-04-06</AccountingDate>
-            <FeeCode>3311</FeeCode>
-            <FeeAmount>176</FeeAmount>
+            <FeeCode>3111</FeeCode>
+            <FeeAmount>154</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>176</TotalAmount>
+            <TotalAmount>154</TotalAmount>
             <MailroomDate>2026-04-05</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>

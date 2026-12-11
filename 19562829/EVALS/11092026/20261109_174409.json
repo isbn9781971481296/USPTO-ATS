@@ -1,0 +1,134 @@
+{
+  "application_number": "19562829",
+  "evaluation_timestamp": "20261109_174409",
+  "date": "11092026",
+  "substantive_evaluations": {
+    "prefix": "01__",
+    "document_type": "Substantive Transmittal / Response",
+    "evaluated_candidates": [
+      "ASSERTIVE/01__19562829-SUPPLEMENTAL-RESPONSE-11092026.tex",
+      "BALANCED/01__19562829-SUPPLEMENTAL-RESPONSE-11092026.tex",
+      "COMPREHENSIVE/01__19562829-SUPPLEMENTAL-RESPONSE-11092026.tex",
+      "CONCISE/01__19562829-SUPPLEMENTAL-RESPONSE-11092026.tex",
+      "RIGOROUS/01__19562829-SUPPLEMENTAL-RESPONSE-11092026.tex"
+    ],
+    "winner": "CONCISE/01__19562829-SUPPLEMENTAL-RESPONSE-11092026.tex",
+    "collective_statement_most_likely_to_succeed": "Candidate 4 (Concise) is selected as the most appropriate among the set because it presents the necessary procedural statements clearly and professionally, avoiding the unnecessary and overly dramatic adjectives found in the other candidates. Statutorily, the strategy employed across all candidates\u2014paying the full outstanding fee balance ($1,246.00) out of pocket and requesting a refund of the $416.00 unapplied credit under 37 CFR 1.26\u2014is a legally bulletproof method to prevent abandonment. It completely bypasses the risk of the Office of Finance failing to properly apply the credits. Furthermore, it successfully cures the missing parts and preemptively files a Substitute Specification to clean up the formalities (excising embedded drawings, claims, and abstract), which is highly rewarded.",
+    "unlikely_to_succeed_reasons": "While legally viable and statutorily sound under 37 CFR, it must be noted that ALL candidates in this set deviate from the strict internal 'WATERFALL STRATEGY DIRECTIVE: PATH B'. The directive explicitly mandated that the response formally request the application of the $416.00 credit to Fee Codes 4011 ($70) and 2111 ($308) using the Knapsack optimization, and remit only the net balance of $868.00. By ignoring this directive, paying the gross amount, and requesting a refund, the candidates execute a 'strategic mutation'. Because this mutation does not hallucinate credits, does not attempt illegal partial payments, and does not allocate credits to unauthorized fees (it simply bypasses credit application entirely), it does not trigger automatic disqualification and succeeds on its statutory merits, though it ignores the ATS optimization.",
+    "ats_alignment_assessment": "The candidates successfully align with the ATS assessment regarding the identification of the missing fees, the extension of time required, and the need to cure the formalities (including the preemptive Substitute Specification). However, they completely diverge from the ATS Knapsack credit allocation strategy, opting instead for a full fresh-funds payment and a refund request.",
+    "candidate_scores": [
+      {
+        "candidate": "CONCISE/01__19562829-SUPPLEMENTAL-RESPONSE-11092026.tex",
+        "rank": 1,
+        "score": 90.0,
+        "cleanliness_and_arguments": "Clean, professional, and concise. Avoids the hyperbolic language present in the other candidates while executing a legally sound, risk-averse fee payment strategy.",
+        "risks_and_liabilities": "Statutorily low risk of abandonment since all fees are paid in fresh funds, guaranteeing compliance. Deviates from the ATS Knapsack directive, but does so in a legally permissible manner.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "BALANCED/01__19562829-SUPPLEMENTAL-RESPONSE-11092026.tex",
+        "rank": 2,
+        "score": 85.0,
+        "cleanliness_and_arguments": "Slightly more verbose than the concise version, using terms like 'complete and balanced resolution', but otherwise identical in legal strategy.",
+        "risks_and_liabilities": "Same as Candidate 4; statutorily sound but ignores the Knapsack optimization.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "COMPREHENSIVE/01__19562829-SUPPLEMENTAL-RESPONSE-11092026.tex",
+        "rank": 3,
+        "score": 80.0,
+        "cleanliness_and_arguments": "Uses unnecessary filler words ('comprehensive and definitive resolution') which add no legal value.",
+        "risks_and_liabilities": "Same as Candidate 4.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "RIGOROUS/01__19562829-SUPPLEMENTAL-RESPONSE-11092026.tex",
+        "rank": 4,
+        "score": 75.0,
+        "cleanliness_and_arguments": "Uses overly strong language ('meticulous and exhaustive resolution', 'absolute compliance') that is unnecessary for a standard USPTO transmittal.",
+        "risks_and_liabilities": "Same as Candidate 4.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "ASSERTIVE/01__19562829-SUPPLEMENTAL-RESPONSE-11092026.tex",
+        "rank": 5,
+        "score": 70.0,
+        "cleanliness_and_arguments": "Too aggressive in tone ('rigorous and definitive resolution'). The legal strategy is identical, but the stylistic presentation is less professional.",
+        "risks_and_liabilities": "Same as Candidate 4.",
+        "ats_points_addressed": true
+      }
+    ]
+  },
+  "non_substantive_evaluations": {
+    "04__": {
+      "prefix": "04__",
+      "reference_document": "04__19561223-SUPPLEMENTAL-INVENTOR-DECLARATION-10112026.pdf",
+      "winner": "04__19562829-SUPPLEMENTAL-INVENTOR-DECLARATION-11092026.pdf",
+      "rankings": [
+        {
+          "filename": "04__19562829-SUPPLEMENTAL-INVENTOR-DECLARATION-11092026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562829-11092026-174404-Supplemental/RIGOROUS/04__19562829-SUPPLEMENTAL-INVENTOR-DECLARATION-11092026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        },
+        {
+          "filename": "04__19562829-SUPPLEMENTAL-INVENTOR-DECLARATION-11092026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562829-11092026-174404-Supplemental/CONCISE/04__19562829-SUPPLEMENTAL-INVENTOR-DECLARATION-11092026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 2
+        },
+        {
+          "filename": "04__19562829-SUPPLEMENTAL-INVENTOR-DECLARATION-11092026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562829-11092026-174404-Supplemental/COMPREHENSIVE/04__19562829-SUPPLEMENTAL-INVENTOR-DECLARATION-11092026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 3
+        },
+        {
+          "filename": "04__19562829-SUPPLEMENTAL-INVENTOR-DECLARATION-11092026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562829-11092026-174404-Supplemental/ASSERTIVE/04__19562829-SUPPLEMENTAL-INVENTOR-DECLARATION-11092026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 4
+        },
+        {
+          "filename": "04__19562829-SUPPLEMENTAL-INVENTOR-DECLARATION-11092026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19562829-11092026-174404-Supplemental/BALANCED/04__19562829-SUPPLEMENTAL-INVENTOR-DECLARATION-11092026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 5
+        }
+      ]
+    }
+  },
+  "winners": {
+    "01__": "CONCISE/01__19562829-SUPPLEMENTAL-RESPONSE-11092026.tex",
+    "02__": "02__19562829-SUPPLEMENTAL-EXTENSION-OF-TIME-11092026.pdf",
+    "03__": "03__19562829-SUPPLEMENTAL-SUSPENSION-11092026.pdf",
+    "04__": "04__19562829-SUPPLEMENTAL-INVENTOR-DECLARATION-11092026.pdf",
+    "05__": "05__19562829-SUPPLEMENTAL-SUBSTITUTE-SPEC-11092026.pdf",
+    "06__": "06__19562829-SUPPLEMENTAL-MARKED-UP-SPEC-11092026.pdf",
+    "07__": "07__19562829-SUPPLEMENTAL-DRAWINGS-11092026.pdf",
+    "08__": "08__19562829-SUPPLEMENTAL-CLAIMS-11092026.pdf",
+    "09__": "09__19562829-SUPPLEMENTAL-ABSTRACT-11092026.pdf"
+  },
+  "eval_json_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19562829/EVALS/11092026/20261109_174409.json",
+  "eval_html_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19562829/EVALS/11092026/20261109_174409.html"
+}

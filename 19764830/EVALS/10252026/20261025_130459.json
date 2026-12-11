@@ -1,0 +1,134 @@
+{
+  "application_number": "19764830",
+  "evaluation_timestamp": "20261025_130459",
+  "date": "10252026",
+  "substantive_evaluations": {
+    "prefix": "01__",
+    "document_type": "Substantive Transmittal / Response",
+    "evaluated_candidates": [
+      "ASSERTIVE/01__19764830-RESPONSE-10252026.tex",
+      "BALANCED/01__19764830-RESPONSE-10252026.tex",
+      "CONCISE/01__19764830-RESPONSE-10252026.tex",
+      "EXHAUSTIVE/01__19764830-RESPONSE-10252026.tex",
+      "RIGOROUS/01__19764830-RESPONSE-10252026.tex"
+    ],
+    "winner": "EXHAUSTIVE/01__19764830-RESPONSE-10252026.tex",
+    "collective_statement_most_likely_to_succeed": "Candidate 4 (EXHAUSTIVE) is selected as the most likely to succeed because it provides a comprehensive and legally sound response to the Notice to File Corrected Application Papers. It correctly reaffirms Small Entity status under 37 CFR 1.27 and cites MPEP 509.02. It preemptively cures the formal defects by submitting a Substitute Specification to excise embedded drawings, claims, and abstract, and removes the non-compliant 'Conditional Sovereign License Grant' paragraph to preserve Small Entity status. Furthermore, it accurately reflects the fee record by confirming that the base fees were fully satisfied on August 4, 2026, avoiding the erroneous double-payment suggested by the Waterfall Directive's outstanding balance list, while correctly remitting the $60.00 processing fee for the conditional request for suspension.",
+    "unlikely_to_succeed_reasons": "While the candidates correctly avoided double-paying the base fees that were already satisfied on August 4, 2026, they technically deviated from the strict drafting mandate of the Waterfall Directive which required noting the outstanding balances for concurrent remittance and citing 37 CFR 1.22(b) and MPEP 509. However, since following the directive would have resulted in an erroneous double payment of $902.00, the candidates' factual accuracy regarding the fee record is legally preferable.",
+    "ats_alignment_assessment": "The candidate perfectly aligns with the ATS brief's primary recommendation to file a response to the Notice to File Corrected Application Papers by October 27, 2026. It successfully executes the preemptive formalities curing by filing a Substitute Specification to excise embedded claims, abstracts, and drawings, which is a highly rewarded preemptive strike. It also correctly maintains the Small Entity posture.",
+    "candidate_scores": [
+      {
+        "candidate": "EXHAUSTIVE/01__19764830-RESPONSE-10252026.tex",
+        "rank": 1,
+        "score": 95.0,
+        "cleanliness_and_arguments": "The arguments are clean, exhaustive, and well-supported by statutory citations (e.g., 37 CFR 1.125, 1.58(a), 1.72(b), 1.75(h), and MPEP 509.02).",
+        "risks_and_liabilities": "Low risk. The candidate correctly identifies that the base fees were already paid, avoiding unnecessary financial liability, and comprehensively cures all structural defects.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "RIGOROUS/01__19764830-RESPONSE-10252026.tex",
+        "rank": 2,
+        "score": 95.0,
+        "cleanliness_and_arguments": "Identical to the Exhaustive candidate, presenting rigorous and well-supported arguments.",
+        "risks_and_liabilities": "Low risk, identical to the Exhaustive candidate.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "BALANCED/01__19764830-RESPONSE-10252026.tex",
+        "rank": 3,
+        "score": 90.0,
+        "cleanliness_and_arguments": "Well-balanced and clear, but lacks the specific citation to MPEP 509.02 for fee calculation.",
+        "risks_and_liabilities": "Low risk. Effectively cures defects and accurately reports the fee status.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "ASSERTIVE/01__19764830-RESPONSE-10252026.tex",
+        "rank": 4,
+        "score": 88.0,
+        "cleanliness_and_arguments": "Assertive tone ('ensuring absolute compliance') is acceptable but slightly less professional than the Exhaustive candidate.",
+        "risks_and_liabilities": "Low risk. Cures defects and accurately reports the fee status.",
+        "ats_points_addressed": true
+      },
+      {
+        "candidate": "CONCISE/01__19764830-RESPONSE-10252026.tex",
+        "rank": 5,
+        "score": 85.0,
+        "cleanliness_and_arguments": "Concise and to the point, but lacks the detailed transitional phrases and citations that make the Exhaustive candidate stronger.",
+        "risks_and_liabilities": "Low risk. Cures defects and accurately reports the fee status.",
+        "ats_points_addressed": true
+      }
+    ]
+  },
+  "non_substantive_evaluations": {
+    "04__": {
+      "prefix": "04__",
+      "reference_document": "04__19561223-SUPPLEMENTAL-INVENTOR-DECLARATION-10112026.pdf",
+      "winner": "04__19764830-DECLARATION-10252026.pdf",
+      "rankings": [
+        {
+          "filename": "04__19764830-DECLARATION-10252026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19764830-10252026-130453-RESPONSE/EXHAUSTIVE/04__19764830-DECLARATION-10252026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        },
+        {
+          "filename": "04__19764830-DECLARATION-10252026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19764830-10252026-130453-RESPONSE/RIGOROUS/04__19764830-DECLARATION-10252026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 2
+        },
+        {
+          "filename": "04__19764830-DECLARATION-10252026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19764830-10252026-130453-RESPONSE/CONCISE/04__19764830-DECLARATION-10252026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 3
+        },
+        {
+          "filename": "04__19764830-DECLARATION-10252026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19764830-10252026-130453-RESPONSE/ASSERTIVE/04__19764830-DECLARATION-10252026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 4
+        },
+        {
+          "filename": "04__19764830-DECLARATION-10252026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19764830-10252026-130453-RESPONSE/BALANCED/04__19764830-DECLARATION-10252026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 5
+        }
+      ]
+    }
+  },
+  "winners": {
+    "01__": "EXHAUSTIVE/01__19764830-RESPONSE-10252026.tex",
+    "02__": "02__19764830-PETITION-EOT-10252026.pdf",
+    "03__": "03__19764830-SUSPENSION-10252026.pdf",
+    "04__": "04__19764830-DECLARATION-10252026.pdf",
+    "05__": "05__19764830-SPECIFICATION-10252026.pdf",
+    "06__": "06__19764830-MARKED-UP-SPEC-10252026.pdf",
+    "07__": "07__19764830-DRAWINGS-10252026.pdf",
+    "08__": "08__19764830-CLAIMS-10252026.pdf",
+    "09__": "09__19764830-ABSTRACT-10252026.pdf"
+  },
+  "eval_json_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19764830/EVALS/10252026/20261025_130459.json",
+  "eval_html_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19764830/EVALS/10252026/20261025_130459.html"
+}

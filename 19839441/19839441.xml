@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <PatentApplicationData>
     <FileHeader>
-        <FileCreationTimeStamp>2026-10-14</FileCreationTimeStamp>
+        <FileCreationTimeStamp>2026-11-03</FileCreationTimeStamp>
     </FileHeader>
     <CorrespondenceInfo>
         <CorrespondenceAddresses>
@@ -29,10 +29,10 @@
         <ApplicationStatusDate>2026-10-14</ApplicationStatusDate>
         <ConfirmationNumber>6414</ConfirmationNumber>
         <CustomerNumber>226458</CustomerNumber>
+        <FilingDate>2026-10-14</FilingDate>
         <ExaminerName>
-            <FirstName>ROGER</FirstName>
-            <MiddleName>LEE</MiddleName>
-            <LastName>STONE</LastName>
+            <FirstName>SHANNON</FirstName>
+            <LastName>JOHNSON</LastName>
         </ExaminerName>
         <InventionSubjectMatterType>UTL</InventionSubjectMatterType>
         <InventionTitle>HIGH-RADIX PARAMETRIC ULTRA-WIDE CRYPTOGRAPHIC HASHING ARCHITECTURE</InventionTitle>
@@ -70,6 +70,38 @@
     </Inventors>
     <Applicants/>
     <FileContentHistories>
+        <FileContentHistory>
+            <TransactionDate>2026-10-28</TransactionDate>
+            <TransactionDescription>Email Notification</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2026-10-27</TransactionDate>
+            <TransactionDescription>Application ready for PDX access by participating foreign offices</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2026-10-14</TransactionDate>
+            <TransactionDescription>Applicants have given acceptable permission for participating foreign</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2026-10-14</TransactionDate>
+            <TransactionDescription>PTO/SB/69-Authorize EPO Access to Search Results</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2026-10-28</TransactionDate>
+            <TransactionDescription>Notice Mailed--Application Incomplete--Filing Date Assigned</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2026-10-28</TransactionDate>
+            <TransactionDescription>Mail Pre-Exam Notice</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2026-10-28</TransactionDate>
+            <TransactionDescription>Filing Receipt</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2026-10-27</TransactionDate>
+            <TransactionDescription>Applicant Has Filed a Verified Statement of Small Entity Status in Compliance with 37 CFR 1.27</TransactionDescription>
+        </FileContentHistory>
         <FileContentHistory>
             <TransactionDate>2026-10-14</TransactionDate>
             <TransactionDescription>Entity Status Set To Undiscounted (Initial Default Setting or Status Change)</TransactionDescription>
@@ -130,6 +162,41 @@
             <FileWrapperDocumentCode>N417</FileWrapperDocumentCode>
             <MailRoomDate>2026-10-14</MailRoomDate>
             <PageQuantity>2</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>2</DocumentCategory>
+            <DocumentDescription>Fee Worksheet (SB06)</DocumentDescription>
+            <FileWrapperDocumentCode>WFEE</FileWrapperDocumentCode>
+            <MailRoomDate>2026-10-28</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Notice to File Missing Parts</DocumentDescription>
+            <FileWrapperDocumentCode>NTC.MISS.PRT</FileWrapperDocumentCode>
+            <MailRoomDate>2026-10-28</MailRoomDate>
+            <PageQuantity>2</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Filing Receipt</DocumentDescription>
+            <FileWrapperDocumentCode>APP.FILE.REC</FileWrapperDocumentCode>
+            <MailRoomDate>2026-10-28</MailRoomDate>
+            <PageQuantity>3</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Welcome Letter from USPTO Director and Deputy Director</DocumentDescription>
+            <FileWrapperDocumentCode>WELCOME.LET</FileWrapperDocumentCode>
+            <MailRoomDate>2026-10-28</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Email Notification</DocumentDescription>
+            <FileWrapperDocumentCode>OA.EMAIL</FileWrapperDocumentCode>
+            <MailRoomDate>2026-10-28</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
         </ImageFileWrapperDocument>
     </ImageFileWrapperList>
     <ForeignPriorities/>

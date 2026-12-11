@@ -1,0 +1,133 @@
+{
+  "application_number": "19645371",
+  "evaluation_timestamp": "20261109_130052",
+  "date": "11092026",
+  "substantive_evaluations": {
+    "prefix": "01__",
+    "document_type": "Substantive Transmittal / Response",
+    "evaluated_candidates": [
+      "ASSERTIVE/01__19645371-SUPPLEMENTAL-RESPONSE-11092026.tex",
+      "BALANCED/01__19645371-SUPPLEMENTAL-RESPONSE-11092026.tex",
+      "COMPREHENSIVE/01__19645371-SUPPLEMENTAL-RESPONSE-11092026.tex",
+      "CONCISE/01__19645371-SUPPLEMENTAL-RESPONSE-11092026.tex",
+      "RIGOROUS/01__19645371-SUPPLEMENTAL-RESPONSE-11092026.tex"
+    ],
+    "winner": "ASSERTIVE/01__19645371-SUPPLEMENTAL-RESPONSE-11092026.tex",
+    "collective_statement_most_likely_to_succeed": "None of the candidates are likely to succeed because they all fundamentally fail to follow the mandatory Waterfall Strategy Directive. Candidate 1 is selected merely as a representative baseline among identical failures. All candidates ignore the explicit instruction to apply the $416.00 in unapplied credits to specific base fees (Code 4011 and Code 2111) using the Knapsack subset-sum optimization. Instead, they attempt to pay all fees out of pocket ($1,306.00) and request a refund of the credits, which directly violates the strict financial and mathematical integrity mandate.",
+    "unlikely_to_succeed_reasons": "All candidates are automatically disqualified for failing the strict financial mandate. They do not apply the $416.00 unapplied credits to the Basic Filing Fee ($70) and Search Fee ($308) as explicitly required by the Waterfall Strategy Directive. Furthermore, they fail to cite 37 CFR 1.22(b) and MPEP 509. They also hallucinate a $60 processing fee for suspension (Code 2830) which was not authorized by the Knapsack optimizer or the ATS brief.",
+    "ats_alignment_assessment": "The candidates successfully address the preemptive formalities (substitute specification to excise embedded drawings, claims, and abstract) which is highly rewarded. However, they completely fail the financial strategy outlined in the ATS brief and the strict Waterfall Strategy Directive, rendering the submissions fatally flawed.",
+    "candidate_scores": [
+      {
+        "candidate": "ASSERTIVE/01__19645371-SUPPLEMENTAL-RESPONSE-11092026.tex",
+        "rank": 1,
+        "score": 20.0,
+        "cleanliness_and_arguments": "The document is well-formatted and correctly addresses the preemptive formalities by filing a Substitute Specification. However, the financial arguments are completely contrary to the required strategy.",
+        "risks_and_liabilities": "High risk of procedural rejection or abandonment due to failure to properly allocate unapplied credits as mandated, and unauthorized payment of a suspension fee.",
+        "ats_points_addressed": false
+      },
+      {
+        "candidate": "BALANCED/01__19645371-SUPPLEMENTAL-RESPONSE-11092026.tex",
+        "rank": 2,
+        "score": 20.0,
+        "cleanliness_and_arguments": "Similar to Candidate 1, the formalities are addressed but the financial section is fatally flawed.",
+        "risks_and_liabilities": "High risk due to financial mandate violation.",
+        "ats_points_addressed": false
+      },
+      {
+        "candidate": "COMPREHENSIVE/01__19645371-SUPPLEMENTAL-RESPONSE-11092026.tex",
+        "rank": 3,
+        "score": 20.0,
+        "cleanliness_and_arguments": "Identical fatal flaws in the fee settlement section.",
+        "risks_and_liabilities": "High risk due to financial mandate violation.",
+        "ats_points_addressed": false
+      },
+      {
+        "candidate": "CONCISE/01__19645371-SUPPLEMENTAL-RESPONSE-11092026.tex",
+        "rank": 4,
+        "score": 20.0,
+        "cleanliness_and_arguments": "Identical fatal flaws in the fee settlement section.",
+        "risks_and_liabilities": "High risk due to financial mandate violation.",
+        "ats_points_addressed": false
+      },
+      {
+        "candidate": "RIGOROUS/01__19645371-SUPPLEMENTAL-RESPONSE-11092026.tex",
+        "rank": 5,
+        "score": 20.0,
+        "cleanliness_and_arguments": "Identical fatal flaws in the fee settlement section.",
+        "risks_and_liabilities": "High risk due to financial mandate violation.",
+        "ats_points_addressed": false
+      }
+    ]
+  },
+  "non_substantive_evaluations": {
+    "04__": {
+      "prefix": "04__",
+      "reference_document": "04__19561223-SUPPLEMENTAL-INVENTOR-DECLARATION-10112026.pdf",
+      "winner": "04__19645371-SUPPLEMENTAL-DECLARATION-11092026.pdf",
+      "rankings": [
+        {
+          "filename": "04__19645371-SUPPLEMENTAL-DECLARATION-11092026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19645371-11092026-130048-Supplemental/RIGOROUS/04__19645371-SUPPLEMENTAL-DECLARATION-11092026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        },
+        {
+          "filename": "04__19645371-SUPPLEMENTAL-DECLARATION-11092026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19645371-11092026-130048-Supplemental/CONCISE/04__19645371-SUPPLEMENTAL-DECLARATION-11092026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 2
+        },
+        {
+          "filename": "04__19645371-SUPPLEMENTAL-DECLARATION-11092026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19645371-11092026-130048-Supplemental/COMPREHENSIVE/04__19645371-SUPPLEMENTAL-DECLARATION-11092026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 3
+        },
+        {
+          "filename": "04__19645371-SUPPLEMENTAL-DECLARATION-11092026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19645371-11092026-130048-Supplemental/ASSERTIVE/04__19645371-SUPPLEMENTAL-DECLARATION-11092026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 4
+        },
+        {
+          "filename": "04__19645371-SUPPLEMENTAL-DECLARATION-11092026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19645371-11092026-130048-Supplemental/BALANCED/04__19645371-SUPPLEMENTAL-DECLARATION-11092026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 5
+        }
+      ]
+    }
+  },
+  "winners": {
+    "01__": "ASSERTIVE/01__19645371-SUPPLEMENTAL-RESPONSE-11092026.tex",
+    "02__": "02__19645371-SUPPLEMENTAL-EXTENSION-11092026.pdf",
+    "03__": "03__19645371-SUPPLEMENTAL-SUSPENSION-11092026.pdf",
+    "04__": "04__19645371-SUPPLEMENTAL-DECLARATION-11092026.pdf",
+    "05__": "05__19645371-SUPPLEMENTAL-SPEC-CLEAN-11092026.pdf",
+    "06__": "06__19645371-SUPPLEMENTAL-SPEC-MARKED-11092026.pdf",
+    "07__": "07__19645371-SUPPLEMENTAL-DRAWINGS-11092026.pdf",
+    "08__": "08__19645371-SUPPLEMENTAL-CLAIMS-11092026.pdf"
+  },
+  "eval_json_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19645371/EVALS/11092026/20261109_130052.json",
+  "eval_html_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19645371/EVALS/11092026/20261109_130052.html"
+}
