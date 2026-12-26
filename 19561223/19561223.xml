@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <PatentApplicationData>
     <FileHeader>
-        <FileCreationTimeStamp>2026-11-27</FileCreationTimeStamp>
+        <FileCreationTimeStamp>2026-12-21</FileCreationTimeStamp>
     </FileHeader>
     <CorrespondenceInfo>
         <CorrespondenceAddresses>
@@ -24,9 +24,9 @@
     </CorrespondenceInfo>
     <ApplicationBibliographicData>
         <ApplicationNumber>19561223</ApplicationNumber>
-        <ApplicationStatusCode>30</ApplicationStatusCode>
-        <ApplicationStatusText>Docketed New Case - Ready for Examination</ApplicationStatusText>
-        <ApplicationStatusDate>2026-11-26</ApplicationStatusDate>
+        <ApplicationStatusCode>140</ApplicationStatusCode>
+        <ApplicationStatusText>Prosecution Suspended/Delayed</ApplicationStatusText>
+        <ApplicationStatusDate>2026-12-21</ApplicationStatusDate>
         <ConfirmationNumber>1850</ConfirmationNumber>
         <CustomerNumber>226458</CustomerNumber>
         <FilingDate>2026-03-09</FilingDate>
@@ -76,6 +76,20 @@
     </Inventors>
     <Applicants/>
     <FileContentHistories>
+        <FileContentHistory>
+            <TransactionDate>2026-12-21</TransactionDate>
+            <TransactionDescription>Email Notification</TransactionDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2026-12-21</TransactionDate>
+            <TransactionDescription>Mail Letter Suspending Prosecution at Applicant's Request</TransactionDescription>
+            <StatusNumber>140</StatusNumber>
+            <StatusDescription>Prosecution Suspended/Delayed</StatusDescription>
+        </FileContentHistory>
+        <FileContentHistory>
+            <TransactionDate>2026-12-16</TransactionDate>
+            <TransactionDescription>Suspension Letter- Applicant Initiated</TransactionDescription>
+        </FileContentHistory>
         <FileContentHistory>
             <TransactionDate>2026-11-26</TransactionDate>
             <TransactionDescription>Case Docketed to Examiner in GAU</TransactionDescription>
@@ -473,8 +487,8 @@
         </ImageFileWrapperDocument>
         <ImageFileWrapperDocument>
             <DocumentCategory>0</DocumentCategory>
-            <DocumentDescription>Letter Requesting Suspension of Action</DocumentDescription>
-            <FileWrapperDocumentCode>M856</FileWrapperDocumentCode>
+            <DocumentDescription>Miscellaneous Incoming Letter</DocumentDescription>
+            <FileWrapperDocumentCode>LET.</FileWrapperDocumentCode>
             <MailRoomDate>2026-10-11</MailRoomDate>
             <PageQuantity>2</PageQuantity>
         </ImageFileWrapperDocument>
@@ -536,8 +550,8 @@
         </ImageFileWrapperDocument>
         <ImageFileWrapperDocument>
             <DocumentCategory>0</DocumentCategory>
-            <DocumentDescription>Letter Requesting Suspension of Action</DocumentDescription>
-            <FileWrapperDocumentCode>M856</FileWrapperDocumentCode>
+            <DocumentDescription>Miscellaneous Incoming Letter</DocumentDescription>
+            <FileWrapperDocumentCode>LET.</FileWrapperDocumentCode>
             <MailRoomDate>2026-10-19</MailRoomDate>
             <PageQuantity>1</PageQuantity>
         </ImageFileWrapperDocument>
@@ -618,6 +632,20 @@
             <MailRoomDate>2026-10-28</MailRoomDate>
             <PageQuantity>1</PageQuantity>
         </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Letter of Suspension - Applicant Initiated</DocumentDescription>
+            <FileWrapperDocumentCode>AISP</FileWrapperDocumentCode>
+            <MailRoomDate>2026-12-21</MailRoomDate>
+            <PageQuantity>3</PageQuantity>
+        </ImageFileWrapperDocument>
+        <ImageFileWrapperDocument>
+            <DocumentCategory>1</DocumentCategory>
+            <DocumentDescription>Email Notification</DocumentDescription>
+            <FileWrapperDocumentCode>OA.EMAIL</FileWrapperDocumentCode>
+            <MailRoomDate>2026-12-21</MailRoomDate>
+            <PageQuantity>1</PageQuantity>
+        </ImageFileWrapperDocument>
     </ImageFileWrapperList>
     <ForeignPriorities/>
     <SupplementalContents>
@@ -678,10 +706,37 @@
     <Fees>
         <Fee>
             <AccountingDate>2026-10-13</AccountingDate>
+            <FeeCode>2311</FeeCode>
+            <FeeAmount>352</FeeAmount>
+            <FeeQuantity>1</FeeQuantity>
+            <TotalAmount>352</TotalAmount>
+            <MailroomDate>2026-10-11</MailroomDate>
+            <PaymentMethod>CC</PaymentMethod>
+        </Fee>
+        <Fee>
+            <AccountingDate>2026-10-13</AccountingDate>
+            <FeeCode>2111</FeeCode>
+            <FeeAmount>308</FeeAmount>
+            <FeeQuantity>1</FeeQuantity>
+            <TotalAmount>308</TotalAmount>
+            <MailroomDate>2026-10-11</MailroomDate>
+            <PaymentMethod>CC</PaymentMethod>
+        </Fee>
+        <Fee>
+            <AccountingDate>2026-10-13</AccountingDate>
             <FeeCode>4011</FeeCode>
             <FeeAmount>70</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
             <TotalAmount>70</TotalAmount>
+            <MailroomDate>2026-10-11</MailroomDate>
+            <PaymentMethod>CC</PaymentMethod>
+        </Fee>
+        <Fee>
+            <AccountingDate>2026-10-13</AccountingDate>
+            <FeeCode>2830</FeeCode>
+            <FeeAmount>60</FeeAmount>
+            <FeeQuantity>1</FeeQuantity>
+            <TotalAmount>60</TotalAmount>
             <MailroomDate>2026-10-11</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>
@@ -696,24 +751,6 @@
         </Fee>
         <Fee>
             <AccountingDate>2026-10-13</AccountingDate>
-            <FeeCode>2054</FeeCode>
-            <FeeAmount>172</FeeAmount>
-            <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>172</TotalAmount>
-            <MailroomDate>2026-10-11</MailroomDate>
-            <PaymentMethod>CC</PaymentMethod>
-        </Fee>
-        <Fee>
-            <AccountingDate>2026-10-13</AccountingDate>
-            <FeeCode>2830</FeeCode>
-            <FeeAmount>60</FeeAmount>
-            <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>60</TotalAmount>
-            <MailroomDate>2026-10-11</MailroomDate>
-            <PaymentMethod>CC</PaymentMethod>
-        </Fee>
-        <Fee>
-            <AccountingDate>2026-10-13</AccountingDate>
             <FeeCode>2830</FeeCode>
             <FeeAmount>60</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
@@ -723,19 +760,10 @@
         </Fee>
         <Fee>
             <AccountingDate>2026-10-13</AccountingDate>
-            <FeeCode>2111</FeeCode>
-            <FeeAmount>308</FeeAmount>
+            <FeeCode>2054</FeeCode>
+            <FeeAmount>172</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>308</TotalAmount>
-            <MailroomDate>2026-10-11</MailroomDate>
-            <PaymentMethod>CC</PaymentMethod>
-        </Fee>
-        <Fee>
-            <AccountingDate>2026-10-13</AccountingDate>
-            <FeeCode>2311</FeeCode>
-            <FeeAmount>352</FeeAmount>
-            <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>352</TotalAmount>
+            <TotalAmount>172</TotalAmount>
             <MailroomDate>2026-10-11</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>
@@ -750,19 +778,19 @@
         </Fee>
         <Fee>
             <AccountingDate>2026-07-31</AccountingDate>
-            <FeeCode>2051</FeeCode>
-            <FeeAmount>68</FeeAmount>
+            <FeeCode>2252</FeeCode>
+            <FeeAmount>276</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>68</TotalAmount>
+            <TotalAmount>276</TotalAmount>
             <MailroomDate>2026-07-31</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>
         <Fee>
             <AccountingDate>2026-07-31</AccountingDate>
-            <FeeCode>2252</FeeCode>
-            <FeeAmount>276</FeeAmount>
+            <FeeCode>2051</FeeCode>
+            <FeeAmount>68</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>276</TotalAmount>
+            <TotalAmount>68</TotalAmount>
             <MailroomDate>2026-07-31</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>
@@ -786,19 +814,19 @@
         </Fee>
         <Fee>
             <AccountingDate>2026-03-09</AccountingDate>
-            <FeeCode>3054</FeeCode>
-            <FeeAmount>86</FeeAmount>
+            <FeeCode>3311</FeeCode>
+            <FeeAmount>176</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>86</TotalAmount>
+            <TotalAmount>176</TotalAmount>
             <MailroomDate>2026-03-09</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>
         <Fee>
             <AccountingDate>2026-03-09</AccountingDate>
-            <FeeCode>3311</FeeCode>
-            <FeeAmount>176</FeeAmount>
+            <FeeCode>3054</FeeCode>
+            <FeeAmount>86</FeeAmount>
             <FeeQuantity>1</FeeQuantity>
-            <TotalAmount>176</TotalAmount>
+            <TotalAmount>86</TotalAmount>
             <MailroomDate>2026-03-09</MailroomDate>
             <PaymentMethod>CC</PaymentMethod>
         </Fee>

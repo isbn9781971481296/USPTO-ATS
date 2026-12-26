@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uspat:OutgoingDocument
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:uspat="urn:us:gov:doc:uspto:patent"
+    xmlns="urn:us:gov:doc:uspto:patent"
+    xmlns:com="http://www.wipo.int/standards/XMLSchema/ST96/Common" xmlns:uscom="urn:us:gov:doc:uspto:common"
+    xmlns:mml="http://www.w3.org/1998/Math/MathML"
+    uscom:formParagraphMinMatchPercent="78.5"
+    xsi:schemaLocation="urn:us:gov:doc:uspto:patent ..\PE2E\V7_1\Schema\USPatent\Document\OutgoingDocument_V7_1.xsd"
+    com:documentFileName="Suspension Letter- Applicant Initiated.docx" com:id="ID_1" uscom:vendorName="OA2XML" uscom:createDateTime="2026-12-18T12:52:23"
+    com:st96Version="V2_1" com:ipoVersion="US_V7_1">
+
+    <uspat:DocumentMetadata com:id="id-002">
+        <uscom:DocumentCode>AISP</uscom:DocumentCode>
+        <uscom:ApplicationNumberText uscom:electronicText="19561223">19/561,223</uscom:ApplicationNumberText>
+        <uscom:DocumentSourceIdentifier>AISP</uscom:DocumentSourceIdentifier>
+        <com:PartyIdentifier>69754</com:PartyIdentifier>
+        <uscom:GroupArtUnitNumber></uscom:GroupArtUnitNumber>
+        <uscom:DefaultFont uscom:fontMeasureUnitCode="Pt" uscom:fontFamilyName="Times New Roman" uscom:fontSizeNumber="12.00"/>
+    </uspat:DocumentMetadata>
+
+<uscom:P com:pNumber="1" com:id="p-001"><?PageStart number='1'?><uscom:BoundaryDataReference com:idref="bd-001" />[AltContent: connector]<com:Image com:id="image-07841">
+    <com:ImageFormatCategory>PNG</com:ImageFormatCategory>
+    <com:FileName>media_image1.png</com:FileName>
+    <com:HeightMeasure com:measureUnitCode="Px">340</com:HeightMeasure>
+    <com:WidthMeasure com:measureUnitCode="Px">340</com:WidthMeasure>
+    <com:Alt>media_image1.png</com:Alt>
+    <com:ColourModeCategory>Greyscale</com:ColourModeCategory>
+</com:Image><uscom:Font uscom:fontFamilyName="EngravrsRoman BT"> United States Patent and Trademark Office</uscom:Font></uscom:P>
+<uscom:P com:pNumber="5" com:id="p-005" uscom:alignmentCategory="right"><uscom:Font uscom:fontSizeNumber="8.00" uscom:fontMeasureUnitCode="Pt">Commissioner for Patents</uscom:Font></uscom:P>
+<uscom:P com:pNumber="6" com:id="p-006" uscom:alignmentCategory="right"><uscom:Font uscom:fontSizeNumber="8.00" uscom:fontMeasureUnitCode="Pt">United States Patent and Trademark Office</uscom:Font></uscom:P>
+<uscom:P com:pNumber="7" com:id="p-007" uscom:alignmentCategory="right"><uscom:Font uscom:fontSizeNumber="8.00" uscom:fontMeasureUnitCode="Pt">P.O. Box 1450</uscom:Font></uscom:P>
+<uscom:P com:pNumber="8" com:id="p-008" uscom:alignmentCategory="right"><uscom:Font uscom:fontSizeNumber="8.00" uscom:fontMeasureUnitCode="Pt">Alexandria, VA 22313-1450</uscom:Font></uscom:P>
+<uscom:P com:pNumber="9" com:id="p-009" uscom:alignmentCategory="right"><uscom:Font uscom:fontSizeNumber="8.00" uscom:fontMeasureUnitCode="Pt"><com:U>www.uspto.gov</com:U></uscom:Font></uscom:P>
+<uscom:P com:pNumber="10" com:id="p-010"></uscom:P>
+<uscom:P com:pNumber="11" com:id="p-011"></uscom:P>
+<uscom:P com:pNumber="12" com:id="p-012"></uscom:P>
+<uscom:P com:pNumber="13" com:id="p-013">REINALDO JAVIER AGUIAR MARCANO</uscom:P>
+<uscom:P com:pNumber="14" com:id="p-014">2302 BRITTON RIDGE DRIVE</uscom:P>
+<uscom:P com:pNumber="15" com:id="p-015">KATY, TX 77494</uscom:P>
+<uscom:P com:pNumber="16" com:id="p-016"></uscom:P>
+<uscom:P com:pNumber="17" com:id="p-017"> </uscom:P>
+<uscom:P com:pNumber="18" com:id="p-018"><uscom:DataTable uscom:border="1"><uscom:DataTableBody><uscom:TableRow><uscom:TableHeaderCell><uscom:P com:pNumber="19" com:id="p-019"><com:I>In re </com:I>Application of: </uscom:P>
+<uscom:P com:pNumber="20" com:id="p-020">MARCANO, Reinaldo Javier Aguiar</uscom:P>
+<uscom:P com:pNumber="21" com:id="p-021">Serial No.: 19/561,223         </uscom:P>
+<uscom:P com:pNumber="22" com:id="p-022">Filed: March 09, 2026</uscom:P>
+<uscom:P com:pNumber="23" com:id="p-023" uscom:indentationMeasureUnitCode="Pt" uscom:hangingIndentationNumber="26.00">Title: SYSTEM AND METHOD FOR N-GRAM PARALLEL DATA ENCODING</uscom:P>
+</uscom:TableHeaderCell><uscom:TableHeaderCell><uscom:P com:pNumber="24" com:id="p-024">::::::</uscom:P>
+</uscom:TableHeaderCell><uscom:TableHeaderCell><uscom:P com:pNumber="25" com:id="p-025"></uscom:P>
+</uscom:TableHeaderCell><uscom:TableHeaderCell><uscom:P com:pNumber="26" com:id="p-026" uscom:alignmentCategory="center"></uscom:P>
+<uscom:P com:pNumber="27" com:id="p-027" uscom:alignmentCategory="center">DECISION ON REQUEST FOR SUSPENSION OF EXAMINATION UNDER</uscom:P>
+<uscom:P com:pNumber="28" com:id="p-028" uscom:alignmentCategory="center">37 C.F.R. § 1.103(a)</uscom:P>
+<uscom:P com:pNumber="29" com:id="p-029" uscom:alignmentCategory="center"></uscom:P>
+</uscom:TableHeaderCell></uscom:TableRow></uscom:DataTableBody></uscom:DataTable></uscom:P>
+<uscom:P com:pNumber="30" com:id="p-030"></uscom:P>
+<uscom:P com:pNumber="31" com:id="p-031"></uscom:P>
+<uscom:P com:pNumber="32" com:id="p-032"></uscom:P>
+<uscom:P com:pNumber="33" com:id="p-033">This is a decision on the petition requesting suspension of examination of the above-identified application, filed under 37 CFR 1.103(a) on October 10, 2026.  The additional requests to suspend filed on October 11, 2026 and October 19, 2026 pursuant to 37 CFR 1.103(a) are hereby treated as supplemental requests to the one filed on October 10, 2026, thus, the instant decision included the review of said additional requests.</uscom:P>
+<uscom:P com:pNumber="34" com:id="p-034"></uscom:P>
+<uscom:P com:pNumber="35" com:id="p-035"></uscom:P>
+<uscom:P com:pNumber="36" com:id="p-036">The request is <com:B><com:U>GRANTED</com:U></com:B>. </uscom:P>
+<uscom:P com:pNumber="37" com:id="p-037"></uscom:P>
+<uscom:P com:pNumber="38" com:id="p-038"></uscom:P>
+<uscom:P com:pNumber="39" com:id="p-039" uscom:alignmentCategory="center"><uscom:Font uscom:fontSizeNumber="14.00" uscom:fontMeasureUnitCode="Pt"><com:B>REVIEW OF FACTS</com:B></uscom:Font></uscom:P>
+<uscom:P com:pNumber="40" com:id="p-040"></uscom:P>
+<uscom:P com:pNumber="41" com:id="p-041">On October 10, 2026, Petitioner requested suspension of examination under 37 CFR 1.103(a) for a period of 6 months from the date of this request.</uscom:P>
+<uscom:P com:pNumber="42" com:id="p-042"></uscom:P>
+<uscom:P com:pNumber="43" com:id="p-043"></uscom:P>
+<uscom:P com:pNumber="44" com:id="p-044" uscom:alignmentCategory="center"><uscom:Font uscom:fontSizeNumber="14.00" uscom:fontMeasureUnitCode="Pt"><com:B>REGULATION AND PRACTICE</com:B></uscom:Font></uscom:P>
+<uscom:P com:pNumber="45" com:id="p-045"></uscom:P>
+<uscom:P com:pNumber="46" com:id="p-046"><com:B>MPEP 709(I)(A) Petition Under 37 CFR 1.103(a) With a Showing of Good and Sufficient Cause</com:B> states in relevant part:</uscom:P>
+<uscom:P com:pNumber="47" com:id="p-047"></uscom:P>
+<uscom:P com:pNumber="48" com:id="p-048" uscom:indentationLevelNumber="L1"><uscom:Font uscom:fontSizeNumber="10.50" uscom:fontMeasureUnitCode="Pt">A request that action in an application be delayed will be granted only under the provisions of 37 CFR 1.103, which provides for “Suspension of Action.” A petition for suspension of action under 37 CFR 1.103(a) must:</uscom:Font></uscom:P>
+<uscom:P com:pNumber="49" com:id="p-049" uscom:indentationLevelNumber="L2"><uscom:Font uscom:fontSizeNumber="10.50" uscom:fontMeasureUnitCode="Pt">(A) be presented as a separate paper;</uscom:Font></uscom:P>
+<uscom:P com:pNumber="50" com:id="p-050" uscom:indentationLevelNumber="L2"><uscom:Font uscom:fontSizeNumber="10.50" uscom:fontMeasureUnitCode="Pt">(B) be accompanied by the petition fee set forth in 37 CFR 1.17(g);</uscom:Font></uscom:P>
+<uscom:P com:pNumber="51" com:id="p-051" uscom:indentationLevelNumber="L2"><uscom:Font uscom:fontSizeNumber="10.50" uscom:fontMeasureUnitCode="Pt">(C) request a specific and reasonable period of suspension not greater than 6 months; and</uscom:Font></uscom:P>
+<uscom:P com:pNumber="52" com:id="p-052" uscom:indentationLevelNumber="L2"><uscom:Font uscom:fontSizeNumber="10.50" uscom:fontMeasureUnitCode="Pt">(D) present good and sufficient reasons why the suspension is necessary.</uscom:Font></uscom:P>
+<uscom:P com:pNumber="53" com:id="p-053"></uscom:P>
+<uscom:P com:pNumber="54" com:id="p-054"></uscom:P>
+<uscom:P com:pNumber="55" com:id="p-055"><com:B>37 C.F.R. 1.103 Suspension of action by the Office. </com:B>states in relevant part:</uscom:P>
+<uscom:P com:pNumber="56" com:id="p-056"></uscom:P>
+<uscom:P com:pNumber="57" com:id="p-057" uscom:indentationLevelNumber="L1"><uscom:Font uscom:fontSizeNumber="10.50" uscom:fontMeasureUnitCode="Pt">(a) <com:I>Suspension for cause</com:I>. On request of the applicant, the Office may grant a suspension of action by the Office under this paragraph for good and sufficient cause. The Office will not suspend action if a reply by applicant to an Office action is outstanding. Any petition for suspension of action under this paragraph must specify a period of suspension not exceeding six months. Any petition for suspension of action under this paragraph must also include:</uscom:Font></uscom:P>
+<uscom:P com:pNumber="58" com:id="p-058" uscom:indentationLevelNumber="L1"></uscom:P>
+<uscom:P com:pNumber="59" com:id="p-059" uscom:indentationLevelNumber="L2"><uscom:Font uscom:fontSizeNumber="10.50" uscom:fontMeasureUnitCode="Pt">(1) A showing of good and sufficient cause for suspension of action; and</uscom:Font></uscom:P>
+<uscom:P com:pNumber="60" com:id="p-060" uscom:indentationLevelNumber="L2"><uscom:Font uscom:fontSizeNumber="10.50" uscom:fontMeasureUnitCode="Pt">(2) The fee set forth in § <com:U>1.17(g)</com:U>, unless such cause is the fault of the Office.</uscom:Font></uscom:P>
+<uscom:P com:pNumber="61" com:id="p-061" uscom:indentationLevelNumber="L3"></uscom:P>
+<uscom:P com:pNumber="62" com:id="p-062" uscom:indentationLevelNumber="L3"></uscom:P>
+<uscom:P com:pNumber="63" com:id="p-063" uscom:alignmentCategory="center"><uscom:Font uscom:fontSizeNumber="14.00" uscom:fontMeasureUnitCode="Pt"><com:B>ANALYSIS</com:B></uscom:Font></uscom:P>
+<uscom:P com:pNumber="64" com:id="p-064" uscom:alignmentCategory="center"></uscom:P>
+<uscom:P com:pNumber="65" com:id="p-065">The conditions of 37 CFR 1.103(a) have been met.</uscom:P>
+<uscom:P com:pNumber="66" com:id="p-066" uscom:alignmentCategory="center"></uscom:P>
+<uscom:P com:pNumber="67" com:id="p-067" uscom:alignmentCategory="center"></uscom:P>
+<uscom:P com:pNumber="68" com:id="p-068" uscom:alignmentCategory="center"><uscom:Font uscom:fontSizeNumber="14.00" uscom:fontMeasureUnitCode="Pt"><com:B>DECISION</com:B></uscom:Font></uscom:P>
+<uscom:P com:pNumber="69" com:id="p-069"></uscom:P>
+<uscom:P com:pNumber="70" com:id="p-070">For the above-stated reasons, the petition is <com:B><com:U>GRANTED.</com:U></com:B></uscom:P>
+<uscom:P com:pNumber="71" com:id="p-071"></uscom:P>
+<uscom:P com:pNumber="72" com:id="p-072"></uscom:P>
+<uscom:P com:pNumber="73" com:id="p-073">The examination of the application will be suspended for a period of 6 months from the date of this request, October 10, 2026. </uscom:P>
+<uscom:P com:pNumber="74" com:id="p-074"></uscom:P>
+<uscom:P com:pNumber="75" com:id="p-075"></uscom:P>
+<uscom:P com:pNumber="76" com:id="p-076"></uscom:P>
+<uscom:P com:pNumber="77" com:id="p-077">Any inquiry concerning this decision should be directed to Eddie Lee at (571) 272-1732. </uscom:P>
+<uscom:P com:pNumber="78" com:id="p-078"></uscom:P>
+<uscom:P com:pNumber="79" com:id="p-079"></uscom:P>
+<uscom:P com:pNumber="80" com:id="p-080"></uscom:P>
+<uscom:P com:pNumber="81" com:id="p-081"></uscom:P>
+<uscom:P com:pNumber="82" com:id="p-082">/EDDIE C LEE/TQAS, TC 2100                                                                                                                                                                                                        </uscom:P>
+
+
+    <uscom:BoundaryDataBag>
+        <uscom:BoundaryData com:id="bd-001">
+            <uscom:SpannedBoundaryData>
+<uscom:HeaderText uscom:alignmentCategory="left"><uscom:Font uscom:fontSizeNumber="10.00" uscom:fontMeasureUnitCode="Pt">Application/Control Number: </uscom:Font></uscom:HeaderText>
+<uscom:HeaderText uscom:alignmentCategory="left"><uscom:ApplicationNumberText>19/561,223	Page 2</uscom:ApplicationNumberText></uscom:HeaderText>
+            </uscom:SpannedBoundaryData>
+            <uscom:SpannedBoundaryData>
+<uscom:HeaderText uscom:alignmentCategory="left"><uscom:Font uscom:fontSizeNumber="10.00" uscom:fontMeasureUnitCode="Pt">Petition Decision:</uscom:Font></uscom:HeaderText>
+            </uscom:SpannedBoundaryData>
+            <uscom:SpannedBoundaryData>
+<uscom:FooterText uscom:alignmentCategory="left"></uscom:FooterText>
+            </uscom:SpannedBoundaryData>
+        </uscom:BoundaryData>
+    </uscom:BoundaryDataBag>
+</uspat:OutgoingDocument>

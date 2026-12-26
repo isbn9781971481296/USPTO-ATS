@@ -1,0 +1,134 @@
+{
+  "application_number": "19641125",
+  "evaluation_timestamp": "20261222_163059",
+  "date": "12222026",
+  "substantive_evaluations": {
+    "prefix": "01__",
+    "document_type": "Substantive Transmittal / Response",
+    "evaluated_candidates": [
+      "01__19641125-SUPPLEMENTAL-RESPONSE-ASSERTIVE-12222026.tex",
+      "01__19641125-SUPPLEMENTAL-RESPONSE-BALANCED-12222026.tex",
+      "01__19641125-SUPPLEMENTAL-RESPONSE-COMPREHENSIVE-12222026.tex",
+      "01__19641125-SUPPLEMENTAL-RESPONSE-CONCISE-12222026.tex",
+      "01__19641125-SUPPLEMENTAL-RESPONSE-RIGOROUS-12222026.tex"
+    ],
+    "winner": "01__19641125-SUPPLEMENTAL-RESPONSE-CONCISE-12222026.tex",
+    "collective_statement_most_likely_to_succeed": "Candidate 4 is selected as the 'best of the worst' due to its concise and professional tone in Section III ('respectfully notes a clerical error'). However, all candidates are fundamentally flawed and unlikely to succeed because they completely ignore the mandatory fee allocation directive (Path B) and introduce unprompted, legally questionable amendments.",
+    "unlikely_to_succeed_reasons": "All candidates fail to comply with the mandatory fee allocation directive. Instead of applying the $450.00 in unapplied credits to specific base fees (Basic Filing Fee, Late Filing Surcharge, Search Fee) as required by 37 CFR 1.22(b) and MPEP 509, the candidates remit an incorrect total of $2,028.00, include a non-existent 'suspension fee' of $60.00, and improperly request a refund of $630.00. Furthermore, they introduce an unprompted Substitute Specification with legally questionable justifications (e.g., deleting a government license grant to preserve small entity status, which is generally a misunderstanding of 37 CFR 1.27). This failure to properly cure the fee deficiency will likely result in a continued Notice of Incomplete Reply or abandonment.",
+    "ats_alignment_assessment": "All candidates completely fail to align with the ATS brief's critical Path B directive regarding fee allocation and credit application. They ignore the mathematically optimized knapsack allocation and instead attempt a blanket refund and overpayment strategy that contradicts USPTO accounting procedures.",
+    "candidate_scores": [
+      {
+        "candidate": "01__19641125-SUPPLEMENTAL-RESPONSE-CONCISE-12222026.tex",
+        "rank": 1,
+        "score": 25.0,
+        "cleanliness_and_arguments": "Concise and polite tone, but substantively incorrect regarding fees and formalities.",
+        "risks_and_liabilities": "High risk of abandonment due to improper fee payment and failure to apply credits as directed.",
+        "ats_points_addressed": false
+      },
+      {
+        "candidate": "01__19641125-SUPPLEMENTAL-RESPONSE-BALANCED-12222026.tex",
+        "rank": 2,
+        "score": 20.0,
+        "cleanliness_and_arguments": "Balanced tone, but shares the exact same fatal fee allocation errors.",
+        "risks_and_liabilities": "High risk of abandonment.",
+        "ats_points_addressed": false
+      },
+      {
+        "candidate": "01__19641125-SUPPLEMENTAL-RESPONSE-COMPREHENSIVE-12222026.tex",
+        "rank": 3,
+        "score": 20.0,
+        "cleanliness_and_arguments": "Standard tone, but fatally flawed fee strategy.",
+        "risks_and_liabilities": "High risk of abandonment.",
+        "ats_points_addressed": false
+      },
+      {
+        "candidate": "01__19641125-SUPPLEMENTAL-RESPONSE-ASSERTIVE-12222026.tex",
+        "rank": 4,
+        "score": 15.0,
+        "cleanliness_and_arguments": "Slightly more assertive tone ('definitively cure'), but fails entirely on the merits.",
+        "risks_and_liabilities": "High risk of abandonment.",
+        "ats_points_addressed": false
+      },
+      {
+        "candidate": "01__19641125-SUPPLEMENTAL-RESPONSE-RIGOROUS-12222026.tex",
+        "rank": 5,
+        "score": 10.0,
+        "cleanliness_and_arguments": "Aggressive tone ('requires the Office to correct') is unprofessional, combined with fatal fee errors.",
+        "risks_and_liabilities": "High risk of abandonment and alienating Office personnel.",
+        "ats_points_addressed": false
+      }
+    ]
+  },
+  "non_substantive_evaluations": {
+    "04__": {
+      "prefix": "04__",
+      "reference_document": "04__19561223-SUPPLEMENTAL-INVENTOR-DECLARATION-10112026.pdf",
+      "winner": "04__19641125-SUPPLEMENTAL-DECLARATION-CONCISE-12222026.pdf",
+      "rankings": [
+        {
+          "filename": "04__19641125-SUPPLEMENTAL-DECLARATION-CONCISE-12222026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19641125-12222026-Supplemental/04__19641125-SUPPLEMENTAL-DECLARATION-CONCISE-12222026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 1
+        },
+        {
+          "filename": "04__19641125-SUPPLEMENTAL-DECLARATION-ASSERTIVE-12222026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19641125-12222026-Supplemental/04__19641125-SUPPLEMENTAL-DECLARATION-ASSERTIVE-12222026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 2
+        },
+        {
+          "filename": "04__19641125-SUPPLEMENTAL-DECLARATION-BALANCED-12222026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19641125-12222026-Supplemental/04__19641125-SUPPLEMENTAL-DECLARATION-BALANCED-12222026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 3
+        },
+        {
+          "filename": "04__19641125-SUPPLEMENTAL-DECLARATION-RIGOROUS-12222026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19641125-12222026-Supplemental/04__19641125-SUPPLEMENTAL-DECLARATION-RIGOROUS-12222026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 4
+        },
+        {
+          "filename": "04__19641125-SUPPLEMENTAL-DECLARATION-COMPREHENSIVE-12222026.pdf",
+          "path": "/media/user/t1/DELETEME/p/USPTO-DRAFTS/19641125-12222026-Supplemental/04__19641125-SUPPLEMENTAL-DECLARATION-COMPREHENSIVE-12222026.pdf",
+          "score": 0.0,
+          "diff_chars": 0,
+          "deviations": 0,
+          "punct_deviations": 0,
+          "status": "Error: diff_match_patch is required. Install via: pip install diff-match-patch or sudo apt install python3-diff-match-patch",
+          "rank": 5
+        }
+      ]
+    }
+  },
+  "winners": {
+    "01__": "01__19641125-SUPPLEMENTAL-RESPONSE-CONCISE-12222026.tex",
+    "02__": "02__19641125-SUPPLEMENTAL-EXTENSION-RIGOROUS-12222026.pdf",
+    "03__": "03__19641125-SUPPLEMENTAL-SUSPENSION-RIGOROUS-12222026.pdf",
+    "04__": "04__19641125-SUPPLEMENTAL-DECLARATION-CONCISE-12222026.pdf",
+    "05__": "05__19641125-SUPPLEMENTAL-SPECIFICATION-RIGOROUS-12222026.pdf",
+    "06__": "06__19641125-SUPPLEMENTAL-MARKEDUP-RIGOROUS-12222026.pdf",
+    "07__": "07__19641125-SUPPLEMENTAL-DRAWINGS-RIGOROUS-12222026.pdf",
+    "08__": "08__19641125-SUPPLEMENTAL-CLAIMS-BALANCED-12222026.pdf",
+    "09__": "09__19641125-SUPPLEMENTAL-ABSTRACT-RIGOROUS-12222026.pdf"
+  },
+  "eval_json_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19641125/EVALS/12222026/20261222_163059.json",
+  "eval_html_path": "/media/user/t1/ASSETS/USPTO/Dockets/ATS/19641125/EVALS/12222026/20261222_163059.html"
+}
